@@ -50,6 +50,14 @@ export function branchLabel(branch: string): string {
       return 'Miller'
     case 'varela':
       return 'Varela'
+    case 'friedman':
+      return 'Friedman'
+    case 'walden':
+      return 'Walden'
+    case 'grieco':
+      return 'Grieco'
+    case 'sidgmor':
+      return 'Sidgmor'
     default:
       return branch ? branch.charAt(0).toUpperCase() + branch.slice(1) : branch
   }
@@ -70,8 +78,15 @@ function ordinal(value: number): string {
   }
 }
 
-export function generationTitle(depth: number): string {
+export function generationTitle(depth: number, side: 'center' | 'maternal' | 'paternal' = 'maternal'): string {
   if (depth === 0) return 'You'
+  if (side === 'paternal') {
+    if (depth === 1) return 'Father'
+    if (depth === 2) return 'Grandparents'
+    if (depth === 3) return 'Great-Grandparents'
+    if (depth > 3) return `${ordinal(depth - 2)} Great-Grandparents`
+    return `Generation ${depth}`
+  }
   if (depth === 1) return 'Mother'
   if (depth === 2) return 'Grandparents'
   if (depth === 3) return 'Great-Grandparents'
@@ -79,9 +94,10 @@ export function generationTitle(depth: number): string {
   return `Generation ${depth}`
 }
 
-export function generationHeader(depth: number): string {
-  if (depth === 0) return 'Start · James'
-  return `Gen ${depth} · ${generationTitle(depth)}`
+export function generationHeader(depth: number, side: 'center' | 'maternal' | 'paternal' = 'maternal'): string {
+  if (depth === 0 || side === 'center') return 'Center · James'
+  if (side === 'paternal') return `Dad Gen ${depth} · ${generationTitle(depth, 'paternal')}`
+  return `Mom Gen ${depth} · ${generationTitle(depth, 'maternal')}`
 }
 
 export function displayRelation(relation: string | undefined, depth: number): string {

@@ -19,7 +19,7 @@ export function ScopePanel({ onJump }: ScopePanelProps) {
   const deeper = Array.from({ length: Math.max(0, maxGeneration - 6) }, (_, index) => {
     const generation = index + 7
     const people = [...familyGraph.people.values()].filter(
-      (person) => !person.isPlaceholder && person.depth === generation,
+      (person) => !person.isPlaceholder && person.side === 'maternal' && person.depth === generation,
     )
     return { generation, people }
   })
@@ -27,9 +27,41 @@ export function ScopePanel({ onJump }: ScopePanelProps) {
   return (
     <div className="scope-panel">
       <p className="panel-lead">
-        Ahnentafel completeness from Jenny Solberg as generation 1. Open slots stay on the tree so
-        the missing work is visible.
+        Mom&apos;s side starts from Jenny Solberg as generation 1. Open slots stay on the tree so
+        the missing work is visible. Dad&apos;s side is the confirmed Friedman, Grieco, and Sidgmor line.
       </p>
+      <section className="deeper-chains">
+        <h3>Dad&apos;s side, generations 1 to 6</h3>
+        {[1, 2, 3, 4, 5, 6].map((generation) => {
+          const people = [...familyGraph.people.values()].filter(
+            (person) => person.side === 'paternal' && person.depth === generation,
+          )
+          return (
+            <div key={`paternal-${generation}`} className="deeper-row">
+              <header>
+                <strong>
+                  Dad Gen {generation} · {generationTitle(generation, 'paternal')}
+                </strong>
+                <span>{people.length} documented</span>
+              </header>
+              <div className="slot-grid">
+                {people.map((person) => (
+                  <button
+                    key={person.id}
+                    type="button"
+                    className="slot-chip"
+                    onClick={() => onJump(person.id)}
+                  >
+                    <span>{branchLabel(person.branch)}</span>
+                    <strong>{person.name}</strong>
+                  </button>
+                ))}
+              </div>
+            </div>
+          )
+        })}
+      </section>
+      <h3>Mom&apos;s side</h3>
       {generations.map((row) => {
         const pct = Math.round((row.filled / row.total) * 100)
         return (

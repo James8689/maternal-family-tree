@@ -19,9 +19,9 @@ export function TopBar({ overlay, onSearch, onOverlay }: TopBarProps) {
       <div className="top-bar-brand">
         <span className="brand-mark" aria-hidden="true" />
         <div>
-          <strong>Solberg Line</strong>
+          <strong>Friedman & Solberg</strong>
           <span>
-            {peopleCount} relatives · Gen {maxGeneration} · {patriotCount} Patriots
+            {peopleCount} relatives · 6 paternal + {maxGeneration} maternal · {patriotCount} Patriots
           </span>
         </div>
       </div>

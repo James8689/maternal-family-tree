@@ -35,6 +35,9 @@ export function PersonSheet({ person, onClose, onJump }: PersonSheetProps) {
   for (const child of relatives.children) {
     chips.push({ label: 'Child', person: child })
   }
+  for (const sibling of relatives.siblings) {
+    chips.push({ label: 'Sibling', person: sibling })
+  }
 
   return (
     <div

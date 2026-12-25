@@ -6,13 +6,14 @@ import { PatriotsPanel } from './components/PatriotsPanel'
 import { PersonSheet } from './components/PersonSheet'
 import { ScopePanel } from './components/ScopePanel'
 import { SearchPanel } from './components/SearchPanel'
+import { SideJumps } from './components/SideJumps'
 import { TopBar } from './components/TopBar'
 import { TreeCanvas } from './components/TreeCanvas'
 import { ViewToggle } from './components/ViewToggle'
 import { ZoomControls } from './components/ZoomControls'
 import { usePanZoom } from './hooks/usePanZoom'
 import { boundsForDepths, MAX_TREE_DEPTH, nodeMap, treeLayout } from './lib/layout'
-import { cameraForNode, fitBox, homeCamera, MIN_SCALE, zoomAt } from './lib/camera'
+import { cameraForNode, fitBox, homeCamera, MIN_SCALE, sideCamera, zoomAt } from './lib/camera'
 import { familyGraph } from './lib/family'
 import type { AppView, Camera, OverlayKind } from './types'
 
@@ -97,6 +98,16 @@ export default function App() {
     pan.animateTo(homeCamera(treeLayout.nodes, size.w, size.h, headerH))
   }
 
+  const goDad = () => {
+    setSelectedId(null)
+    pan.animateTo(sideCamera(treeLayout.nodes, 'paternal', size.w, size.h, headerH))
+  }
+
+  const goMom = () => {
+    setSelectedId(null)
+    pan.animateTo(sideCamera(treeLayout.nodes, 'maternal', size.w, size.h, headerH))
+  }
+
   const goFit = () => {
     const box = boundsForDepths(0, MAX_TREE_DEPTH, treeLayout)
     pan.animateTo(
@@ -155,12 +166,15 @@ export default function App() {
         <InterestingPanel onViewOnTree={jump} />
       ) : null}
       {sheetOpen || interestingOpen ? null : (
-        <ZoomControls
-          onZoomIn={() => zoomBy(1.18)}
-          onZoomOut={() => zoomBy(0.84)}
-          onFit={goFit}
-          onHome={goHome}
-        />
+        <>
+          <SideJumps onDad={goDad} onCenter={goHome} onMom={goMom} />
+          <ZoomControls
+            onZoomIn={() => zoomBy(1.18)}
+            onZoomOut={() => zoomBy(0.84)}
+            onFit={goFit}
+            onHome={goHome}
+          />
+        </>
       )}
       {selected ? (
         <PersonSheet

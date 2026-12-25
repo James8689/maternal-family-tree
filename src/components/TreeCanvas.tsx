@@ -55,7 +55,7 @@ export function TreeCanvas({
             lastRight = screenX + width
             return (
               <div
-                key={column.depth}
+                key={`${column.side}-${column.depth}`}
                 className="generation-chip"
                 style={{
                   transform: `translate(${screenX}px, 0)`,

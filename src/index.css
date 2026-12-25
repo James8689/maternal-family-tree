@@ -19,6 +19,10 @@
   --branch-jones: #4a5f8a;
   --branch-miller: #7a4e6d;
   --branch-varela: #c46b3a;
+  --branch-friedman: #3d4f73;
+  --branch-walden: #4d6280;
+  --branch-grieco: #3c5c68;
+  --branch-sidgmor: #35506a;
   color: var(--ink);
   font-family: Outfit, "Avenir Next", sans-serif;
   background: var(--bg);
@@ -112,6 +116,10 @@ button {
 .tree-edge.branch-jones { stroke: var(--branch-jones); }
 .tree-edge.branch-miller { stroke: var(--branch-miller); }
 .tree-edge.branch-varela { stroke: var(--branch-varela); }
+.tree-edge.branch-friedman { stroke: var(--branch-friedman); }
+.tree-edge.branch-walden { stroke: var(--branch-walden); }
+.tree-edge.branch-grieco { stroke: var(--branch-grieco); }
+.tree-edge.branch-sidgmor { stroke: var(--branch-sidgmor); }
 
 .generation-rail {
   position: absolute;
@@ -170,6 +178,10 @@ button {
 .person-card.branch-miller .person-card-accent { background: var(--branch-miller); }
 .person-card.branch-varela .person-card-accent { background: var(--branch-varela); }
 .person-card.branch-core .person-card-accent { background: var(--branch-core); }
+.person-card.branch-friedman .person-card-accent { background: var(--branch-friedman); }
+.person-card.branch-walden .person-card-accent { background: var(--branch-walden); }
+.person-card.branch-grieco .person-card-accent { background: var(--branch-grieco); }
+.person-card.branch-sidgmor .person-card-accent { background: var(--branch-sidgmor); }
 
 .person-card-body {
   display: flex;
@@ -325,6 +337,33 @@ button {
   background: #2b241c;
   color: #faf8f4;
   border-color: #2b241c;
+}
+
+.side-jumps {
+  position: absolute;
+  left: 50%;
+  bottom: calc(18px + var(--safe-bottom));
+  z-index: 7;
+  display: flex;
+  gap: 6px;
+  padding: 4px;
+  border-radius: 999px;
+  background: rgba(250, 248, 244, 0.88);
+  border: 1px solid rgba(62, 48, 32, 0.08);
+  backdrop-filter: blur(14px);
+  transform: translateX(-50%);
+}
+
+.side-jumps button {
+  min-height: 40px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 253, 249, 0.94);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
 }
 
 .zoom-controls {
@@ -655,6 +694,10 @@ button {
     bottom: 20px;
   }
 
+  .side-jumps {
+    bottom: 24px;
+  }
+
   .overlay-sheet {
     max-height: none;
   }
@@ -666,6 +709,21 @@ button {
     bottom: calc(12px + var(--safe-bottom));
     gap: 6px;
     padding: 4px;
+  }
+
+  .side-jumps {
+    left: calc(8px + var(--safe-left));
+    right: calc(92px + var(--safe-right));
+    bottom: calc(12px + var(--safe-bottom));
+    transform: none;
+    justify-content: stretch;
+  }
+
+  .side-jumps button {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 0 6px;
+    font-size: 11px;
   }
 
   .zoom-controls button {
@@ -840,6 +898,10 @@ button {
 .badge.branch-jones { background: #e7ebf4; color: #4a5f8a; }
 .badge.branch-miller { background: #f3e8ef; color: #7a4e6d; }
 .badge.branch-varela { background: #f8ebe3; color: #c46b3a; }
+.badge.branch-friedman { background: #e6ebf3; color: #3d4f73; }
+.badge.branch-walden { background: #e8edf3; color: #4d6280; }
+.badge.branch-grieco { background: #e5eef1; color: #3c5c68; }
+.badge.branch-sidgmor { background: #e4ebf2; color: #35506a; }
 
 @media (min-width: 900px) {
   .interesting-scroll {

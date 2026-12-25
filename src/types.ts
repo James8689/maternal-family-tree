@@ -7,6 +7,12 @@ export type FamilyBranch =
   | 'jones'
   | 'miller'
   | 'varela'
+  | 'friedman'
+  | 'walden'
+  | 'grieco'
+  | 'sidgmor'
+
+export type FamilySide = 'center' | 'maternal' | 'paternal'
 
 export interface SourceLink {
   title: string
@@ -58,6 +64,8 @@ export interface FamilyTreeData {
     candidate: number
     revolutionary_war_patriots: number
     total_source_links: number
+    paternal_generations?: number
+    maternal_generations?: number
   }
   corrections: CorrectionNote[]
   dinner_questions: DinnerQuestion[]
@@ -69,6 +77,7 @@ export interface TreePerson extends PersonRecord {
   isPlaceholder: boolean
   isUnknownNamed: boolean
   depth: number
+  side: FamilySide
   fatherId: string | null
   motherId: string | null
 }
@@ -80,6 +89,7 @@ export interface LayoutNode {
   width: number
   height: number
   depth: number
+  side: FamilySide
 }
 
 export interface LayoutEdge {
@@ -95,7 +105,7 @@ export interface TreeLayout {
   edges: LayoutEdge[]
   width: number
   height: number
-  columns: { depth: number; x: number; label: string }[]
+  columns: { depth: number; x: number; label: string; side: FamilySide }[]
 }
 
 export interface Camera {

@@ -1,6 +1,6 @@
 import { familyGraph } from './family'
 import { generationHeader } from './text'
-import type { LayoutEdge, LayoutNode, TreeLayout, TreePerson } from '../types'
+import type { FamilySide, LayoutEdge, LayoutNode, TreeLayout, TreePerson } from '../types'
 
 export const CARD_W = 196
 export const CARD_H = 88
@@ -10,6 +10,7 @@ export const COL_STEP = CARD_W + COL_GAP
 export const ROW_STEP = CARD_H + ROW_GAP
 export const PAD_X = 48
 export const PAD_Y = 72
+export const PATERNAL_SPAN = 6
 
 export const MAX_TREE_DEPTH = Math.max(
   0,
@@ -69,8 +70,33 @@ function extraSpouseIds(id: string): string[] {
   })
 }
 
-function columnX(depth: number): number {
-  return PAD_X + depth * COL_STEP
+export function columnX(depth: number, side: FamilySide = 'maternal'): number {
+  const center = PAD_X + PATERNAL_SPAN * COL_STEP
+  if (side === 'center' || depth === 0) return center
+  if (side === 'paternal') return center - depth * COL_STEP
+  return center + depth * COL_STEP
+}
+
+function sideOf(id: string): FamilySide {
+  return familyGraph.people.get(id)?.side ?? 'maternal'
+}
+
+function layoutColumns(nodes: LayoutNode[]): TreeLayout['columns'] {
+  const seen = new Set<string>()
+  const columns: TreeLayout['columns'] = []
+  const ordered = [...nodes].sort((a, b) => a.x - b.x || a.depth - b.depth)
+  for (const node of ordered) {
+    const key = `${node.side}:${node.depth}`
+    if (seen.has(key)) continue
+    seen.add(key)
+    columns.push({
+      depth: node.depth,
+      x: node.x,
+      side: node.side,
+      label: generationHeader(node.depth, node.side),
+    })
+  }
+  return columns
 }
 
 function buildCoreLayout(maxDepth: number): TreeLayout {
@@ -80,13 +106,15 @@ function buildCoreLayout(maxDepth: number): TreeLayout {
   const nodeById = new Map<string, LayoutNode>()
 
   const addNode = (id: string, depth: number, y: number): LayoutNode => {
+    const side = sideOf(id)
     const node: LayoutNode = {
       id,
-      x: columnX(depth),
+      x: columnX(depth, side),
       y,
       width: CARD_W,
       height: CARD_H,
       depth,
+      side,
     }
     nodes.push(node)
     nodeById.set(id, node)
@@ -94,35 +122,37 @@ function buildCoreLayout(maxDepth: number): TreeLayout {
     return node
   }
 
-  const overlapsColumn = (depth: number, y: number, ignoreId?: string): boolean => {
+  const overlapsColumn = (depth: number, y: number, ignoreId?: string, side: FamilySide = 'maternal'): boolean => {
     const candidate: LayoutNode = {
       id: ignoreId ?? '',
-      x: columnX(depth),
+      x: columnX(depth, side),
       y,
       width: CARD_W,
       height: CARD_H,
       depth,
+      side,
     }
     return nodes.some(
-      (node) => node.id !== ignoreId && node.depth === depth && boxesOverlap(candidate, node, 8),
+      (node) => node.id !== ignoreId && node.x === candidate.x && boxesOverlap(candidate, node, 8),
     )
   }
 
-  const nextFreeY = (depth: number, desiredY: number): number => {
+  const nextFreeY = (depth: number, desiredY: number, side: FamilySide = 'maternal'): number => {
     let y = desiredY
     let guard = 0
-    while (overlapsColumn(depth, y) && guard < 400) {
+    while (overlapsColumn(depth, y, undefined, side) && guard < 400) {
       const blockers = nodes.filter(
         (node) =>
-          node.depth === depth &&
+          node.x === columnX(depth, side) &&
           boxesOverlap(
             {
               id: '',
-              x: columnX(depth),
+              x: columnX(depth, side),
               y,
               width: CARD_W,
               height: CARD_H,
               depth,
+              side,
             },
             node,
             8,
@@ -177,7 +207,7 @@ function buildCoreLayout(maxDepth: number): TreeLayout {
       depth >= depthLimit
         ? []
         : [person.fatherId, person.motherId].filter(
-            (value): value is string => Boolean(value),
+            (value): value is string => typeof value === 'string' && sideOf(value) !== 'paternal',
           )
 
     let cursor = top
@@ -192,7 +222,7 @@ function buildCoreLayout(maxDepth: number): TreeLayout {
         for (const spouseId of extraSpouseIds(parentId)) {
           if (placed.has(spouseId)) continue
           const spouse = personOf(spouseId)
-          const spouseY = nextFreeY(depth + 1, PAD_Y + cursor)
+          const spouseY = nextFreeY(depth + 1, PAD_Y + cursor, spouse.side)
           addNode(spouseId, depth + 1, spouseY)
           edges.push({
             id: `spouse:${parentId}:${spouseId}`,
@@ -214,7 +244,7 @@ function buildCoreLayout(maxDepth: number): TreeLayout {
           ? parentCenters[0]
           : top + CARD_H / 2
 
-    const selfY = nextFreeY(depth, PAD_Y + desiredCenter - CARD_H / 2)
+    const selfY = nextFreeY(depth, PAD_Y + desiredCenter - CARD_H / 2, person.side)
     const self = addNode(id, depth, selfY)
     const center = self.y + self.height / 2
     addParentEdges(id, depth, 'parent')
@@ -226,7 +256,7 @@ function buildCoreLayout(maxDepth: number): TreeLayout {
       for (const siblingId of collaterals) {
         if (placed.has(siblingId)) continue
         const siblingDepth = depth
-        const siblingY = nextFreeY(siblingDepth, siblingTop)
+        const siblingY = nextFreeY(siblingDepth, siblingTop, sideOf(siblingId))
         addNode(siblingId, siblingDepth, siblingY)
         addParentEdges(siblingId, siblingDepth, 'sibling')
         siblingTop = siblingY + ROW_STEP
@@ -243,16 +273,16 @@ function buildCoreLayout(maxDepth: number): TreeLayout {
   }
 
   const leftovers = [...familyGraph.people.values()]
-    .filter((person) => !placed.has(person.id) && person.depth <= maxDepth)
+    .filter((person) => !placed.has(person.id) && person.depth <= maxDepth && person.side !== 'paternal')
     .sort((a, b) => a.depth - b.depth || a.name.localeCompare(b.name))
 
   for (const person of leftovers) {
     const depth = person.depth
-    const columnNodes = nodes.filter((node) => node.depth === depth)
+    const columnNodes = nodes.filter((node) => node.x === columnX(depth, person.side))
     const desiredY = columnNodes.length
       ? Math.max(...columnNodes.map((node) => node.y + node.height)) + ROW_GAP
       : PAD_Y
-    addNode(person.id, depth, nextFreeY(depth, desiredY))
+    addNode(person.id, depth, nextFreeY(depth, desiredY, person.side))
     addParentEdges(person.id, depth, person.depth === 0 ? 'parent' : 'sibling')
     for (const spouseId of person.spouses) {
       if (!placed.has(spouseId)) continue
@@ -266,22 +296,143 @@ function buildCoreLayout(maxDepth: number): TreeLayout {
     }
   }
 
+  appendPaternalLayout(nodes, edges, placed, nodeById)
+
   const maxX = nodes.reduce((max, node) => Math.max(max, node.x + node.width), 0)
   const maxY = nodes.reduce((max, node) => Math.max(max, node.y + node.height), 0)
-  const deepest = nodes.reduce((max, node) => Math.max(max, node.depth), 0)
-
-  const columns = Array.from({ length: deepest + 1 }, (_, depth) => ({
-    depth,
-    x: columnX(depth),
-    label: generationHeader(depth),
-  }))
 
   return {
     nodes,
     edges,
     width: maxX + PAD_X,
     height: maxY + PAD_Y,
-    columns,
+    columns: layoutColumns(nodes),
+  }
+}
+
+function appendPaternalLayout(
+  nodes: LayoutNode[],
+  edges: LayoutEdge[],
+  placed: Set<string>,
+  nodeById: Map<string, LayoutNode>,
+) {
+  const addNode = (id: string, y: number): LayoutNode => {
+    const person = personOf(id)
+    const node: LayoutNode = {
+      id,
+      x: columnX(person.depth, person.side),
+      y,
+      width: CARD_W,
+      height: CARD_H,
+      depth: person.depth,
+      side: person.side,
+    }
+    nodes.push(node)
+    nodeById.set(id, node)
+    placed.add(id)
+    return node
+  }
+
+  const nextFreeY = (id: string, desiredY: number): number => {
+    const person = personOf(id)
+    const x = columnX(person.depth, person.side)
+    let y = desiredY
+    let guard = 0
+    while (
+      nodes.some((node) =>
+        boxesOverlap(
+          { id, x, y, width: CARD_W, height: CARD_H, depth: person.depth, side: person.side },
+          node,
+          8,
+        ),
+      ) &&
+      guard < 400
+    ) {
+      const blockers = nodes.filter((node) =>
+        boxesOverlap(
+          { id, x, y, width: CARD_W, height: CARD_H, depth: person.depth, side: person.side },
+          node,
+          8,
+        ),
+      )
+      y = blockers.reduce((max, node) => Math.max(max, node.y + node.height + ROW_GAP), y + ROW_STEP)
+      guard += 1
+    }
+    return y
+  }
+
+  const placeNear = (id: string, desiredY: number) => {
+    if (placed.has(id) || !familyGraph.people.has(id)) return nodeById.get(id)
+    return addNode(id, nextFreeY(id, desiredY))
+  }
+
+  const james = nodeById.get('james')
+  if (!james) return
+
+  placeNear('clayton-friedman', james.y + ROW_STEP)
+  const scott = placeNear('scott-alan-friedman', james.y)
+  if (scott) {
+    placeNear('carley-starr-friedman-lowe', scott.y + ROW_STEP)
+  }
+
+  const placeParents = (childId: string) => {
+    const child = nodeById.get(childId)
+    const person = familyGraph.people.get(childId)
+    if (!child || !person) return
+    const parentIds = [person.fatherId, person.motherId].filter(
+      (value): value is string => Boolean(value),
+    )
+    if (!parentIds.length) return
+    const stackHeight = parentIds.length * ROW_STEP - ROW_GAP
+    let y = child.y + child.height / 2 - stackHeight / 2
+    for (const parentId of parentIds) {
+      placeNear(parentId, y)
+      y += ROW_STEP
+    }
+  }
+
+  placeParents('scott-alan-friedman')
+  const roger = nodeById.get('roger-alan-friedman')
+  if (roger) placeNear('ronald-j-friedman', roger.y + ROW_STEP)
+  placeParents('roger-alan-friedman')
+  placeParents('dorothy-june-grieco')
+  placeParents('helen-v-sidgmore')
+  placeParents('joseph-emanuel-sidgmor')
+
+  for (const person of familyGraph.people.values()) {
+    if (person.side !== 'paternal' && person.id !== 'james' && person.id !== 'clayton-friedman') continue
+    if (!placed.has(person.id)) {
+      const columnNodes = nodes.filter((node) => node.x === columnX(person.depth, person.side))
+      const desiredY = columnNodes.length
+        ? Math.max(...columnNodes.map((node) => node.y + node.height)) + ROW_GAP
+        : PAD_Y
+      placeNear(person.id, desiredY)
+    }
+    for (const parentId of [person.fatherId, person.motherId]) {
+      if (!parentId || !placed.has(parentId) || !placed.has(person.id)) continue
+      const edgeId = `parent:${person.id}:${parentId}`
+      if (edges.some((edge) => edge.id === edgeId)) continue
+      edges.push({
+        id: edgeId,
+        fromId: person.id,
+        toId: parentId,
+        kind: person.id === 'james' || person.side === 'paternal' ? 'parent' : 'sibling',
+        branch: familyGraph.people.get(parentId)?.branch ?? person.branch,
+      })
+    }
+    for (const spouseId of person.spouses) {
+      if (!placed.has(spouseId)) continue
+      const edgeId = `spouse:${person.id}:${spouseId}`
+      const reverseId = `spouse:${spouseId}:${person.id}`
+      if (edges.some((edge) => edge.id === edgeId || edge.id === reverseId)) continue
+      edges.push({
+        id: edgeId,
+        fromId: person.id,
+        toId: spouseId,
+        kind: 'spouse',
+        branch: person.branch,
+      })
+    }
   }
 }
 
@@ -296,18 +447,12 @@ function childrenOf(id: string): string[] {
 function finalizeLayout(nodes: LayoutNode[], edges: LayoutEdge[]): TreeLayout {
   const maxX = nodes.reduce((max, node) => Math.max(max, node.x + node.width), 0)
   const maxY = nodes.reduce((max, node) => Math.max(max, node.y + node.height), 0)
-  const deepest = nodes.reduce((max, node) => Math.max(max, node.depth), 0)
-  const columns = Array.from({ length: deepest + 1 }, (_, depth) => ({
-    depth,
-    x: columnX(depth),
-    label: generationHeader(depth),
-  }))
   return {
     nodes,
     edges,
     width: maxX + PAD_X,
     height: maxY + PAD_Y,
-    columns,
+    columns: layoutColumns(nodes),
   }
 }
 
@@ -322,13 +467,15 @@ export function buildTreeLayout(maxDepth = MAX_TREE_DEPTH): TreeLayout {
   const nodeById = new Map(nodes.map((node) => [node.id, node]))
 
   const addNode = (id: string, depth: number, y: number) => {
+    const side = sideOf(id)
     const node: LayoutNode = {
       id,
-      x: columnX(depth),
+      x: columnX(depth, side),
       y,
       width: CARD_W,
       height: CARD_H,
       depth,
+      side,
     }
     nodes.push(node)
     nodeById.set(id, node)
@@ -360,12 +507,12 @@ export function buildTreeLayout(maxDepth = MAX_TREE_DEPTH): TreeLayout {
 
   for (let depth = compactDepth + 1; depth <= maxDepth; depth += 1) {
     const ids = [...familyGraph.people.values()]
-      .filter((person) => person.depth === depth)
+      .filter((person) => person.depth === depth && person.side !== 'paternal')
       .map((person) => person.id)
     packColumn(depth, ids)
 
     for (const person of familyGraph.people.values()) {
-      if (person.depth !== depth) continue
+      if (person.depth !== depth || person.side === 'paternal') continue
       for (const spouseId of extraSpouseIds(person.id)) {
         if (placed.has(spouseId) || !placed.has(person.id)) continue
         const spouse = familyGraph.people.get(spouseId)
@@ -380,11 +527,12 @@ export function buildTreeLayout(maxDepth = MAX_TREE_DEPTH): TreeLayout {
               boxesOverlap(
                 {
                   id: spouseId,
-                  x: columnX(spouseDepth),
+                  x: columnX(spouseDepth, spouse.side),
                   y,
                   width: CARD_W,
                   height: CARD_H,
                   depth: spouseDepth,
+                  side: spouse.side,
                 },
                 node,
                 8,
@@ -399,16 +547,18 @@ export function buildTreeLayout(maxDepth = MAX_TREE_DEPTH): TreeLayout {
   }
 
   const leftovers = [...familyGraph.people.values()]
-    .filter((person) => !placed.has(person.id) && person.depth <= maxDepth)
+    .filter((person) => !placed.has(person.id) && person.depth <= maxDepth && person.side !== 'paternal')
     .sort((a, b) => a.depth - b.depth || a.name.localeCompare(b.name))
 
   for (const person of leftovers) {
-    const columnNodes = nodes.filter((node) => node.depth === person.depth)
+    const columnNodes = nodes.filter((node) => node.x === columnX(person.depth, person.side))
     const desiredY = columnNodes.length
       ? Math.max(...columnNodes.map((node) => node.y + node.height)) + ROW_GAP
       : PAD_Y
     addNode(person.id, person.depth, desiredY)
   }
+
+  appendPaternalLayout(nodes, edges, placed, nodeById)
 
   for (const node of nodes) {
     const person = familyGraph.people.get(node.id)

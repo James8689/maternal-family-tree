@@ -42,7 +42,39 @@ try {
     ),
   )
 
-  if (overlaps.length || missing.length || missingDocumented.length || documented.length !== 152) {
+  const nodesById = new Map(layoutMod.treeLayout.nodes.map((node) => [node.id, node]))
+  const james = nodesById.get('james')
+  const scott = nodesById.get('scott-alan-friedman')
+  const jenny = nodesById.get('jenny')
+  const paternalLeft = layoutMod.treeLayout.nodes
+    .filter((node) => familyMod.familyGraph.people.get(node.id)?.side === 'paternal')
+    .every((node) => james && node.x < james.x)
+  const maternalRight = layoutMod.treeLayout.nodes
+    .filter((node) => familyMod.familyGraph.people.get(node.id)?.side === 'maternal')
+    .every((node) => james && node.x > james.x)
+  const centered = Boolean(james && scott && jenny && scott.x < james.x && jenny.x > james.x)
+
+  console.log(
+    JSON.stringify(
+      {
+        paternalLeft,
+        maternalRight,
+        centered,
+      },
+      null,
+      2,
+    ),
+  )
+
+  if (
+    overlaps.length ||
+    missing.length ||
+    missingDocumented.length ||
+    documented.length !== 167 ||
+    !paternalLeft ||
+    !maternalRight ||
+    !centered
+  ) {
     process.exitCode = 1
   }
 } finally {

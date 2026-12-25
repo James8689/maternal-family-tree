@@ -83,43 +83,62 @@ export function cameraForNode(
   }
 }
 
+function frameNodes(
+  framed: LayoutNode[],
+  viewW: number,
+  viewH: number,
+  headerH: number,
+  minScale: number,
+  maxScale: number,
+): Camera {
+  const minX = Math.min(...framed.map((node) => node.x))
+  const minY = Math.min(...framed.map((node) => node.y))
+  const maxX = Math.max(...framed.map((node) => node.x + node.width))
+  const maxY = Math.max(...framed.map((node) => node.y + node.height))
+  const mobile = viewW < 760
+  const usableTop = headerH + 64
+  return fitBox(
+    { x: minX, y: minY, width: maxX - minX, height: maxY - minY },
+    viewW,
+    viewH,
+    {
+      top: usableTop,
+      right: mobile ? 18 : 36,
+      bottom: mobile ? 168 : 72,
+      left: mobile ? 18 : 36,
+    },
+    minScale,
+    maxScale,
+  )
+}
+
 export function homeCamera(
   nodes: LayoutNode[],
   viewW: number,
   viewH: number,
   headerH: number,
 ): Camera {
-  const jenny = nodes.find((node) => node.id === 'jenny') ?? nodes[0]
-  const framed = nodes.filter((node) => node.depth <= (viewW < 760 ? 3 : 4))
-  const minX = Math.min(...framed.map((node) => node.x))
-  const minY = Math.min(...framed.map((node) => node.y))
-  const maxX = Math.max(...framed.map((node) => node.x + node.width))
-  const maxY = Math.max(...framed.map((node) => node.y + node.height))
-  const boxH = maxY - minY
+  const ids = new Set(['james', 'clayton-friedman', 'scott-alan-friedman', 'jenny'])
+  const framed = nodes.filter((node) => ids.has(node.id))
   const mobile = viewW < 760
-  const usableTop = headerH + 64
-  const usableH = viewH - usableTop - (mobile ? 168 : 56)
+  return frameNodes(framed.length ? framed : nodes, viewW, viewH, headerH, mobile ? 0.4 : 0.52, 0.86)
+}
 
-  if (!mobile) {
-    const fitted = fitBox(
-      { x: minX, y: minY, width: maxX - minX, height: boxH },
-      viewW,
-      viewH,
-      { top: usableTop, right: 168, bottom: 56, left: 36 },
-      0.62,
-      0.86,
-    )
-    fitted.x += 112
-    return fitted
-  }
-
-  const scale = clamp(Math.min(0.64, usableH / boxH), 0.56, 0.68)
-  const x = 14 - (jenny.x - 6) * scale
-  const y =
-    boxH * scale <= usableH
-      ? usableTop + (usableH - boxH * scale) / 2 - minY * scale
-      : usableTop - minY * scale
-  return { x, y, scale }
+export function sideCamera(
+  nodes: LayoutNode[],
+  side: 'paternal' | 'maternal',
+  viewW: number,
+  viewH: number,
+  headerH: number,
+): Camera {
+  const mobile = viewW < 760
+  const maxDepth = mobile ? 2 : 4
+  const framed = nodes.filter(
+    (node) =>
+      node.id === 'james' ||
+      (node.side === side && node.depth <= maxDepth),
+  )
+  return frameNodes(framed.length ? framed : nodes, viewW, viewH, headerH, mobile ? 0.36 : 0.46, 0.78)
 }
 
 export function easeOutCubic(t: number): number {

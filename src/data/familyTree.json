@@ -8,7 +8,7 @@
     "probable": 12,
     "candidate": 4,
     "revolutionary_war_patriots": 6,
-    "total_source_links": 197
+    "total_source_links": 207
   },
   "corrections": [
     {
@@ -318,6 +318,12 @@
           "type": "cemetery_memorial",
           "url": "https://www.findagrave.com/memorial/23278028/ora_ellen-hancock",
           "proves": "Identifies Rhoma Marie Hancock Gulick (1904 to 1991) as the daughter of James Elwood Hancock (1870 to 1937) and Ora Ellen Goodwin (1877 to 1948), correcting the earlier assumption that William Theodore Hancock was her father."
+        },
+        {
+          "title": "1910 United States Census, Idaho, James E. and Ora E. Hancock household",
+          "type": "census",
+          "url": "https://archive.org/details/13thcensus1910po228unit/page/n557/mode/1up",
+          "proves": "Lists 6 year old Roma, also recorded as Rhoma, as the daughter in the Idaho household of James E. Hancock and Ora E. Hancock."
         }
       ],
       "generation": 3,
@@ -423,6 +429,18 @@
           "type": "cemetery_memorial",
           "url": "https://www.findagrave.com/memorial/23278028/ora_ellen-hancock",
           "proves": "Transcribes Indiana Marriages (1811 to 1959) p. 321, GS Film 001434557, showing James E. Hancock married Ora E. Goodwin on January 29, 1896 in Daviess County, Indiana, and names Rhoma Marie Hancock Gulick as their daughter."
+        },
+        {
+          "title": "1910 United States Census, Idaho, James E. and Ora E. Hancock household",
+          "type": "census",
+          "url": "https://archive.org/details/13thcensus1910po228unit/page/n557/mode/1up",
+          "proves": "Places James E. Hancock and Ora E. Hancock in the same Idaho household with 6 year old daughter Roma, confirming the parent child link to Rhoma Marie Hancock."
+        },
+        {
+          "title": "1880 United States Census, Jefferson Township, Pike County, Indiana, D.P.F. Hancock household",
+          "type": "census",
+          "url": "https://archive.org/details/10thcensus0304unit/page/n410/mode/1up",
+          "proves": "Lists 10 year old James as the son of D.P.F. Hancock and wife Mary E. in Jefferson Township, Pike County, Indiana."
         }
       ],
       "generation": 4,
@@ -564,6 +582,12 @@
           "type": "cemetery_memorial",
           "url": "https://www.findagrave.com/memorial/23278028/ora_ellen-hancock",
           "proves": "Gives exact birth date and place, death date and place, Hillcrest Cemetery burial in Weiser, Idaho, parents Jeremiah Vardeman Goodwin and Margaret Jane Barber, 1896 Daviess County marriage record, and children including Rhoma Marie Hancock Gulick."
+        },
+        {
+          "title": "1910 United States Census, Idaho, James E. and Ora E. Hancock household",
+          "type": "census",
+          "url": "https://archive.org/details/13thcensus1910po228unit/page/n557/mode/1up",
+          "proves": "Lists Ora E. Hancock as wife of James E. Hancock and mother of 6 year old daughter Roma in their Idaho household."
         }
       ],
       "generation": 4,
@@ -662,6 +686,12 @@
           "type": "military_reference",
           "url": "https://www.nps.gov/civilwar/search-battle-units-detail.htm?battleUnitCode=UIN0042RI",
           "proves": "Confirms the organization and service history of the 42nd Regiment, Indiana Infantry (1861 to 1865) in which Doc Hancock served."
+        },
+        {
+          "title": "1880 United States Census, Jefferson Township, Pike County, Indiana, D.P.F. Hancock household",
+          "type": "census",
+          "url": "https://archive.org/details/10thcensus0304unit/page/n410/mode/1up",
+          "proves": "Names D.P.F. Hancock as head of household and lists 10 year old James as his son, with wife Mary E. in the same Jefferson Township household."
         }
       ],
       "generation": 5,
@@ -813,6 +843,12 @@
           "type": "compiled_genealogy",
           "url": "https://www.wikitree.com/wiki/McCafferty-333",
           "proves": "Identifies Mary Ellen McCafferty as daughter of Green McCafferty and Letitia Gregory, citing 1850 and 1900 federal censuses for Harrison Township, Indiana."
+        },
+        {
+          "title": "1880 United States Census, Jefferson Township, Pike County, Indiana, D.P.F. Hancock household",
+          "type": "census",
+          "url": "https://archive.org/details/10thcensus0304unit/page/n410/mode/1up",
+          "proves": "Lists Mary E. as wife of D.P.F. Hancock and mother of 10 year old son James in Jefferson Township, Pike County, Indiana."
         }
       ],
       "generation": 5,
@@ -1690,6 +1726,12 @@
           "type": "gravestone",
           "url": "https://www.findagrave.com/memorial/207745400/benjamin-goodwin",
           "proves": "Links Mary Chapman Johnson (1785 to 1860) as mother of Benjamin Goodwin (1804 to 1877)."
+        },
+        {
+          "title": "1783 New Jersey marriage license index, Elijah Chapman and Achsah Borden",
+          "type": "marriage_index",
+          "url": "https://archive.org/download/jstor-1914646/1914646.pdf#page=2",
+          "proves": "Indexes the 1783 New Jersey marriage license of Elijah Chapman and Achsah Borden on the Chapman line connected to Mary Chapman and the Goodwin family."
         }
       ],
       "generation": 7,
@@ -2109,6 +2151,12 @@
           "type": "cemetery_memorial",
           "url": "https://www.findagrave.com/memorial/98541262/ferdinand-gulick",
           "proves": "Documents Coleman Hill Cemetery burial listing in Muhlenberg Township, Pickaway County, Ohio and Virginia Land Warrant #2586."
+        },
+        {
+          "title": "1832 Loudoun County, Virginia Chancery complaint, original PDF",
+          "type": "court_record",
+          "url": "https://old.lva.virginia.gov/ChanceryImg/107-Loudoun/Box031/107_1832_089_0002.pdf",
+          "proves": "Names Ferdinand Gulick as a child of John Gulick and identifies Leanah as the widow, confirming Ferdinand's parentage."
         }
       ],
       "generation": 8,
@@ -2589,6 +2637,12 @@
           "type": "cemetery_memorial",
           "url": "https://www.findagrave.com/memorial/157359131/john-gulick",
           "proves": "Documents John Gulick's parents Johannes Gulick and Reinshe Van Sicklen, Virginia State Archives death entry for son George Gulick, and 1808 Loudoun County probate."
+        },
+        {
+          "title": "1832 Loudoun County, Virginia Chancery complaint, original PDF",
+          "type": "court_record",
+          "url": "https://old.lva.virginia.gov/ChanceryImg/107-Loudoun/Box031/107_1832_089_0002.pdf",
+          "proves": "Names Ferdinand Gulick as a child of John Gulick and Leanah as widow, supporting John as Ferdinand's father."
         }
       ],
       "generation": 9,
@@ -2626,6 +2680,12 @@
           "type": "compiled_tree",
           "url": "https://www.wikitree.com/wiki/Gulick-159",
           "proves": "Documents Loudoun County Deed Book 2P p. 32 (Dec 1, 1807) executed by John Gulick and wife Lenah."
+        },
+        {
+          "title": "1832 Loudoun County, Virginia Chancery complaint, original PDF",
+          "type": "court_record",
+          "url": "https://old.lva.virginia.gov/ChanceryImg/107-Loudoun/Box031/107_1832_089_0002.pdf",
+          "proves": "Identifies Leanah as the widow of John Gulick and names Ferdinand Gulick among their children."
         }
       ],
       "generation": 9,

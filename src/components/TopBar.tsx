@@ -1,0 +1,51 @@
+import type { OverlayKind } from '../types'
+
+interface TopBarProps {
+  overlay: OverlayKind
+  onSearch: () => void
+  onOverlay: (kind: OverlayKind) => void
+}
+
+export function TopBar({ overlay, onSearch, onOverlay }: TopBarProps) {
+  return (
+    <header className="top-bar">
+      <div className="top-bar-brand">
+        <span className="brand-mark" aria-hidden="true" />
+        <div>
+          <strong>Solberg Line</strong>
+          <span>Jenny&apos;s maternal pedigree</span>
+        </div>
+      </div>
+      <div className="top-bar-actions">
+        <button
+          type="button"
+          className={overlay === 'search' ? 'pill-btn is-active' : 'pill-btn'}
+          onClick={onSearch}
+        >
+          Search
+        </button>
+        <button
+          type="button"
+          className={overlay === 'scope' ? 'pill-btn is-active' : 'pill-btn'}
+          onClick={() => onOverlay(overlay === 'scope' ? null : 'scope')}
+        >
+          Scope
+        </button>
+        <button
+          type="button"
+          className={overlay === 'patriots' ? 'pill-btn is-active' : 'pill-btn'}
+          onClick={() => onOverlay(overlay === 'patriots' ? null : 'patriots')}
+        >
+          Patriots
+        </button>
+        <button
+          type="button"
+          className={overlay === 'notes' ? 'pill-btn is-active' : 'pill-btn'}
+          onClick={() => onOverlay(overlay === 'notes' ? null : 'notes')}
+        >
+          Notes
+        </button>
+      </div>
+    </header>
+  )
+}

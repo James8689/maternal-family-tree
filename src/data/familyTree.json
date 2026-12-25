@@ -1,0 +1,3293 @@
+{
+  "generated_at_pt": "2026-12-24T18:16:00-08:00",
+  "summary": {
+    "total_people": 88,
+    "generations": 13,
+    "earliest_year": 1625,
+    "confirmed": 72,
+    "probable": 12,
+    "candidate": 4,
+    "revolutionary_war_patriots": 6,
+    "total_source_links": 197
+  },
+  "corrections": [
+    {
+      "title": "Rhoma Marie Hancock's True Parents (Hancock / Goodwin Line)",
+      "summary": "Online trees routinely list William Theodore Hancock and Mabel Margaret Clark as Rhoma Marie Hancock's parents. Find a Grave #23278028 (Ora Ellen Goodwin Hancock) and cemetery records prove William and Mabel were Rhoma's uncle and aunt; her real parents were James Elwood Hancock (1870 to 1937) and Ora Ellen Goodwin (1877 to 1948), unlocking the verified Goodwin and Barber line back to Aaron Goodwin (1753 to 1828)."
+    },
+    {
+      "title": "William Gulick (1794 to 1853) Separated from William Gano Gulick + 1625 Chain",
+      "summary": "Online trees often conflate our War of 1812 veteran William Gulick (1794 Hampshire County, VA to 1853 Madison County, OH, married Ivy Hannah Blue) with an unrelated William Gano Gulick (1786 to 1833). Primary wills, David E. Gulick's 1961 genealogy, and SAR Patriot P-171668 connect him straight up through Revolutionary War Pvt. Ferdinand Gulick (1756 to 1836) to Hendrick Gulick (born about 1625 in Nes, Ameland, Friesland; died 1653 in New Amsterdam/Gravesend)."
+    },
+    {
+      "title": "Zachariah Gulick's Two Wives Resolved by 1860 Illinois Census",
+      "summary": "FamilySearch attributes William Lawson Gulick's mother to Matilda Jane Taylor (Zachariah's later wife and mother of 1873 Missouri son Zachariah Taylor Gulick). The original 1860 Illinois census resolves this by placing 10 year old William Lawson Gulick with Zachariah and first wife Jane Gulick (Jane Pinkerton, m. 1845) alongside 63 year old Ivy Gulick (Ivy Hannah Blue) on the continuation page."
+    },
+    {
+      "title": "Lettitia Gregory Separated from Different Lettice Gregory Vance",
+      "summary": "Our Lettitia Letty Gregory (married Green McCafferty in 1830, later married widower Campbell A. Vance in 1860 in Daviess County, IN) is distinct from Find a Grave #59506146 (a different Lettice Gregory Vance who died in 1857)."
+    }
+  ],
+  "dinner_questions": [
+    {
+      "priority": "Highest Leverage",
+      "question": "What were Grandma Myrna's parents' first names, her full middle name (I.), or her mother's maiden surname in Puerto Rico?",
+      "why": "Even after scanning every 1950 Puerto Rico census schedule for Myrna and Mirna, post 1947 Puerto Rico birth records and her 1967 marriage certificate are not publicly indexed. Just one parent's first name or her maternal surname unlocks 4+ generations of Puerto Rico censuses (1910 to 1950) and Civil Registrations (1885 to 2001) immediately."
+    },
+    {
+      "priority": "Brother Confirmation",
+      "question": "Can Grandma Myrna or Jenny confirm brothers Hector (confirmed, NY / military), Victor (probable), and Ramon (candidate) plus their middle names?",
+      "why": "Middle names or military service branch for Hector and Victor will let us pull exact 1940 and 1950 Puerto Rico household schedules."
+    },
+    {
+      "priority": "Deep Line Verification",
+      "question": "Does anyone have family photos, Bible pages, or notes on Estel Gulick's 1961 Everett store or his trip to Puerto Rico to build Evelyn and Don Miller's A&W?",
+      "why": "Personal dates or photos round out the family story on the live tree alongside the newly confirmed 1905 Pullman birth record."
+    }
+  ],
+  "people": [
+    {
+      "id": "james",
+      "name": "James Friedman",
+      "lifespan": "Living",
+      "birth": "Living",
+      "death": "",
+      "places": "Oregon",
+      "generation": 0,
+      "relation": "Self",
+      "branch": "core",
+      "status": "confirmed",
+      "bio": "Starting point for this maternal family tree, tracing Jenny Solberg's ancestry across 13 documented generations back to 1625 New Amsterdam, 1677 New York, and 1702 Maryland.",
+      "sources": [],
+      "parents": [
+        "jenny"
+      ],
+      "spouses": [],
+      "children": []
+    },
+    {
+      "id": "jenny",
+      "name": "Jenny Solberg",
+      "lifespan": "Living",
+      "birth": "Living",
+      "death": "",
+      "places": "Salem, Oregon",
+      "generation": 1,
+      "relation": "Mother",
+      "branch": "core",
+      "status": "confirmed",
+      "bio": "Mother of James Friedman, based in the Salem, Oregon area. Active with Keystone Granite, West Hills Vineyards, and Horses Adaptive Riding and Therapy (HART). Daughter of Jim and Myrna Gulick, alongside sisters Lisa and Michelle.",
+      "sources": [
+        {
+          "title": "West Hills Vineyards About Page",
+          "type": "organization_profile",
+          "url": "https://www.westhillsvineyards.com/about",
+          "proves": "Confirms Jim and Myrna Gulick founded West Hills Vineyards in Salem, Oregon with their three daughters Lisa, Michelle, and Jennifer."
+        }
+      ],
+      "parents": [
+        "jim-gulick",
+        "myrna-vega"
+      ],
+      "spouses": [],
+      "children": [
+        "james"
+      ]
+    },
+    {
+      "id": "hector-vega",
+      "name": "Hector Vega",
+      "lifespan": "Born before 1948",
+      "birth": "before 1948",
+      "death": "",
+      "places": "Puerto Rico (probable)",
+      "branch": "vega",
+      "status": "confirmed",
+      "bio": "Hector Vega is an older brother of Myrna Vega. In 1966 he lived in New York, where Myrna and their mother stayed with him to shop for winter clothes before Myrna started at Radford College in Virginia. Family accounts note that Hector also served in the United States military.",
+      "sources": [
+        {
+          "title": "West Side Newspaper (Polk County / West Salem, OR), September 2022, Issue 16, p. 3",
+          "type": "newspaper_profile",
+          "url": "https://static1.squarespace.com/static/5d9e790872c5493e0a00bc69/t/630fa2b978bed854d1f53e8c/1661969099073/Sept+2022+-+WSN+16-compressed.pdf",
+          "proves": "Explicitly names Hector as Myrna's brother living in New York in 1966 when Myrna and her mother stayed with him before flying to Roanoke, Virginia."
+        }
+      ],
+      "generation": 2,
+      "relation": "Maternal Great Uncle (Grandma Myrna's Brother)",
+      "parents": [
+        "father-of-myrna-vega",
+        "mother-of-myrna-vega"
+      ],
+      "spouses": [],
+      "children": []
+    },
+    {
+      "id": "jim-gulick",
+      "name": "Jim Gulick",
+      "lifespan": "Living",
+      "birth": "Living",
+      "death": "",
+      "places": "Everett, WA; Puerto Rico; Salem, OR",
+      "generation": 2,
+      "relation": "Maternal Grandfather",
+      "branch": "core",
+      "status": "confirmed",
+      "bio": "Son of Estel Gulick and Rhoma Marie Hancock, and brother to Willard Bill Estel Gulick, Evelyn Miller, and Robert Bob Ray Gulick Sr. Met Myrna I. Vega in high school in Puerto Rico when Estel went down to build an A&W restaurant for Evelyn and Don Miller. Married Myrna in Puerto Rico, raised daughters Lisa, Michelle, and Jennifer in Salem, Oregon, and built 18 Chalet Restaurants, Keystone Granite, and West Hills Vineyards.",
+      "sources": [
+        {
+          "title": "Robert Ray Gulick Sr. Obituary (Restlawn Funeral Home, Sep 24, 2025)",
+          "type": "obituary",
+          "url": "https://www.restlawnfh.com/obituaries/robert-gulick",
+          "proves": "Directly names Jim (Myrna) Gulick as surviving brother of Robert Ray Gulick Sr. and son of Estel and Rhoma Gulick."
+        },
+        {
+          "title": "West Side Newspaper (Sep 2022, Issue 16), Jim and Myrna Gulick by LeRoy Hedberg",
+          "type": "newspaper_profile",
+          "url": "https://static1.squarespace.com/static/5d9e790872c5493e0a00bc69/t/630fa2b978bed854d1f53e8c/1661969099073/Sept+2022+-+WSN+16-compressed.pdf",
+          "proves": "Documents Jim and Myrna's meeting in Puerto Rico, marriage, and Salem business and family life."
+        }
+      ],
+      "parents": [
+        "estel-gulick",
+        "rhoma-marie-hancock"
+      ],
+      "spouses": [
+        "myrna-vega"
+      ],
+      "children": [
+        "jenny"
+      ]
+    },
+    {
+      "id": "myrna-vega",
+      "name": "Myrna I. Vega (Gulick)",
+      "lifespan": "Born 1948-05-11 (Living)",
+      "birth": "1948-05-11",
+      "death": "",
+      "places": "Puerto Rico",
+      "branch": "vega",
+      "status": "confirmed",
+      "bio": "Myrna I. Vega was born on May 11, 1948 and grew up in Puerto Rico, where she attended high school and met Jim Gulick when his family moved there to build an A&W restaurant. In 1966 she and her mother traveled to New York to stay with her brother Hector before she attended Radford College in Virginia, and she married Jim in Puerto Rico at age 19 before finishing her elementary education degree at Western Washington State College. She and Jim raised three daughters (Lisa, Michelle, and Jennifer) in Salem, Oregon, where they built 18 Chalet Restaurants, Keystone Granite, and West Hills Vineyards.",
+      "sources": [
+        {
+          "title": "West Side Newspaper (Polk County / West Salem, OR), September 2022, Issue 16, pp. 1 and 3, 'Jim and Myrna Gulick' by LeRoy Hedberg",
+          "type": "newspaper_profile",
+          "url": "https://static1.squarespace.com/static/5d9e790872c5493e0a00bc69/t/630fa2b978bed854d1f53e8c/1661969099073/Sept+2022+-+WSN+16-compressed.pdf",
+          "proves": "Confirms Myrna met Jim Gulick in high school in Puerto Rico, stayed with her brother Hector in New York with her mother before attending Radford College in Virginia, married Jim in Puerto Rico at age 19 (honeymooned at El Conquistador Resort), earned an elementary education degree at Western Washington State College, and raised daughters Lisa, Michelle, and Jennifer in Salem, Oregon while building 18 Chalet Restaurants, Keystone Granite, and West Hills Vineyards."
+        },
+        {
+          "title": "West Hills Vineyards, About",
+          "type": "organization_profile",
+          "url": "https://www.westhillsvineyards.com/about",
+          "proves": "Confirms Jim and Myrna Gulick founded West Hills Vineyards in Salem, Oregon with their three daughters Lisa, Michelle, and Jennifer."
+        },
+        {
+          "title": "Robert Ray Gulick Sr. Obituary (Sep 24, 2025), Restlawn Funeral Home",
+          "type": "obituary",
+          "url": "https://www.restlawnfh.com/obituaries/robert-gulick",
+          "proves": "Confirms Myrna is married to Jim Gulick, brother of Robert Ray Gulick Sr. and son of Estel and Rhoma Gulick."
+        },
+        {
+          "title": "Salem Statesman Journal, Dec 16, 2022, 'Winery owners restore West Salem farmhouse once home to governor, popular florist'",
+          "type": "newspaper_article",
+          "url": "https://www.statesmanjournal.com/story/news/2022/12/17/west-salem-oregon-house-governor-isaac-patterson-and-eola-acres-florist-west-hills-vineyards/69735616007/",
+          "proves": "Confirms Jim and Myrna Gulick as West Salem winery owners."
+        },
+        {
+          "title": "Oregon Corporate Profiles, Chalet Enterprises, Inc. and JLG 4, Inc.",
+          "type": "business_filing",
+          "url": "https://businessprofiles.com/details/chalet-enterprises-inc/OR-666594-84/myrna-gulick",
+          "proves": "Confirms Myrna Gulick and James Gulick as Oregon corporate officers in Salem, Oregon."
+        }
+      ],
+      "generation": 2,
+      "relation": "Maternal Grandmother",
+      "parents": [
+        "father-of-myrna-vega",
+        "mother-of-myrna-vega"
+      ],
+      "spouses": [
+        "jim-gulick"
+      ],
+      "children": [
+        "jenny"
+      ]
+    },
+    {
+      "id": "ramon-vega",
+      "name": "Ramon Vega",
+      "lifespan": "Dates unknown",
+      "birth": "",
+      "death": "",
+      "places": "Puerto Rico (probable)",
+      "branch": "vega",
+      "status": "candidate",
+      "bio": "Ramon Vega is noted in family recollection as possibly another brother of Myrna Vega alongside Hector and Victor. Primary records confirming his relationship to this household have not yet been found.",
+      "sources": [],
+      "generation": 2,
+      "relation": "Maternal Great Uncle (Grandma Myrna's Brother)",
+      "parents": [
+        "father-of-myrna-vega",
+        "mother-of-myrna-vega"
+      ],
+      "spouses": [],
+      "children": []
+    },
+    {
+      "id": "victor-vega",
+      "name": "Victor Vega",
+      "lifespan": "Dates unknown",
+      "birth": "",
+      "death": "",
+      "places": "Puerto Rico (probable)",
+      "branch": "vega",
+      "status": "probable",
+      "bio": "Victor Vega is identified through family knowledge as a brother of Myrna Vega and Hector Vega. Primary vital or obituary records linking him to Myrna and their parents have not yet been isolated from other Puerto Rican men of the same name.",
+      "sources": [],
+      "generation": 2,
+      "relation": "Maternal Great Uncle (Grandma Myrna's Brother)",
+      "parents": [
+        "father-of-myrna-vega",
+        "mother-of-myrna-vega"
+      ],
+      "spouses": [],
+      "children": []
+    },
+    {
+      "id": "estel-gulick",
+      "name": "Estel Gulick",
+      "lifespan": "1905 to after 1961",
+      "birth": "Nov 30, 1905, Pullman, Whitman County, Washington",
+      "death": "aft 1961",
+      "places": "Idaho or Washington, United States / Washington or Oregon, United States",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Born Estel Robert Gulick on November 30, 1905 in Pullman, Whitman County, Washington (later records use Estel M. and November 29), confirmed son of James Robert Gulick and Nellie Belle Miller. Married Rhoma Marie Hancock in 1927 in Weiser, Washington County, Idaho, and raised four children: Willard Bill Estel Gulick, Robert Bob Ray Gulick Sr., Evelyn Miller, and Jim Gulick. Operated Gulick's store at 3116 Rucker Avenue in Everett, Washington in 1961, and later traveled to Puerto Rico to build an A&W restaurant for Evelyn and Don Miller, where Jim met Myrna Vega.",
+      "sources": [
+        {
+          "title": "Robert Ray Gulick Sr. Obituary (Restlawn Funeral Home, Sep 24, 2025)",
+          "type": "obituary",
+          "url": "https://www.restlawnfh.com/obituaries/robert-gulick",
+          "proves": "Names Estel and Rhoma Gulick as parents of Robert Ray Gulick Sr. (b. Nov 3, 1940 Salem, OR), Willard Gulick, Evelyn Miller, and Jim (Myrna) Gulick, and confirms Bob grew up in Everett, WA."
+        },
+        {
+          "title": "Willard Gulick Obituary (The Oregonian, Sep 13, 2016)",
+          "type": "obituary",
+          "url": "https://obits.oregonlive.com/us/obituaries/oregon/name/willard-gulick-obituary?id=20786429",
+          "proves": "Confirms Willard Bill Estel Gulick was born Aug 31, 1930 in Pullman, Washington and died Aug 28, 2016 in Vancouver, Washington."
+        },
+        {
+          "title": "Seems Like Yesterday (Everett Herald / HeraldNet, Apr 27, 2011, quoting Apr 27, 1961)",
+          "type": "newspaper",
+          "url": "https://www.heraldnet.com/2011/04/27/seems-like-yesterday-3090/",
+          "proves": "Confirms Estel Gulick operated Gulick's store at 3116 Rucker Ave., Everett, Washington in April 1961."
+        },
+        {
+          "title": "Washington State Digital Archives, Whitman County Birth Entry: Estel Robert Gulick (Nov 30, 1905)",
+          "type": "vital_record",
+          "url": "https://digitalarchives.wa.gov/Record/View/2EA3E106E65C3225280F2DA3D507662E",
+          "proves": "Primary birth record naming James Gulick and Nellie Belle Miller as parents of Estel Robert Gulick, born Nov 30, 1905 in Pullman, Washington (upgrades parent link to confirmed)."
+        }
+      ],
+      "generation": 3,
+      "relation": "Maternal Great Grandparent",
+      "parents": [
+        "james-robert-gulick",
+        "nellie-belle-miller"
+      ],
+      "spouses": [
+        "rhoma-marie-hancock"
+      ],
+      "children": [
+        "jim-gulick"
+      ]
+    },
+    {
+      "id": "rhoma-marie-hancock",
+      "name": "Rhoma Marie Hancock",
+      "lifespan": "1904 to 1991",
+      "birth": "1904",
+      "death": "1991",
+      "places": "Indiana or Idaho, USA / USA",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "Rhoma Marie Hancock was born in 1904 as the daughter of James Elwood Hancock and Ora Ellen Goodwin. She married Estel Gulick in Weiser, Idaho in 1927 and raised four children including Jim, Willard, Evelyn, and Robert. She died in 1991.",
+      "sources": [
+        {
+          "title": "Ora Ellen Goodwin Hancock (1877 to 1948), Find a Grave Memorial #23278028",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/23278028/ora_ellen-hancock",
+          "proves": "Identifies Rhoma Marie Hancock Gulick (1904 to 1991) as the daughter of James Elwood Hancock (1870 to 1937) and Ora Ellen Goodwin (1877 to 1948), correcting the earlier assumption that William Theodore Hancock was her father."
+        }
+      ],
+      "generation": 3,
+      "relation": "Maternal Great Grandparent",
+      "parents": [
+        "james-elwood-hancock",
+        "ora-ellen-goodwin"
+      ],
+      "spouses": [
+        "estel-gulick"
+      ],
+      "children": [
+        "jim-gulick"
+      ]
+    },
+    {
+      "id": "father-of-myrna-vega",
+      "name": "Unknown Father of Myrna Vega (Mr. Vega)",
+      "lifespan": "Born circa 1905 to 1928",
+      "birth": "circa 1905 to 1928",
+      "death": "",
+      "places": "Puerto Rico (probable)",
+      "branch": "vega",
+      "status": "confirmed",
+      "bio": "Myrna Vega's father carried the Vega surname. He is not mentioned as present during Myrna's 1966 college trip or Jim Gulick's 1967 marriage proposal, and Myrna's mother's warning that a husband can die, become disabled, or divorce is consistent with him having passed away earlier, possibly matching the 1957 to 1958 Santurce death book lead. His given name awaits verification from paywalled Puerto Rico civil or passenger records or family knowledge.",
+      "sources": [
+        {
+          "title": "West Side Newspaper (Polk County / West Salem, OR), September 2022, Issue 16, p. 3",
+          "type": "newspaper_profile",
+          "url": "https://static1.squarespace.com/static/5d9e790872c5493e0a00bc69/t/630fa2b978bed854d1f53e8c/1661969099073/Sept+2022+-+WSN+16-compressed.pdf",
+          "proves": "Provides circumstantial context that Myrna's mother handled college travel and marriage consent alone in 1966 and 1967."
+        }
+      ],
+      "generation": 3,
+      "relation": "Maternal Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "mother-of-myrna-vega"
+      ],
+      "children": [
+        "myrna-vega",
+        "hector-vega",
+        "victor-vega",
+        "ramon-vega"
+      ]
+    },
+    {
+      "id": "mother-of-myrna-vega",
+      "name": "Unknown Mother of Myrna Vega (Mrs. Vega)",
+      "lifespan": "Born circa 1910 to 1930",
+      "birth": "circa 1910 to 1930",
+      "death": "",
+      "places": "Puerto Rico (probable)",
+      "branch": "vega",
+      "status": "confirmed",
+      "bio": "Myrna Vega's mother lived in Puerto Rico in 1966 and 1967, traveled with Myrna to New York to visit her son Hector and then to Roanoke for Radford College, and hosted Jim Gulick when he asked to marry Myrna in 1967. She insisted that Myrna promise to finish her college degree so she would always be self sufficient. Her given name and maiden surname are not yet confirmed in public records.",
+      "sources": [
+        {
+          "title": "West Side Newspaper (Polk County / West Salem, OR), September 2022, Issue 16, p. 3",
+          "type": "newspaper_profile",
+          "url": "https://static1.squarespace.com/static/5d9e790872c5493e0a00bc69/t/630fa2b978bed854d1f53e8c/1661969099073/Sept+2022+-+WSN+16-compressed.pdf",
+          "proves": "Confirms Myrna's mother lived in Puerto Rico in 1966 and 1967, traveled with Myrna to stay with brother Hector in New York and to Radford College, and required Myrna to promise to finish college before marrying Jim Gulick."
+        }
+      ],
+      "generation": 3,
+      "relation": "Maternal Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "father-of-myrna-vega"
+      ],
+      "children": [
+        "myrna-vega",
+        "hector-vega",
+        "victor-vega",
+        "ramon-vega"
+      ]
+    },
+    {
+      "id": "james-elwood-hancock",
+      "name": "James Elwood Hancock",
+      "lifespan": "1870 to 1937",
+      "birth": "1870",
+      "death": "1937",
+      "places": "Pike County, Indiana, USA / Idaho, USA",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "James Elwood Hancock was born in 1870 to Doctor Preston Franklin Hancock and Mary Ellen McCafferty in southern Indiana. He married Ora Ellen Goodwin on January 29, 1896 in Daviess County, Indiana, and later moved west with his family to Idaho. He died in 1937.",
+      "sources": [
+        {
+          "title": "Doctor Preston Franklin 'Doc' Hancock (1843 to 1911), Find a Grave Memorial #20282890",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/20282890/doctor_preston_franklin-hancock",
+          "proves": "Lists James Elwood Hancock (1870 to 1937) as a son of Doctor Preston Franklin Hancock and Mary Ellen McCafferty."
+        },
+        {
+          "title": "Mary Ellen McCafferty Hancock (1848 to 1907), Find a Grave Memorial #12608255",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/12608255",
+          "proves": "Lists James Elwood Hancock (1870 to 1937) as a son of Mary Ellen McCafferty Hancock."
+        },
+        {
+          "title": "Ora Ellen Goodwin Hancock (1877 to 1948), Find a Grave Memorial #23278028",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/23278028/ora_ellen-hancock",
+          "proves": "Transcribes Indiana Marriages (1811 to 1959) p. 321, GS Film 001434557, showing James E. Hancock married Ora E. Goodwin on January 29, 1896 in Daviess County, Indiana, and names Rhoma Marie Hancock Gulick as their daughter."
+        }
+      ],
+      "generation": 4,
+      "relation": "2nd Great Grandparent",
+      "parents": [
+        "doctor-preston-franklin-hancock",
+        "mary-ellen-mccafferty"
+      ],
+      "spouses": [
+        "ora-ellen-goodwin"
+      ],
+      "children": [
+        "rhoma-marie-hancock"
+      ]
+    },
+    {
+      "id": "james-robert-gulick",
+      "name": "James Robert Gulick",
+      "lifespan": "1872 to 1959",
+      "birth": "1872",
+      "death": "1959",
+      "places": "Missouri, United States / Idaho, Washington, or Oregon, United States",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Confirmed son of William Lawson Gulick and Amanda Jane Jones, born in 1872 in Missouri and recorded at age 8 in their 1880 Missouri census household. Married Nellie Belle Miller in Idaho in 1897 and raised his family across Whitman County, Washington and Washington County, Idaho, including son Estel Robert Gulick (born Nov 30, 1905 in Pullman). His 1959 Washington death certificate explicitly names William L. Gulick and Amanda Jones as his parents.",
+      "sources": [
+        {
+          "title": "FamilySearch Ancestors Profile: Iva M. Gulick (1898 to 1901, LZ9S-YMR)",
+          "type": "compiled_tree",
+          "url": "https://ancestors.familysearch.org/nl/LZ9S-YMR/iva-m.-gulick-1898-1901",
+          "proves": "Lists James Robert Gulick (1872 to 1959) and Nellie Belle Miller (1878 to 1959) as parents of Iva M. Gulick (18 Aug 1898 to 3 Nov 1901)."
+        },
+        {
+          "title": "MyTrees Family Preview: James Robert Gulick and Nellie B Miller married 1897 (wa003578)",
+          "type": "compiled_tree",
+          "url": "https://www.mytrees.com/ancestry-family/wa003578-10823/Family_Preview_for_James_Gulick_married_1897_to_Nellie_Miller_in_Idaho.html",
+          "proves": "Records James Robert Gulick (b. 1872 MO) and Nellie B. Miller (b. 1878 KS) married 1897 in Idaho with children Iva M. Gulick (b. 1898 WA), Boyd Elwin Gulick (b. 1900 ID), three other sons, and one other daughter."
+        },
+        {
+          "title": "Washington State Digital Archives, 1959 Death Certificate Transcription: James Robert Gulick",
+          "type": "vital_record",
+          "url": "https://digitalarchives.wa.gov/Record/View/35D115304363ACDF4098BED8CB94CA3A",
+          "proves": "Explicitly names William L. Gulick and Amanda Jones as parents of James Robert Gulick (upgrades link to confirmed)."
+        },
+        {
+          "title": "1880 U.S. Federal Census, Missouri (William L. and Amanda Gulick household)",
+          "type": "census",
+          "url": "https://archive.org/details/10thcensus0672unit/page/n32/mode/1up",
+          "proves": "Lists James, age 8, as son of William L. and Amanda Gulick in Missouri."
+        },
+        {
+          "title": "Washington State Digital Archives, Whitman County Birth Entry: Estel Robert Gulick (1905)",
+          "type": "vital_record",
+          "url": "https://digitalarchives.wa.gov/Record/View/2EA3E106E65C3225280F2DA3D507662E",
+          "proves": "Confirms James Gulick and Nellie Belle Miller as parents of Estel Robert Gulick."
+        }
+      ],
+      "generation": 4,
+      "relation": "2nd Great Grandparent",
+      "parents": [
+        "william-lawson-gulick",
+        "amanda-jane-jones"
+      ],
+      "spouses": [
+        "nellie-belle-miller"
+      ],
+      "children": [
+        "estel-gulick"
+      ]
+    },
+    {
+      "id": "nellie-belle-miller",
+      "name": "Nellie Belle Miller",
+      "lifespan": "1878 to 1959",
+      "birth": "1878, Kansas",
+      "death": "1959",
+      "places": "Kansas, United States / Idaho, Washington, or Oregon, United States",
+      "branch": "miller",
+      "status": "confirmed",
+      "bio": "Born in 1878 in Kansas and died in 1959. Married James Robert Gulick in Idaho in 1897; the 1905 Whitman County birth record confirms James and Nellie Belle Miller as parents of Estel Robert Gulick. Her own parents are treated as probable: the 1880 Kansas census page for the Samuel E. and Martha J. Miller household lists children Anna L. (7), Francis E. (5), and Mary J. (3), and does not visibly show Nellie. A direct record naming Nellie as their daughter is still needed.",
+      "sources": [
+        {
+          "title": "FamilySearch Ancestors Profile: Iva M. Gulick (1898 to 1901, LZ9S-YMR)",
+          "type": "compiled_tree",
+          "url": "https://ancestors.familysearch.org/nl/LZ9S-YMR/iva-m.-gulick-1898-1901",
+          "proves": "Records Nellie Belle Miller (1878 to 1959) as wife of James Robert Gulick and mother of Iva M. Gulick."
+        },
+        {
+          "title": "MyTrees Family Preview: James Robert Gulick and Nellie B Miller married 1897 (wa003578)",
+          "type": "compiled_tree",
+          "url": "https://www.mytrees.com/ancestry-family/wa003578-10823/Family_Preview_for_James_Gulick_married_1897_to_Nellie_Miller_in_Idaho.html",
+          "proves": "Records Nellie B. Miller (b. 1878 KS) married James Robert Gulick in 1897 in Idaho with six children."
+        },
+        {
+          "title": "1880 U.S. Federal Census, Kansas (Samuel E. and Martha J. Miller household, page n330)",
+          "type": "census",
+          "url": "https://archive.org/details/10thcensus0373unit/page/n330/mode/1up",
+          "proves": "Shows Samuel E. Miller, age 29, and Martha J. Miller, age 24, with children Anna L. (7), Francis E. (5), and Mary J. (3). Nellie B. is not visible in this household, so the parent link stays probable."
+        },
+        {
+          "title": "1880 U.S. Federal Census, Kansas (page n331, next household)",
+          "type": "census",
+          "url": "https://archive.org/details/10thcensus0373unit/page/n331/mode/1up",
+          "proves": "The next archive page begins with a different household. It does not visibly list Nellie B. Miller as a daughter of Samuel E. and Martha J. Miller."
+        },
+        {
+          "title": "Washington State Digital Archives, Whitman County Birth Entry: Estel Robert Gulick (1905)",
+          "type": "vital_record",
+          "url": "https://digitalarchives.wa.gov/Record/View/2EA3E106E65C3225280F2DA3D507662E",
+          "proves": "Confirms Nellie Belle Miller as mother of Estel Robert Gulick."
+        }
+      ],
+      "generation": 4,
+      "relation": "2nd Great Grandparent",
+      "parents": [
+        "samuel-e-miller-1849",
+        "martha-j-miller"
+      ],
+      "spouses": [
+        "james-robert-gulick"
+      ],
+      "children": [
+        "estel-gulick"
+      ]
+    },
+    {
+      "id": "ora-ellen-goodwin",
+      "name": "Ora Ellen Goodwin",
+      "lifespan": "1877 to 1948",
+      "birth": "15 Apr 1877, Daviess County, Indiana",
+      "death": "28 Oct 1948, Council, Adams County, Idaho",
+      "places": "15 Apr 1877, Daviess County, Indiana / 28 Oct 1948, Council, Adams County, Idaho",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "Ora Ellen Goodwin was born on April 15, 1877 in Daviess County, Indiana, the daughter of Jeremiah Vardeman Goodwin and Margaret Jane Barber. She married James Elwood Hancock on January 29, 1896 in Daviess County, Indiana, and was the mother of Rhoma Marie Hancock Gulick. She died on October 28, 1948 in Council, Adams County, Idaho, and is buried at Hillcrest Cemetery in Weiser, Washington County, Idaho.",
+      "sources": [
+        {
+          "title": "Ora Ellen Goodwin Hancock (1877 to 1948), Find a Grave Memorial #23278028",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/23278028/ora_ellen-hancock",
+          "proves": "Gives exact birth date and place, death date and place, Hillcrest Cemetery burial in Weiser, Idaho, parents Jeremiah Vardeman Goodwin and Margaret Jane Barber, 1896 Daviess County marriage record, and children including Rhoma Marie Hancock Gulick."
+        }
+      ],
+      "generation": 4,
+      "relation": "2nd Great Grandparent",
+      "parents": [
+        "jeremiah-vardeman-goodwin",
+        "margaret-jane-barber"
+      ],
+      "spouses": [
+        "james-elwood-hancock"
+      ],
+      "children": [
+        "rhoma-marie-hancock"
+      ]
+    },
+    {
+      "id": "amanda-jane-jones",
+      "name": "Amanda Jane Jones",
+      "lifespan": "1855 to 1940",
+      "birth": "1855",
+      "death": "1940",
+      "places": "Kentucky or Missouri, United States / Washington County, Idaho, United States",
+      "branch": "jones",
+      "status": "confirmed",
+      "bio": "Amanda Jane Jones was born on August 10, 1855, the daughter of Thomas Spicer Jones and Nancy Autry of Avilla, Jasper County, Missouri. She married William Lawson Gulick on October 8, 1871 in Jasper County and moved with him to Whitman County, Washington and Washington County, Idaho. She died in 1940 and is buried in Cambridge Cemetery in Cambridge, Idaho.",
+      "sources": [
+        {
+          "title": "History of Jasper County, Missouri (Mills & Company, 1883), Thomas Spicer Jones Biography",
+          "type": "county_history",
+          "url": "https://mygenealogyhound.com/missouri-biographies/mo-jasper-county-biographies/thomas-spicer-jones-genealogy-jasper-county-missouri-avilla-mo.html",
+          "proves": "Confirms Amanda J. Jones was born Aug 10, 1855 to Thomas Spicer Jones and Nancy Autry and was the wife of Wm. L. Gulick."
+        },
+        {
+          "title": "IDGenWeb Index to Known Deaths and Burials, Cambridge Area (Cambridge Museum)",
+          "type": "cemetery_index",
+          "url": "https://washington.idgenweb.org/cemcambridge.htm",
+          "proves": "Confirms gravestone burial in Cambridge Cemetery for Amanda Jane Gulick (1855 to 1940, Plot CAM 4B 23)."
+        },
+        {
+          "title": "FamilySearch Ancestors: William Lawson Gulick (1850 to 1929), ID K194-46X",
+          "type": "genealogy_index",
+          "url": "https://ancestors.familysearch.org/en/K194-46X/william-lawson-gulick-1850-1929",
+          "proves": "Records marriage of William Lawson Gulick and Amanda Jane Jones on 8 October 1871 in Jasper County, Missouri."
+        },
+        {
+          "title": "History of Jasper County, Missouri (1883), p. 912",
+          "type": "county_history",
+          "url": "https://archive.org/details/historyofjasperc00desm/page/912/mode/1up",
+          "proves": "Names Amanda Jane Jones's parents as Thomas Spicer Jones and Nancy Autry and confirms her marriage to William L. Gulick."
+        },
+        {
+          "title": "1880 U.S. Federal Census, Missouri (William L. and Amanda Gulick household)",
+          "type": "census",
+          "url": "https://archive.org/details/10thcensus0672unit/page/n32/mode/1up",
+          "proves": "Lists 8 year old son James in the household of William L. and Amanda Gulick."
+        },
+        {
+          "title": "Washington State Digital Archives, 1959 Death Certificate Transcription: James Robert Gulick",
+          "type": "vital_record",
+          "url": "https://digitalarchives.wa.gov/Record/View/35D115304363ACDF4098BED8CB94CA3A",
+          "proves": "Explicitly names Amanda Jones as mother of James Robert Gulick."
+        }
+      ],
+      "generation": 5,
+      "relation": "3rd Great Grandparent",
+      "parents": [
+        "thomas-spicer-jones",
+        "nancy-l-autry"
+      ],
+      "spouses": [
+        "william-lawson-gulick"
+      ],
+      "children": [
+        "james-robert-gulick"
+      ]
+    },
+    {
+      "id": "doctor-preston-franklin-hancock",
+      "name": "Doctor Preston Franklin Hancock",
+      "lifespan": "1843 to 1911",
+      "birth": "1843",
+      "death": "1911",
+      "places": "New Albany, Floyd County, Indiana, USA / Colorado, USA",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "Doctor Preston Franklin Hancock, known as Doc, was born on December 2, 1843 in New Albany, Floyd County, Indiana. He served four years with the 42nd Regiment, Indiana Volunteer Infantry during the Civil War and married Mary Ellen McCafferty in southern Indiana in September 1865 (recorded as 1863 in one secondary tree). He died on March 22, 1911 on a train near Denver, Colorado while returning to Indiana from Pendleton, Oregon, and is buried at Iva Cemetery in Pike County, Indiana.",
+      "sources": [
+        {
+          "title": "Doctor Preston Franklin 'Doc' Hancock (1843 to 1911), Find a Grave Memorial #20282890",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/20282890/doctor_preston_franklin-hancock",
+          "proves": "Documents exact birth and death dates, Iva Cemetery burial, 42nd Indiana Civil War service, marriage to Mary Ellen McCafferty, children including James Elwood Hancock, and parentage as son of James Hancock and Charity Dailey."
+        },
+        {
+          "title": "42nd Regiment, Indiana Infantry, National Park Service Civil War Battle Unit Details",
+          "type": "military_reference",
+          "url": "https://www.nps.gov/civilwar/search-battle-units-detail.htm?battleUnitCode=UIN0042RI",
+          "proves": "Confirms the organization and service history of the 42nd Regiment, Indiana Infantry (1861 to 1865) in which Doc Hancock served."
+        }
+      ],
+      "generation": 5,
+      "relation": "3rd Great Grandparent",
+      "parents": [
+        "james-hancock",
+        "charity-dailey"
+      ],
+      "spouses": [
+        "mary-ellen-mccafferty"
+      ],
+      "children": [
+        "james-elwood-hancock"
+      ]
+    },
+    {
+      "id": "jeremiah-vardeman-goodwin",
+      "name": "Jeremiah Vardeman Goodwin",
+      "lifespan": "1848 to 1920",
+      "birth": "7 Apr 1848, Indiana",
+      "death": "26 Jun 1920, Veal, Daviess County, Indiana",
+      "places": "7 Apr 1848, Indiana / 26 Jun 1920, Veal, Daviess County, Indiana",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "Jeremiah Vardeman Goodwin was born on April 7, 1848, the son of Benjamin Goodwin and Drucilla Davis. He married Margaret Jane Barber in Daviess County, Indiana and farmed in Veal Township, where they raised Ora Ellen Goodwin and her siblings. He died in Veal, Daviess County, Indiana on June 26, 1920.",
+      "sources": [
+        {
+          "title": "Ora Ellen Goodwin Hancock (1877 to 1948), Find a Grave Memorial #23278028",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/23278028/ora_ellen-hancock",
+          "proves": "Identifies Jeremiah Vardeman Goodwin (1848 to 1920) as father of Ora Ellen Goodwin."
+        },
+        {
+          "title": "Carolina Cousins #122106: Jeremiah Verdemon Goodwin (citing Indiana Death Certificates)",
+          "type": "vital_record_transcription",
+          "url": "https://carolinacousins.org/g122/p122106.htm",
+          "proves": "Birth 7 Apr 1848, death 26 Jun 1920 Veal, Daviess County, IN, parents Benjamin Goodwin and Drucilla Davis, wife Margaret Jane Barber."
+        }
+      ],
+      "generation": 5,
+      "relation": "3rd Great Grandparent",
+      "parents": [
+        "benjamin-goodwin-1804",
+        "drucilla-davis-1804"
+      ],
+      "spouses": [
+        "margaret-jane-barber"
+      ],
+      "children": [
+        "ora-ellen-goodwin"
+      ]
+    },
+    {
+      "id": "margaret-jane-barber",
+      "name": "Margaret Jane Barber",
+      "lifespan": "1853 to 1942",
+      "birth": "10 Apr 1853, Washington, Daviess County, Indiana",
+      "death": "25 Nov 1942, Washington, Daviess County, Indiana",
+      "places": "10 Apr 1853, Washington, Daviess County, Indiana / 25 Nov 1942, Washington, Daviess County, Indiana",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "Margaret Jane Barber was born in Washington, Daviess County, Indiana on April 10, 1853 to Samuel Barber and Ellen Barber. She married Jeremiah Vardeman Goodwin and lived in Daviess County until her death at age 89 on November 25, 1942. She is buried in Mount Gilead Cemetery in Glendale, Daviess County, Indiana.",
+      "sources": [
+        {
+          "title": "Ora Ellen Goodwin Hancock (1877 to 1948), Find a Grave Memorial #23278028",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/23278028/ora_ellen-hancock",
+          "proves": "Identifies Margaret Jane Barber (1853 to 1942) as mother of Ora Ellen Goodwin."
+        },
+        {
+          "title": "Carolina Cousins #122107: Margaret Jane Barber (citing Indiana Death Certificate)",
+          "type": "vital_record_transcription",
+          "url": "https://carolinacousins.org/g122/p122107.htm",
+          "proves": "Indiana Death Certificate proves birth 10 Apr 1853 Washington, IN, death 25 Nov 1942, burial Mount Gilead Cemetery, spouse Jerry V. Goodwin, and parents Samuel Barber and Ellen Barber."
+        },
+        {
+          "title": "Find a Grave #229639933 Ellen Horrall Barber (1827 to 1885)",
+          "type": "record",
+          "url": "https://www.findagrave.com/memorial/229639933/ellen-barber",
+          "proves": "Lists Margaret Jane Barber Goodwin (1853 to 1942) among the children of Ellen Horrall Barber, and names Ellen's parents as William Buckey Horrall Jr. and Margaret Stone."
+        }
+      ],
+      "generation": 5,
+      "relation": "3rd Great Grandparent",
+      "parents": [
+        "samuel-barber-indiana",
+        "ellen-horrall-barber-1827"
+      ],
+      "spouses": [
+        "jeremiah-vardeman-goodwin"
+      ],
+      "children": [
+        "ora-ellen-goodwin"
+      ]
+    },
+    {
+      "id": "martha-j-miller",
+      "name": "Martha J. Miller",
+      "lifespan": "1850s to unknown",
+      "birth": "Mid 1850s",
+      "death": "Unknown",
+      "places": "Kansas",
+      "branch": "miller",
+      "status": "confirmed",
+      "bio": "Wife of Samuel E. Miller. The 1880 Kansas census lists Martha J. Miller, age 24, born in Illinois, in the Drywood Township, Bourbon County household with Samuel. The children listed there are Anna L. (7), Francis E. (5), and Mary J. (3). Nellie B. is not visible, so Martha is a probable mother of Nellie Belle Miller rather than a confirmed one. Her maiden name and her own parents remain open.",
+      "sources": [
+        {
+          "title": "1880 U.S. Federal Census, Kansas (Samuel E. and Martha J. Miller household, p. 330)",
+          "type": "census",
+          "url": "https://archive.org/details/10thcensus0373unit/page/n330/mode/1up",
+          "proves": "Lists Samuel E. Miller and wife Martha J. Miller with children Anna L. (7), Francis E. (5), and Mary J. (3). Nellie B. is not visible in this household."
+        },
+        {
+          "title": "1880 U.S. Federal Census, Kansas (page n331, next household)",
+          "type": "census",
+          "url": "https://archive.org/details/10thcensus0373unit/page/n331/mode/1up",
+          "proves": "The next archive page begins with a different household and does not continue a listing of Nellie B. Miller."
+        }
+      ],
+      "generation": 5,
+      "relation": "3rd Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "samuel-e-miller-1849"
+      ],
+      "children": [
+        "nellie-belle-miller"
+      ]
+    },
+    {
+      "id": "mary-ellen-mccafferty",
+      "name": "Mary Ellen McCafferty",
+      "lifespan": "1845 to 1907",
+      "birth": "1845",
+      "death": "1907",
+      "places": "Harrison Township, Daviess County, Indiana, USA / Jefferson Township, Pike County, Indiana, USA",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "Mary Ellen McCafferty was born on December 20, 1845 (inscribed December 20, 1848 on her Find a Grave memorial) in Harrison Township, Daviess County, Indiana, to Green McCafferty and Lettitia Gregory. She married Civil War veteran Doctor Preston Franklin Hancock in September 1865 (recorded as 1863 on WikiTree) and bore ten children including James Elwood Hancock. She died on March 11, 1907 in Jefferson Township, Pike County, Indiana, and is buried at Iva Cemetery.",
+      "sources": [
+        {
+          "title": "Mary Ellen McCafferty Hancock (1848 to 1907), Find a Grave Memorial #12608255",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/12608255",
+          "proves": "Confirms death date March 11, 1907 in Jefferson Township, Pike County, Indiana, Iva Cemetery burial, spouse Doctor Preston Franklin Hancock, and children including James Elwood Hancock."
+        },
+        {
+          "title": "Mary Ellen (McCafferty) Hancock (1845 to 1907), WikiTree Profile McCafferty-333",
+          "type": "compiled_genealogy",
+          "url": "https://www.wikitree.com/wiki/McCafferty-333",
+          "proves": "Identifies Mary Ellen McCafferty as daughter of Green McCafferty and Letitia Gregory, citing 1850 and 1900 federal censuses for Harrison Township, Indiana."
+        }
+      ],
+      "generation": 5,
+      "relation": "3rd Great Grandparent",
+      "parents": [
+        "green-mccafferty",
+        "lettitia-gregory"
+      ],
+      "spouses": [
+        "doctor-preston-franklin-hancock"
+      ],
+      "children": [
+        "james-elwood-hancock"
+      ]
+    },
+    {
+      "id": "samuel-e-miller-1849",
+      "name": "Samuel E. Miller",
+      "lifespan": "Born 1849",
+      "birth": "abt. 1849, Macoupin County, Illinois",
+      "death": "unknown",
+      "places": "abt. 1849, Macoupin County, Illinois / unknown",
+      "branch": "miller",
+      "status": "confirmed",
+      "bio": "Samuel E. Miller was born about 1849 to 1851 in Illinois and appeared at age one in the household of Martin and Jane Miller in the 1850 Macoupin County, Illinois federal census. In 1880 he and Martha J. Miller headed a household in Drywood Township, Bourbon County, Kansas. That household lists children Anna L. (7), Francis E. (5), and Mary J. (3), and does not visibly show Nellie Belle Miller, born 1878. The link from Nellie to Samuel and Martha is therefore probable until a record that names Nellie is found.",
+      "sources": [
+        {
+          "title": "1850 U.S. Census, Macoupin County, Illinois, pp. 197B to 198A (31 Aug 1850)",
+          "type": "census_transcription",
+          "url": "https://macoupin.illinoisgenweb.org/census/1850census/198a.html",
+          "proves": "Lists Samuel E. Miller, age 1, male, born in Illinois, in the Martin Miller household."
+        },
+        {
+          "title": "1880 U.S. Federal Census, Kansas (Samuel E. and Martha J. Miller household, pp. 330 to 331)",
+          "type": "census",
+          "url": "https://archive.org/details/10thcensus0373unit/page/n330/mode/1up",
+          "proves": "Shows the Samuel E. and Martha J. Miller household in Bourbon County, Kansas, with children Anna L., Francis E., and Mary J. Nellie B. is not visible, so this does not confirm Samuel as Nellie's father."
+        },
+        {
+          "title": "1870 U.S. Federal Census (Martin and Jane Miller household)",
+          "type": "census",
+          "url": "https://archive.org/details/populationschedu0429unit/page/n24/mode/1up",
+          "proves": "Places Samuel E. Miller in the household of Martin and Jane Miller (confirms parent link)."
+        }
+      ],
+      "generation": 5,
+      "relation": "3rd Great Grandparent",
+      "parents": [
+        "martin-miller-1811",
+        "jane-mckinley-scott-1815"
+      ],
+      "spouses": [
+        "martha-j-miller"
+      ],
+      "children": [
+        "nellie-belle-miller"
+      ]
+    },
+    {
+      "id": "william-lawson-gulick",
+      "name": "William Lawson Gulick",
+      "lifespan": "1850 to 1929",
+      "birth": "1850",
+      "death": "1929",
+      "places": "Madison Township, Fayette County, Ohio, United States / Payette, Payette County, Idaho, United States",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Born August 27, 1850 in Madison Township, Fayette County, Ohio, and died in 1929. The original 1860 Illinois federal census places 10 year old William Lawson Gulick in the household of Zachariah and Jane Gulick (supporting first wife Jane Pinkerton over FamilySearch's later attribution to Matilda Jane Taylor) alongside 63 year old grandmother Ivy Gulick (Ivy Hannah Blue). Married Amanda Jane Jones on October 8, 1871 in Jasper County, Missouri, and later migrated to Whitman County, Washington and Cambridge, Idaho.",
+      "sources": [
+        {
+          "title": "IDGenWeb Index to Known Deaths and Burials, Cambridge Area (Cambridge Museum)",
+          "type": "cemetery_index",
+          "url": "https://washington.idgenweb.org/cemcambridge.htm",
+          "proves": "Confirms gravestone burial in Cambridge Cemetery, Washington County, Idaho for William Gulick (1850 to 1929, Plot CAM 4B 22) beside Amanda Jane Gulick (1855 to 1940, Plot CAM 4B 23)."
+        },
+        {
+          "title": "History of Jasper County, Missouri (Mills & Company, 1883), Thomas Spicer Jones Biography",
+          "type": "county_history",
+          "url": "https://mygenealogyhound.com/missouri-biographies/mo-jasper-county-biographies/thomas-spicer-jones-genealogy-jasper-county-missouri-avilla-mo.html",
+          "proves": "Explicitly identifies Amanda J. Jones (b. Aug 10, 1855) as the wife of Wm. L. Gulick."
+        },
+        {
+          "title": "FamilySearch Ancestors Profile: William Lawson Gulick (1850 to 1929, K194-46X)",
+          "type": "compiled_tree",
+          "url": "https://ancestors.familysearch.org/en/K194-46X/william-lawson-gulick-1850-1929",
+          "proves": "Documents birth 27 Aug 1850 in Madison Twp, Fayette, OH to Zachariah Gulick and Matilda Jane Taylor, marriage 8 Oct 1871 in Jasper Co., MO, 1900 Ewartsville WA and 1910 Cambridge ID residences, and death 3 Sep 1929 in Payette, ID."
+        },
+        {
+          "title": "1860 U.S. Federal Census, Illinois (Zachariah and Jane Gulick household, p. 408)",
+          "type": "census",
+          "url": "https://archive.org/details/populationschedu160unit/page/n408/mode/1up",
+          "proves": "Places 10 year old William Lawson Gulick in the household of Zachariah and Jane Gulick, supporting first wife Jane Pinkerton as his mother."
+        },
+        {
+          "title": "1860 U.S. Federal Census, Illinois (continuation page 409, Ivy Gulick in household)",
+          "type": "census",
+          "url": "https://archive.org/details/populationschedu160unit/page/n409/mode/1up",
+          "proves": "Shows 63 year old Ivy Gulick (Ivy Hannah Blue) living in the same Zachariah Gulick household."
+        },
+        {
+          "title": "1880 U.S. Federal Census, Missouri (William L. and Amanda Gulick household)",
+          "type": "census",
+          "url": "https://archive.org/details/10thcensus0672unit/page/n32/mode/1up",
+          "proves": "Confirms James (age 8) as son of William L. and Amanda Gulick."
+        }
+      ],
+      "generation": 5,
+      "relation": "3rd Great Grandparent",
+      "parents": [
+        "zachariah-gulick",
+        "jane-pinkerton-1823"
+      ],
+      "spouses": [
+        "amanda-jane-jones"
+      ],
+      "children": [
+        "james-robert-gulick"
+      ]
+    },
+    {
+      "id": "benjamin-goodwin-1804",
+      "name": "Benjamin Goodwin",
+      "lifespan": "1804 to 1877",
+      "birth": "20 Jul or 17 Aug 1804, Champaign County, Ohio",
+      "death": "11 Aug 1877, Daviess County, Indiana",
+      "places": "20 Jul or 17 Aug 1804, Champaign County, Ohio / 11 Aug 1877, Daviess County, Indiana",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "Benjamin Goodwin was born in Champaign County, Ohio in 1804 to Aaron Goodwin and Mary Chapman. He married Drucilla Davis in Washington, Daviess County, Indiana in January 1824 and raised eleven children including Jeremiah Vardeman Goodwin. He died on August 11, 1877 and is buried in Union Cemetery, South Washington, Daviess County, Indiana.",
+      "sources": [
+        {
+          "title": "Find a Grave #207745400: Benjamin Goodwin (1804 to 1877)",
+          "type": "gravestone",
+          "url": "https://www.findagrave.com/memorial/207745400/benjamin-goodwin",
+          "proves": "Birth in Champaign County, OH, death 11 Aug 1877 Daviess County, IN, burial Union Cemetery, mother Mary Chapman, wife Drucilla Davis, son Jeremiah Vardeman Goodwin."
+        },
+        {
+          "title": "Carolina Cousins #122109: Benjamin Goodwin",
+          "type": "genealogy_compilation",
+          "url": "https://carolinacousins.org/g122/p122109.htm",
+          "proves": "Parents Aaron Goodwin (1753 to 1828) and Mary Chapman; marriage to Drucilla Davis in Jan 1824."
+        }
+      ],
+      "generation": 6,
+      "relation": "4th Great Grandparent",
+      "parents": [
+        "aaron-goodwin-1753",
+        "mary-chapman-goodwin-1785"
+      ],
+      "spouses": [
+        "drucilla-davis-1804"
+      ],
+      "children": [
+        "jeremiah-vardeman-goodwin"
+      ]
+    },
+    {
+      "id": "charity-dailey",
+      "name": "Charity Dailey",
+      "lifespan": "1810 to 1877",
+      "birth": "1810",
+      "death": "1877",
+      "places": "Athens County, Ohio, USA / Pike County, Indiana, USA",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "Charity Dailey, also spelled Daily, was born about 1810 to 1812 in Athens County, Ohio, and moved with the Daily family to Floyd County, Indiana. She married James Hancock on May 29 or 30, 1832 in Floyd County, Indiana, and later settled in Jefferson Township, Pike County, Indiana. She died in 1877 and is buried at Iva Cemetery in Pike County, Indiana.",
+      "sources": [
+        {
+          "title": "James Hancock (1794 to 1871), WikiTree Profile Hancock-14658",
+          "type": "compiled_genealogy_with_citations",
+          "url": "https://www.wikitree.com/wiki/Hancock-14658",
+          "proves": "Cites 1832 Floyd County, Indiana marriage record (FamilySearch XX11-R22) and 1860 U.S. Census (FamilySearch M4NN-6CS) for James and Charity Hancock."
+        },
+        {
+          "title": "Silas W Daily (1786 to 1848), Find a Grave Memorial #134997335",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/134997335/silas_w-daily",
+          "proves": "Lists Charity Daily Hancock (1812 to 1877) as a daughter of Silas W. Daily and Priscilla D. Rogers."
+        },
+        {
+          "title": "Doctor Preston Franklin 'Doc' Hancock (1843 to 1911), Find a Grave Memorial #20282890",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/20282890/doctor_preston_franklin-hancock",
+          "proves": "Names Charity Dailey as mother of Doctor Preston Franklin Hancock."
+        }
+      ],
+      "generation": 6,
+      "relation": "4th Great Grandparent",
+      "parents": [
+        "silas-w-dailey",
+        "priscilla-d-rogers"
+      ],
+      "spouses": [
+        "james-hancock"
+      ],
+      "children": [
+        "doctor-preston-franklin-hancock"
+      ]
+    },
+    {
+      "id": "drucilla-davis-1804",
+      "name": "Drucilla Davis",
+      "lifespan": "1804 to 1875",
+      "birth": "25 Nov 1804, Maysville, Mason County, Kentucky",
+      "death": "6 Nov 1875, Daviess County, Indiana",
+      "places": "25 Nov 1804, Maysville, Mason County, Kentucky / 6 Nov 1875, Daviess County, Indiana",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "Drucilla Davis was born in Maysville, Mason County, Kentucky in November 1804, the daughter of Levi P. Davis and Ellender Miller. She married Benjamin Goodwin in Washington, Daviess County, Indiana in January 1824 and was the mother of eleven children. She died in Daviess County on November 6, 1875.",
+      "sources": [
+        {
+          "title": "FamilySearch Ancestors 97TX-X4G: Drucilla Davis (1804 to 1875)",
+          "type": "familysearch_ancestor",
+          "url": "https://ancestors.familysearch.org/en/97TX-X4G/drucilla-davis-1804-1875",
+          "proves": "Birth 25 Nov 1804 Maysville, Mason County, KY, parents Levi P. Davis and Ellender Miller, marriage to Benjamin Goodwin in Jan 1824 Daviess County, IN."
+        },
+        {
+          "title": "WikiTree Davis-47957: Drucilla Davis (1804 to 1875)",
+          "type": "wikitree",
+          "url": "https://www.wikitree.com/wiki/Davis-47957",
+          "proves": "Marriage 23 Jan 1824 Washington, Daviess County, IN to Benjamin Goodwin and list of eleven children."
+        }
+      ],
+      "generation": 6,
+      "relation": "4th Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "benjamin-goodwin-1804"
+      ],
+      "children": [
+        "jeremiah-vardeman-goodwin"
+      ]
+    },
+    {
+      "id": "green-mccafferty",
+      "name": "Green McCafferty",
+      "lifespan": "1804 to 1855",
+      "birth": "1804",
+      "death": "1855",
+      "places": "Union or Newberry County, South Carolina, USA / Harrison Township, Daviess County, Indiana, USA",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "Green McCafferty was born about 1804 in South Carolina and settled in Harrison Township, Daviess County, Indiana. He married Lettitia Gregory on February 3, 1830 in Daviess County, Indiana, and was enumerated as a 44 year old South Carolina native in the 1850 federal census of Harrison Township. He died on November 13, 1855 in Harrison Township, Daviess County, Indiana.",
+      "sources": [
+        {
+          "title": "Green McCafferty (abt.1804 to 1855), WikiTree Profile McCafferty-206",
+          "type": "compiled_genealogy_with_citations",
+          "url": "https://www.wikitree.com/wiki/McCafferty-206",
+          "proves": "Cites Indiana Marriages 1811 to 2019 (p. 97, FHL 001433573, FamilySearch Record XX5P-NY2) for February 3, 1830 marriage to Latitia Gregory in Daviess County, and 1850 U.S. Census (NARA M432, FamilySearch Record MHVK-2XD) in Harrison Township, Daviess County, Indiana."
+        },
+        {
+          "title": "McCafferty, George Washington, Daviess County Historical Society",
+          "type": "historical_society_record",
+          "url": "https://daviesscounty.pastperfectonline.com/byperson?keyword=McCafferty%2C%20George%20Washington",
+          "proves": "Confirms Green McCafferty (1804 to 1855) and Lettica 'Letty' Gregory as parents of Daviess County Treasurer George Washington McCafferty (1830 to 1922)."
+        },
+        {
+          "title": "McCafferty, Green, Daviess County Historical Society",
+          "type": "historical_society_record",
+          "url": "https://daviesscounty.pastperfectonline.com/byperson?keyword=McCafferty%2C%20Green",
+          "proves": "Indexes Green McCafferty in the Daviess County Historical Society archive."
+        }
+      ],
+      "generation": 6,
+      "relation": "4th Great Grandparent",
+      "parents": [
+        "john-mccafferty"
+      ],
+      "spouses": [
+        "lettitia-gregory"
+      ],
+      "children": [
+        "mary-ellen-mccafferty"
+      ]
+    },
+    {
+      "id": "james-hancock",
+      "name": "James Hancock",
+      "lifespan": "1794 to 1871",
+      "birth": "1794",
+      "death": "1871",
+      "places": "Randolph County, North Carolina, USA / Jefferson Township, Pike County, Indiana, USA",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "James Hancock was born on February 23, 1794 in Randolph County, North Carolina, and migrated to southern Indiana. He married Charity Dailey in Floyd County, Indiana on May 29 or 30, 1832, and appeared with her in the 1860 federal census in Indiana. He died on January 4, 1871 in Jefferson Township, Pike County, Indiana, and is buried at Iva Cemetery in Iva, Pike County.",
+      "sources": [
+        {
+          "title": "James Hancock (1794 to 1871), WikiTree Profile Hancock-14658",
+          "type": "compiled_genealogy_with_citations",
+          "url": "https://www.wikitree.com/wiki/Hancock-14658",
+          "proves": "Cites Indiana Marriages 1811 to 2019 (FamilySearch Record XX11-R22) for James Hancock and Charity Dailey on May 29, 1832, the 1860 U.S. Census (FamilySearch Record M4NN-6CS), and Iva Cemetery burial."
+        },
+        {
+          "title": "Doctor Preston Franklin 'Doc' Hancock (1843 to 1911), Find a Grave Memorial #20282890",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/20282890/doctor_preston_franklin-hancock",
+          "proves": "Links James Hancock (1794 to 1871) as father of Doctor Preston Franklin Hancock and spouse of Charity Daily Hancock."
+        }
+      ],
+      "generation": 6,
+      "relation": "4th Great Grandparent",
+      "parents": [
+        "vachel-hancock"
+      ],
+      "spouses": [
+        "charity-dailey"
+      ],
+      "children": [
+        "doctor-preston-franklin-hancock"
+      ]
+    },
+    {
+      "id": "jane-mckinley-scott-1815",
+      "name": "Jane McKinley Scott",
+      "lifespan": "1815 to 1850",
+      "birth": "abt. 1815, North Carolina",
+      "death": "after 1850",
+      "places": "abt. 1815, North Carolina / after 1850",
+      "branch": "miller",
+      "status": "confirmed",
+      "bio": "Jane McKinley Scott was born in North Carolina about 1815 and married Martin Miller in Putnam County, Indiana on April 28, 1831. She was enumerated at age 35 with Martin and nine children in Macoupin County, Illinois in August 1850.",
+      "sources": [
+        {
+          "title": "1850 U.S. Census, Macoupin County, Illinois, p. 197B",
+          "type": "census_transcription",
+          "url": "https://macoupin.illinoisgenweb.org/census/1850census/197b.html",
+          "proves": "Enumerated as June [Jane] Miller, age 35, born in North Carolina, in Martin Miller household."
+        },
+        {
+          "title": "FamilySearch Ancestors LDYS-R42: Martin Miller",
+          "type": "familysearch_ancestor",
+          "url": "https://ancestors.familysearch.org/zh-Hant/LDYS-R42/martin-miller-1811-1890",
+          "proves": "Full name Jane McKinley Scott and marriage on 28 Apr 1831 in Putnam County, Indiana."
+        }
+      ],
+      "generation": 6,
+      "relation": "4th Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "martin-miller-1811"
+      ],
+      "children": [
+        "samuel-e-miller-1849"
+      ]
+    },
+    {
+      "id": "jane-pinkerton-1823",
+      "name": "Jane Pinkerton",
+      "lifespan": "1823 to 1855",
+      "birth": "3 Oct 1823 (or 1812), Ohio",
+      "death": "1855 or 1867",
+      "places": "3 Oct 1823 (or 1812), Ohio / 1855 or 1867",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "First wife of Zachariah Gulick, married January 15, 1845 in Fayette County, Ohio, and daughter of William C. Pinkerton and Cynthia McCoy. The original 1860 Illinois federal census places 10 year old William Lawson Gulick in the household of Zachariah and Jane Gulick, resolving the online tree conflict in Jane's favor over Zachariah's later wife Matilda Jane Taylor.",
+      "sources": [
+        {
+          "title": "FamilySearch Ancestors 26L8-CQX: Zachariah Gulick (1822 to 1876)",
+          "type": "familysearch_ancestor",
+          "url": "https://ancestors.familysearch.org/en/26L8-CQX/zachariah-gulick-1822-1876",
+          "proves": "Marriage of Zachariah Gulick and Jane Pinkerton on 15 Jan 1845 in Fayette County, Ohio."
+        },
+        {
+          "title": "Genealogy.com Pinkerton Forum (Walter Gibson pre 1932 notes)",
+          "type": "genealogy_compilation",
+          "url": "https://www.genealogy.com/forum/surnames/topics/pinkerton/721/",
+          "proves": "Parents William C. Pinkerton and Cynthia McCoy; marriage to Zachariah Gulick in Fayette County, Ohio; son William Gulick."
+        },
+        {
+          "title": "1860 U.S. Federal Census, Illinois (Zachariah and Jane Gulick household, p. 408)",
+          "type": "census",
+          "url": "https://archive.org/details/populationschedu160unit/page/n408/mode/1up",
+          "proves": "Primary census proof placing Jane Gulick with Zachariah and 10 year old William Lawson Gulick."
+        }
+      ],
+      "generation": 6,
+      "relation": "4th Great Grandparent",
+      "parents": [
+        "william-c-pinkerton-1798",
+        "cynthia-ann-mccoy-1800"
+      ],
+      "spouses": [
+        "zachariah-gulick"
+      ],
+      "children": [
+        "william-lawson-gulick"
+      ]
+    },
+    {
+      "id": "lettitia-gregory",
+      "name": "Lettitia Gregory",
+      "lifespan": "1812 to 1870",
+      "birth": "1812",
+      "death": "1870",
+      "places": "Union County, South Carolina, USA / Harrison Township, Daviess County, Indiana, USA",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "Lettitia Gregory, known as Letty, was born about 1812 in Union County, South Carolina. She married Green McCafferty on February 3, 1830 in Daviess County, Indiana, appeared with him in the 1850 census of Harrison Township, and after his 1855 death remarried widower Campbell A. Vance on March 23, 1860 in Daviess County. Online trees frequently conflate her with a different Lettice Gregory Vance who died on February 27, 1857 (Find a Grave #59506146), whereas our Lettitia lived into the 1860s and died about June 21, 1870.",
+      "sources": [
+        {
+          "title": "Letitia (Gregory) Vance (abt.1812 to 1870), WikiTree Profile Gregory-5082",
+          "type": "compiled_genealogy_with_citations",
+          "url": "https://www.wikitree.com/wiki/Gregory-5082",
+          "proves": "Cites 1850 U.S. Census (FamilySearch Record MHVK-2X6, family 1694, Harrison Township, Daviess County, Indiana) placing Lettitia McCafferty in Green McCafferty's household, plus March 23, 1860 marriage to Campbell A. Vance."
+        },
+        {
+          "title": "Green McCafferty (abt.1804 to 1855), WikiTree Profile McCafferty-206",
+          "type": "compiled_genealogy_with_citations",
+          "url": "https://www.wikitree.com/wiki/McCafferty-206",
+          "proves": "Cites February 3, 1830 Daviess County, Indiana marriage record (FamilySearch XX5P-NY2) for Green McCafferty and Latitia Gregory."
+        },
+        {
+          "title": "Lettice 'Letty' Gregory Vance (1810 to 1857), Find a Grave Memorial #59506146 (Disambiguation)",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/59506146/lettice-vance",
+          "proves": "Demonstrates the conflation error in secondary trees: this 1857 gravestone belongs to Campbell Vance's first wife (married about 1827 in South Carolina, mother of Vance children 1833 to 1850), not Green McCafferty's wife Lettitia."
+        }
+      ],
+      "generation": 6,
+      "relation": "4th Great Grandparent",
+      "parents": [
+        "george-young-gregory"
+      ],
+      "spouses": [
+        "green-mccafferty"
+      ],
+      "children": [
+        "mary-ellen-mccafferty"
+      ]
+    },
+    {
+      "id": "martin-miller-1811",
+      "name": "Martin Miller",
+      "lifespan": "1811 to 1890",
+      "birth": "16 Sep 1811, Knoxville, Knox County, Tennessee",
+      "death": "21 Dec 1890, Kansas",
+      "places": "16 Sep 1811, Knoxville, Knox County, Tennessee / 21 Dec 1890, Kansas",
+      "branch": "miller",
+      "status": "confirmed",
+      "bio": "Martin Miller was born in September 1811 in Knox County, Tennessee, the son of George Miller and Mary Anderson. He married Jane McKinley Scott in Putnam County, Indiana on April 28, 1831, farmed in Macoupin County, Illinois by 1850 with nine children at home including one year old Samuel E. Miller, and later settled in Bourbon County, Kansas. He died on December 21, 1890.",
+      "sources": [
+        {
+          "title": "1850 U.S. Census, Macoupin County, Illinois, p. 197B (31 Aug 1850)",
+          "type": "census_transcription",
+          "url": "https://macoupin.illinoisgenweb.org/census/1850census/197b.html",
+          "proves": "Lists Martin Miller (age 38, b. TN, farmer), wife Jane (age 35, b. NC), oldest daughter Sarah C. (age 17, b. IN), and Illinois born children."
+        },
+        {
+          "title": "FamilySearch Ancestors LDYS-R42: Martin Miller (1811 to 1890)",
+          "type": "familysearch_ancestor",
+          "url": "https://ancestors.familysearch.org/zh-Hant/LDYS-R42/martin-miller-1811-1890",
+          "proves": "Birth 16 Sep 1811 Knoxville, TN, parents George Miller and Mary Anderson, marriage to Jane McKinley Scott 28 Apr 1831 Putnam County, IN, residence in Bourbon County, KS in 1875, death 21 Dec 1890."
+        },
+        {
+          "title": "Find a Grave #87760514: George Miller (1785 to 1827)",
+          "type": "gravestone_and_probate",
+          "url": "https://www.findagrave.com/memorial/87760514/george-miller",
+          "proves": "Identifies Martin Miller (1811 to 1890, Kansas, m. Jane Scott 28 Apr 1831 Putnam County, IN) as eldest son of George Miller and Mary Anderson."
+        },
+        {
+          "title": "1870 U.S. Federal Census (Martin and Jane Miller household)",
+          "type": "census",
+          "url": "https://archive.org/details/populationschedu0429unit/page/n24/mode/1up",
+          "proves": "Places Samuel E. Miller in the household of Martin and Jane Miller."
+        }
+      ],
+      "generation": 6,
+      "relation": "4th Great Grandparent",
+      "parents": [
+        "george-miller-1785",
+        "mary-anderson-miller-1788"
+      ],
+      "spouses": [
+        "jane-mckinley-scott-1815"
+      ],
+      "children": [
+        "samuel-e-miller-1849"
+      ]
+    },
+    {
+      "id": "matilda-jane-taylor-1834",
+      "name": "Matilda Jane Taylor",
+      "lifespan": "1833 to 1873",
+      "birth": "abt. 1833 or 1834",
+      "death": "after 1873, Missouri",
+      "places": "abt. 1833 or 1834 / after 1873, Missouri",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Matilda Jane Taylor was born about 1833 or 1834 and married Zachariah Gulick, giving birth to Zachariah Taylor Gulick in Avilla, Jasper County, Missouri on July 14, 1873. While FamilySearch FamilySearch records also attributes William Lawson Gulick (born August 1850 in Fayette County, Ohio) to her, Zachariah's January 1845 marriage to Jane Pinkerton creates a documented conflict over which wife was William Lawson Gulick's biological mother. Her parents have not yet been verified in public records.",
+      "sources": [
+        {
+          "title": "FamilySearch Ancestors L7YK-P35: Zachariah Taylor Gulick (1873 to 1913)",
+          "type": "familysearch_ancestor",
+          "url": "https://ancestors.familysearch.org/zh-Hant/L7YK-P35/zachariah-taylor-gulick-1873-1913",
+          "proves": "Confirms Matilda Jane Taylor (age 39 in 1873) as wife of Zachariah Gulick and mother of Zachariah Taylor Gulick in Avilla, Jasper County, Missouri."
+        },
+        {
+          "title": "FamilySearch Ancestors K194-46X: William Lawson Gulick (1850 to 1929)",
+          "type": "familysearch_ancestor",
+          "url": "https://ancestors.familysearch.org/en/K194-46X/william-lawson-gulick-1850-1929",
+          "proves": "Attributes Matilda Jane Taylor as mother of William Lawson Gulick (conflicts with 1845 Jane Pinkerton marriage)."
+        }
+      ],
+      "generation": 6,
+      "relation": "Step 4th Great Grandmother (Zachariah Gulick's 2nd Wife)",
+      "parents": [],
+      "spouses": [
+        "zachariah-gulick"
+      ],
+      "children": []
+    },
+    {
+      "id": "nancy-l-autry",
+      "name": "Nancy L. Autry",
+      "lifespan": "1828 to 1911",
+      "birth": "1828",
+      "death": "1911",
+      "places": "Obion County (or Hickman County), Tennessee / Cambridge, Washington County, Idaho",
+      "branch": "jones",
+      "status": "confirmed",
+      "bio": "Nancy L. Autry was born on January 4, 1828, in Tennessee to William H. Autry and Mary Ann Lane. She married Thomas Spicer Jones on November 12, 1846, in Obion County, Tennessee, and moved with him to McDonald Township, Jasper County, Missouri, in 1858, where they raised their children and belonged to the Baptist Church. In later life she moved west to Idaho, dying on May 19, 1911, at age 83 in Cambridge, Washington County, Idaho, where she is buried.",
+      "sources": [
+        {
+          "title": "Find a Grave Memorial #94004923: William H Autery (1794 to 1873)",
+          "type": "gravestone_memorial",
+          "url": "https://www.findagrave.com/memorial/94004923/william-h-autery",
+          "proves": "Explicitly links Nancy Autry Jones (1828 to 1911) as a daughter of William H. Autery and Mary A. Lane."
+        },
+        {
+          "title": "FamilySearch Ancestors: Nancy L Autry (1828 to 1911), ID MXTK-C3W",
+          "type": "genealogy_index",
+          "url": "https://ancestors.familysearch.org/nl/MXTK-C3W/nancy-l-autry-1828-1911",
+          "proves": "Records birth (4 Jan 1828, Obion, TN), parents William H. Autry and Mary Anna Lane, marriage to Thomas Spicer Jones (12 Nov 1846, Obion, TN), 20-year residence in McDonald Township, Jasper County, MO, and death/burial (19 May 1911, Cambridge, Washington County, ID)."
+        },
+        {
+          "title": "The History of Jasper County, Missouri (1883), p. 912 (Thomas Spicer Jones biography, transcribed at My Genealogy Hound)",
+          "type": "county_history",
+          "url": "https://mygenealogyhound.com/missouri-biographies/mo-jasper-county-biographies/thomas-spicer-jones-genealogy-jasper-county-missouri-avilla-mo.html",
+          "proves": "Confirms marriage of Miss Nancy Autry, a native of Tennessee, to Thomas Spicer Jones on Nov. 12, 1846, and her motherhood of Amanda J. Jones Gulick."
+        }
+      ],
+      "generation": 6,
+      "relation": "4th Great Grandparent",
+      "parents": [
+        "william-h-autry",
+        "mary-ann-lane"
+      ],
+      "spouses": [
+        "thomas-spicer-jones"
+      ],
+      "children": [
+        "amanda-jane-jones"
+      ]
+    },
+    {
+      "id": "samuel-barber-indiana",
+      "name": "Samuel Barber",
+      "lifespan": "Born 1825",
+      "birth": "abt. 1825",
+      "death": "unknown, Indiana",
+      "places": "abt. 1825 / unknown, Indiana",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "Samuel Barber and his wife Ellen lived in Daviess County, Indiana, where their daughter Margaret Jane Barber was born in Washington in April 1853. He is named as Margaret's father on her 1942 Indiana death certificate.",
+      "sources": [
+        {
+          "title": "Carolina Cousins #122107: Margaret Jane Barber (Indiana Death Certificate)",
+          "type": "vital_record_transcription",
+          "url": "https://carolinacousins.org/g122/p122107.htm",
+          "proves": "Named as father of Margaret Jane Barber (1853 to 1942) on her Indiana death certificate."
+        },
+        {
+          "title": "FamilySearch Ancestors 21JN-F17 Samuel L. Barber (1823 to 1878)",
+          "type": "record",
+          "url": "https://ancestors.familysearch.org/en/21JN-F17/samuel-l.-barber-1823-1878",
+          "proves": "Names Allan Barber and Rachael Hughbanks as parents of Samuel L. Barber, and records his marriage to Eleanor Horrall."
+        }
+      ],
+      "generation": 6,
+      "relation": "4th Great Grandparent",
+      "parents": [
+        "allan-barber-1790",
+        "rachael-hughbanks-1799"
+      ],
+      "spouses": [
+        "ellen-horrall-barber-1827"
+      ],
+      "children": [
+        "margaret-jane-barber"
+      ]
+    },
+    {
+      "id": "thomas-spicer-jones",
+      "name": "Thomas Spicer Jones",
+      "lifespan": "1827 to 1896",
+      "birth": "1827",
+      "death": "1896",
+      "places": "Tennessee",
+      "branch": "jones",
+      "status": "confirmed",
+      "bio": "Thomas Spicer Jones was born on September 7, 1827, in Tennessee, and moved with his parents as a child to Hickman County, Kentucky, where he grew to manhood. He married Nancy L. Autry on November 12, 1846, in Obion County, Tennessee, and moved overland to McDonald Township near Avilla in Jasper County, Missouri, in 1858. During the Civil War he served in Captain Fisher's Company of the 76th Regiment Enrolled Missouri Militia and survived a July 1864 bushwhacker ambush near Carthage. He farmed 280 acres of improved land and 66 acres of timber in Jasper County and died on April 29, 1896.",
+      "sources": [
+        {
+          "title": "The History of Jasper County, Missouri (1883), p. 912 (Thomas Spicer Jones biography, transcribed at My Genealogy Hound)",
+          "type": "county_history",
+          "url": "https://mygenealogyhound.com/missouri-biographies/mo-jasper-county-biographies/thomas-spicer-jones-genealogy-jasper-county-missouri-avilla-mo.html",
+          "proves": "Proves birth date (Sept. 7, 1827, TN), childhood move to Hickman County, KY, marriage to Nancy Autry (Nov. 12, 1846), 1858 move to Jasper County, MO, Civil War service in 76th E.M.M., and living children including Amanda J. (wife of Wm. L. Gulick)."
+        },
+        {
+          "title": "FamilySearch Ancestors: Thomas Spicer Jones (1827 to 1896), ID LZRY-H6H",
+          "type": "genealogy_index",
+          "url": "https://ancestors.familysearch.org/tl/LZRY-H6H/thomas-spicer-jones-1827-1896",
+          "proves": "Corroborates birth date (7 Sep 1827), death date (29 Apr 1896), and marriage to Nancy L. Autry on 12 Nov 1846 in Obion County, Tennessee."
+        },
+        {
+          "title": "FamilySearch Ancestors: James Thomas Jones (1852 to 1929), ID LYB1-NSJ",
+          "type": "genealogy_index",
+          "url": "https://ancestors.familysearch.org/en/LYB1-NSJ/james-thomas-jones-1852-1929",
+          "proves": "Confirms Thomas Spicer Jones and Nancy L. Autry were living in Obion County, Tennessee, when their son James was born on 6 October 1852."
+        }
+      ],
+      "generation": 6,
+      "relation": "4th Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "nancy-l-autry"
+      ],
+      "children": [
+        "amanda-jane-jones"
+      ]
+    },
+    {
+      "id": "zachariah-gulick",
+      "name": "Zachariah Gulick",
+      "lifespan": "1822 to 1876",
+      "birth": "1822",
+      "death": "1876",
+      "places": "Romney, Hampshire County, Virginia, United States / United States",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Born February 17, 1822 in Hampshire County, Virginia, son of War of 1812 veteran William Gulick and Ivy Hannah Blue, and died May 25, 1876. Married first Jane Pinkerton on January 15, 1845 in Fayette County, Ohio; the 1860 Illinois federal census places 10 year old William Lawson Gulick with Zachariah and Jane Gulick alongside 63 year old Ivy Gulick. Later married Matilda Jane Taylor (mother of 1873 Missouri son Zachariah Taylor Gulick), which explains why some compiled trees misattributed William Lawson Gulick's mother to Matilda.",
+      "sources": [
+        {
+          "title": "Gulicks of the U.S.A. by David E. Gulick (1961), pp. 308-310 (Entry 7-G-574)",
+          "type": "published_genealogy",
+          "url": "https://archive.org/details/gulicksofusadavi00guli",
+          "proves": "Confirms Zachariah Gulick (7-G-574, b. Feb 13, 1822) as son of William Gulick (6-F-226) and Iva Blue, and notes he moved to Champaign County, Illinois and had children born around 1850."
+        },
+        {
+          "title": "WikiTree Profile: Alfred Gulick (1819 to 1909, Gulick-439)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Gulick-439",
+          "proves": "Lists Zachariah Gulick among the siblings of Alfred Gulick, children of William Gulick (1794 to 1853) and Ivy Hannah Blue."
+        },
+        {
+          "title": "FamilySearch Ancestors Profile: Zachariah Gulick (1822 to 1876, 26L8-CQX)",
+          "type": "compiled_tree",
+          "url": "https://ancestors.familysearch.org/ms/26L8-CQX/zachariah-gulick-1822-1876",
+          "proves": "Records birth 17 Feb 1822 in Romney, Hampshire, VA, marriage to Jane Pinkerton 15 Jan 1845 in Fayette, OH, and death 25 May 1876 (note: erroneously appends Gano to father William's name)."
+        },
+        {
+          "title": "1860 U.S. Federal Census, Illinois (Zachariah and Jane Gulick household, p. 408)",
+          "type": "census",
+          "url": "https://archive.org/details/populationschedu160unit/page/n408/mode/1up",
+          "proves": "Places Zachariah and Jane Gulick with 10 year old William Lawson Gulick."
+        },
+        {
+          "title": "1860 U.S. Federal Census, Illinois (continuation page 409, Ivy Gulick)",
+          "type": "census",
+          "url": "https://archive.org/details/populationschedu160unit/page/n409/mode/1up",
+          "proves": "Connects Zachariah directly to his 63 year old mother Ivy Hannah Blue in the same household."
+        }
+      ],
+      "generation": 6,
+      "relation": "4th Great Grandparent",
+      "parents": [
+        "william-gulick-1794",
+        "ivy-hannah-blue"
+      ],
+      "spouses": [
+        "jane-pinkerton-1823",
+        "matilda-jane-taylor-1834"
+      ],
+      "children": [
+        "william-lawson-gulick"
+      ]
+    },
+    {
+      "id": "aaron-goodwin-1753",
+      "name": "Aaron Goodwin",
+      "lifespan": "1753 to 1828",
+      "birth": "1753",
+      "death": "26 Oct 1828",
+      "places": "1753 / 26 Oct 1828",
+      "branch": "hancock",
+      "status": "probable",
+      "bio": "Aaron Goodwin was born in 1753 and married Mary Chapman. They were the parents of Benjamin Goodwin, born in Champaign County, Ohio in 1804. Aaron died on October 26, 1828.",
+      "sources": [
+        {
+          "title": "Carolina Cousins #122109: Benjamin Goodwin",
+          "type": "genealogy_compilation",
+          "url": "https://carolinacousins.org/g122/p122109.htm",
+          "proves": "Names Aaron Goodwin (1753 to 26 Oct 1828) and Mary Chapman as parents of Benjamin Goodwin."
+        }
+      ],
+      "generation": 7,
+      "relation": "5th Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "mary-chapman-goodwin-1785"
+      ],
+      "children": [
+        "benjamin-goodwin-1804"
+      ]
+    },
+    {
+      "id": "george-miller-1785",
+      "name": "George Miller",
+      "lifespan": "1785 to 1827",
+      "birth": "1785, North Carolina or Tennessee",
+      "death": "1827, Putnam County, Indiana",
+      "places": "1785, North Carolina or Tennessee / 1827, Putnam County, Indiana",
+      "branch": "miller",
+      "status": "confirmed",
+      "bio": "George Miller was born in 1785, the son of Revolutionary War veteran Martin Luther Miller and Sarah Ritchie. He married Mary Anderson in Tennessee in 1810 and patented 80 acres of federal land in Putnam County, Indiana on April 20, 1826. He died in 1827 and is buried in Brown Cemetery near Fincastle, Putnam County, Indiana, with his estate documented in Putnam County Probate Order Book A.",
+      "sources": [
+        {
+          "title": "Find a Grave #87760514: George Miller (1785 to 1827)",
+          "type": "gravestone_and_probate",
+          "url": "https://www.findagrave.com/memorial/87760514/george-miller",
+          "proves": "Documents 20 Apr 1826 Putnam County, IN land patent (Sec. 24, T16N R4W), Putnam County Probate Order Book A pp. 29 to 31 (13 Aug 1832), marriage to Mary Anderson, and parents Martin Luther Miller and Sarah Ritchie."
+        }
+      ],
+      "generation": 7,
+      "relation": "5th Great Grandparent",
+      "parents": [
+        "martin-luther-miller-1758",
+        "sarah-ritchie-miller-1760"
+      ],
+      "spouses": [
+        "mary-anderson-miller-1788"
+      ],
+      "children": [
+        "martin-miller-1811"
+      ]
+    },
+    {
+      "id": "george-young-gregory",
+      "name": "George Young Gregory",
+      "lifespan": "1785 to 1832",
+      "birth": "1785",
+      "death": "1832",
+      "places": "Union County, South Carolina, USA / Daviess County, Indiana, USA",
+      "branch": "hancock",
+      "status": "probable",
+      "bio": "George Young Gregory was born about 1785 in Union County, South Carolina, the son of Jeremiah Gregory and Letitia Young. Secondary Gregory family genealogies state he married Elizabeth Hawkins in Union County in 1811 and later migrated to Daviess County, Indiana, where he died about March 2, 1832. Primary probate or death documentation for his Indiana residence has not yet been independently verified.",
+      "sources": [
+        {
+          "title": "George Young Gregory (abt.1785-abt.1832), WikiTree Profile Gregory-1349",
+          "type": "compiled_genealogy",
+          "url": "https://www.wikitree.com/wiki/Gregory-1349",
+          "proves": "Identifies George Young Gregory as son of Jeremiah Gregory and Letitia Young and father of Letitia Gregory."
+        },
+        {
+          "title": "George Young Gregory, Geneanet (Orville Jenkins tree)",
+          "type": "compiled_genealogy",
+          "url": "https://gw.geneanet.org/boydorville?lang=en&n=gregory&p=george+young",
+          "proves": "Confirms Jeremiah Gregory and Lettice Young as parents while explicitly noting that primary record documentation for George's death in Indiana is still lacking."
+        }
+      ],
+      "generation": 7,
+      "relation": "5th Great Grandparent",
+      "parents": [
+        "jeremiah-gregory"
+      ],
+      "spouses": [],
+      "children": [
+        "lettitia-gregory"
+      ]
+    },
+    {
+      "id": "ivy-hannah-blue",
+      "name": "Ivy Hannah Blue",
+      "lifespan": "1797 to 1876",
+      "birth": "4 Jun 1797, Hampshire County, Virginia",
+      "death": "21 Oct 1876, Champaign County, Illinois",
+      "places": "Hampshire County, Virginia, United States / Mahomet, Champaign County, Illinois, United States",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Ivy Hannah Blue was born on June 4, 1797 in Hampshire County, Virginia, the daughter of Richard Blue and Hannah Newman. She married William Gulick in Hampshire County in January 1814, inherited sixty acres of Hampshire County land from her father, and moved with her husband to Madison County, Ohio in the late 1840s. After William's death she relocated to Champaign County, Illinois, where she died on October 21, 1876.",
+      "sources": [
+        {
+          "title": "Find a Grave Memorial #171346851: Ivy Blue Gulick (1797 to 1876)",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/171346851/ivy-gulick",
+          "proves": "Records birth 4 Jun 1797 in Hampshire, VA/WV and death 21 Oct 1876 in Champaign County, Illinois with burial at Mahomet."
+        },
+        {
+          "title": "Hampshire Review, Back in Time (Sep 28, 2016)",
+          "type": "newspaper",
+          "url": "https://www.hampshirereview.com/living/article_cf6a015e-85a3-11e6-b032-47c55278a1d2.html",
+          "proves": "Confirms Ivy Blue was daughter of Richard Blue, married William Gulick in Hampshire County in 1814, inherited 60 acres conveyed in 1851 to Nathaniel Foster Gulick, and filed a War of 1812 widow's pension claim in 1872."
+        },
+        {
+          "title": "WikiTree Gulick-444: Garrett Blue Gulick",
+          "type": "wikitree",
+          "url": "https://www.wikitree.com/wiki/Gulick-444",
+          "proves": "Full name Ivy Hannah Blue, wife of William Gulick and mother of Zachariah and Garrett Blue Gulick."
+        },
+        {
+          "title": "1850 U.S. Federal Census, Ohio (William and Ivy Gulick household)",
+          "type": "census",
+          "url": "https://archive.org/details/populationschedu0706unix/page/n571/mode/1up",
+          "proves": "Confirms William and Ivy Gulick together in 1850 Ohio."
+        },
+        {
+          "title": "1860 U.S. Federal Census, Illinois (continuation page 409)",
+          "type": "census",
+          "url": "https://archive.org/details/populationschedu160unit/page/n409/mode/1up",
+          "proves": "Places 63 year old Ivy Gulick in son Zachariah Gulick's Illinois household."
+        }
+      ],
+      "generation": 7,
+      "relation": "5th Great Grandparent",
+      "parents": [
+        "richard-c-blue-1773",
+        "hannah-newman-1773"
+      ],
+      "spouses": [
+        "william-gulick-1794"
+      ],
+      "children": [
+        "zachariah-gulick"
+      ]
+    },
+    {
+      "id": "john-mccafferty",
+      "name": "John McCafferty",
+      "lifespan": "1760 to 1840",
+      "birth": "1760",
+      "death": "1840",
+      "places": "Botetourt County, Virginia, USA / USA",
+      "branch": "hancock",
+      "status": "candidate",
+      "bio": "John McCafferty, also called Jack McCafferty, is listed in secondary WikiTree compilations as born in 1760 in Botetourt County, Virginia and as the father of Green McCafferty. Primary records connecting Green McCafferty of South Carolina and Daviess County, Indiana to John McCafferty or his proposed father Cormac McCafferity (1730 to 1800) have not yet been verified.",
+      "sources": [
+        {
+          "title": "Green McCafferty (abt.1804 to 1855), WikiTree Profile McCafferty-206",
+          "type": "compiled_genealogy",
+          "url": "https://www.wikitree.com/wiki/McCafferty-206",
+          "proves": "Proposes John 'Jack' McCafferty (1760 to 1840) as father of Green McCafferty, citing Gregory Family Genealogy."
+        }
+      ],
+      "generation": 7,
+      "relation": "5th Great Grandparent",
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "green-mccafferty"
+      ]
+    },
+    {
+      "id": "mary-chapman-goodwin-1785",
+      "name": "Mary \"Polly\" Chapman",
+      "lifespan": "1785 to 1860",
+      "birth": "1785",
+      "death": "1860",
+      "places": "1785 / 1860",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "Mary Chapman was born in 1785 and married Aaron Goodwin, becoming the mother of Benjamin Goodwin and several siblings including Rev. Elijah Goodwin. She died in 1860.",
+      "sources": [
+        {
+          "title": "Find a Grave #207745400: Benjamin Goodwin",
+          "type": "gravestone",
+          "url": "https://www.findagrave.com/memorial/207745400/benjamin-goodwin",
+          "proves": "Links Mary Chapman Johnson (1785 to 1860) as mother of Benjamin Goodwin (1804 to 1877)."
+        }
+      ],
+      "generation": 7,
+      "relation": "5th Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "aaron-goodwin-1753"
+      ],
+      "children": [
+        "benjamin-goodwin-1804"
+      ]
+    },
+    {
+      "id": "mary-anderson-miller-1788",
+      "name": "Mary Anderson",
+      "lifespan": "1788 to 1833",
+      "birth": "abt. 1788",
+      "death": "after 1833, Indiana",
+      "places": "abt. 1788 / after 1833, Indiana",
+      "branch": "miller",
+      "status": "confirmed",
+      "bio": "Mary Anderson married George Miller in Tennessee in 1810 and moved with him to Putnam County, Indiana. After George died in 1827, she married William Murray on August 30, 1827 and was appointed guardian of George Miller's minor heirs in Putnam County Probate Order Book A in August 1832.",
+      "sources": [
+        {
+          "title": "Find a Grave #87760514: George Miller (1785 to 1827)",
+          "type": "gravestone_and_probate",
+          "url": "https://www.findagrave.com/memorial/87760514/george-miller",
+          "proves": "Cites Putnam County Probate Order Book A pp. 29 to 31 (13 Aug 1832) and 12 Feb 1833 deed naming Mary Murray as late Mary Miller, wife of George Miller."
+        }
+      ],
+      "generation": 7,
+      "relation": "5th Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "george-miller-1785"
+      ],
+      "children": [
+        "martin-miller-1811"
+      ]
+    },
+    {
+      "id": "mary-ann-lane",
+      "name": "Mary Ann Lane",
+      "lifespan": "1806 to 1875",
+      "birth": "17 Jan 1806, Tennessee",
+      "death": "21 Feb 1875, Atchison County, Missouri",
+      "places": "17 Jan 1806, Tennessee / 21 Feb 1875, Atchison County, Missouri",
+      "branch": "jones",
+      "status": "confirmed",
+      "bio": "Mary Ann Lane was born on January 17, 1806, in Tennessee, and married William H. Autry around 1823. She raised their large family in Hickman County and Obion County, Tennessee, appearing at age 44 in the 1850 Obion County census. She died on February 21, 1875, and is buried at English Grove Cemetery in Fairfax, Atchison County, Missouri; WikiTree links her to Garrett Lane of the 1820 Hickman County, Tennessee, census, which is cross-referenced to the maternal sublines lane.",
+      "sources": [
+        {
+          "title": "Find a Grave Memorial #94004923: William H Autery (1794 to 1873)",
+          "type": "gravestone_memorial",
+          "url": "https://www.findagrave.com/memorial/94004923/william-h-autery",
+          "proves": "Names Mary A. Lane (1806 to 1875) as spouse of William H. Autery."
+        },
+        {
+          "title": "WikiTree Profile Autry-1623: James Autry (1829-)",
+          "type": "secondary_with_primary_citations",
+          "url": "https://www.wikitree.com/wiki/Autry-1623",
+          "proves": "Records Mary Ann Lane (17 Jan 1806 to 21 Feb 1875, Tennessee) as wife of William H. Autry and provides the Lane lineage lead via Garrett Lane."
+        },
+        {
+          "title": "Find a Grave #94004923: William H. Autery (1794 to 1873)",
+          "type": "gravestone",
+          "url": "https://www.findagrave.com/memorial/94004923/william_h-autery",
+          "proves": "Links spouse Mary A. Lane Autery (1806 to 1875) at English Grove Cemetery, Fairfax, Atchison County, MO, and daughter Nancy Autry Jones (1828 to 1911)."
+        },
+        {
+          "title": "WikiTree Autry-359 (citing 1850 U.S. Census, District 3, Obion County, TN, p. 366a)",
+          "type": "census_and_wikitree",
+          "url": "https://www.wikitree.com/wiki/Autry-359",
+          "proves": "1850 census household of William Outerye (53, b. NC) and Mary Outerye (44, b. TN) in Obion County, TN."
+        },
+        {
+          "title": "WikiTree Autry-1623 and Lane-4599",
+          "type": "wikitree",
+          "url": "https://www.wikitree.com/wiki/Lane-4599",
+          "proves": "Identifies Mary Ann Lane (17 Jan 1806 to 21 Feb 1875) as daughter of Garrett Lane and Nancy Hale of Hickman County, Tennessee."
+        }
+      ],
+      "generation": 7,
+      "relation": "5th Great Grandparent",
+      "parents": [
+        "garrett-lane-1782",
+        "nancy-hale-lane-1784"
+      ],
+      "spouses": [
+        "william-h-autry"
+      ],
+      "children": [
+        "nancy-l-autry"
+      ]
+    },
+    {
+      "id": "priscilla-d-rogers",
+      "name": "Priscilla D. Rogers",
+      "lifespan": "1789 to 1860",
+      "birth": "1789",
+      "death": "1860",
+      "places": "Pennsylvania, USA / Floyd County, Indiana, USA",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "Priscilla D. Rogers, also spelled Rodgers, was born about 1789 in Pennsylvania. She married Silas W. Dailey on October 28, 1810 in Athens County, Ohio, and moved with him to Floyd County, Indiana, where they raised a large family. She died in 1860.",
+      "sources": [
+        {
+          "title": "Silas W Daily (1786 to 1848), Find a Grave Memorial #134997335",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/134997335/silas_w-daily",
+          "proves": "Confirms marriage of Priscilla D. Rogers (1789 to 1860) to Silas W. Daily on October 28, 1810."
+        }
+      ],
+      "generation": 7,
+      "relation": "5th Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "silas-w-dailey"
+      ],
+      "children": [
+        "charity-dailey"
+      ]
+    },
+    {
+      "id": "silas-w-dailey",
+      "name": "Silas W. Dailey",
+      "lifespan": "1786 to 1848",
+      "birth": "1786",
+      "death": "1848",
+      "places": "Hartland, Windsor County, Vermont, USA / Floyd County, Indiana, USA",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "Silas W. Dailey, also spelled Daily, was born on May 29, 1786 in Hartland, Windsor County, Vermont, the son of Revolutionary War veteran David Dailey and Vanity Matteson. He married Priscilla D. Rogers on October 28, 1810 in Athens County, Ohio, and later migrated to New Albany, Floyd County, Indiana. He died in December 1848 (inscribed December 20, 1848, aged 62 years, 6 months, and 22 days) and is buried in the Silas Daily Cemetery in New Albany, Floyd County, Indiana.",
+      "sources": [
+        {
+          "title": "Silas W Daily (1786 to 1848), Find a Grave Memorial #134997335",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/134997335/silas_w-daily",
+          "proves": "Transcribes Silas W. Daily's gravestone in Silas Daily Cemetery, New Albany, Floyd County, Indiana, gives his October 28, 1810 marriage to Priscilla Rogers, and links father David Dailey and daughter Charity Daily Hancock."
+        },
+        {
+          "title": "SAR Patriot Record P-143189, David DAILEY/DAILY",
+          "type": "lineage_society_record",
+          "url": "https://sarpatriots.sar.org/patriot/display/143189",
+          "proves": "Explicitly names Silas as a child of Revolutionary War patriot David Dailey and Vanity Matteson, with two approved SAR descendant applications through Silas (GA ACN 55075 in 2013 and ID ACN 56548 in 2014)."
+        }
+      ],
+      "generation": 7,
+      "relation": "5th Great Grandparent",
+      "parents": [
+        "david-dailey",
+        "vanity-matteson"
+      ],
+      "spouses": [
+        "priscilla-d-rogers"
+      ],
+      "children": [
+        "charity-dailey"
+      ]
+    },
+    {
+      "id": "vachel-hancock",
+      "name": "Vachel Hancock",
+      "lifespan": "1764 to 1817",
+      "birth": "1764",
+      "death": "1817",
+      "places": "Rockingham County, North Carolina, USA / Floyd County, Indiana, USA",
+      "branch": "hancock",
+      "status": "candidate",
+      "bio": "Vachel Hancock was born about 1764 to 1770 in North Carolina, served as a captain in the Randolph County Militia West Battalion, and co-executed his father John J. Hancock's will in Randolph County in 1787. He purchased land in Harrison County, Indiana Territory in 1807 and 1813 and died intestate in Floyd County, Indiana in November 1817. Secondary trees propose him as the father of James Hancock (1794 to 1871), but primary probate heir proof has not yet been retrieved.",
+      "sources": [
+        {
+          "title": "CPT Vachel Hancock (1764 to 1817), Find a Grave Memorial #197047758",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/197047758/vachel-hancock",
+          "proves": "Documents Vachel Hancock's Randolph County, North Carolina militia service, 1807 and 1813 Harrison County Indiana Territory land purchases, and 1817 intestate death in Floyd County, Indiana."
+        },
+        {
+          "title": "Vachel Hancock (abt.1770 to 1817), WikiTree Profile Hancock-8913",
+          "type": "compiled_genealogy",
+          "url": "https://www.wikitree.com/wiki/Hancock-8913",
+          "proves": "Documents Vachel Hancock's marriage to Sarah Elizabeth Cox and migration from Randolph County, North Carolina to southern Indiana."
+        }
+      ],
+      "generation": 7,
+      "relation": "5th Great Grandparent",
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "james-hancock"
+      ]
+    },
+    {
+      "id": "william-c-pinkerton-1798",
+      "name": "William C. Pinkerton",
+      "lifespan": "Born 1798",
+      "birth": "22 May 1798, Allegheny County, Pennsylvania",
+      "death": "unknown, Fayette County, Ohio",
+      "places": "22 May 1798, Allegheny County, Pennsylvania / unknown, Fayette County, Ohio",
+      "branch": "gulick",
+      "status": "probable",
+      "bio": "William C. Pinkerton was born in Allegheny County, Pennsylvania on May 22, 1798, the son of David Pinkerton and Elizabeth Miskimins. He married Cynthia Ann McCoy and settled in Fayette County, Ohio, where they raised Jane Pinkerton and Cynthia Amelia Pinkerton.",
+      "sources": [
+        {
+          "title": "Genealogy.com Pinkerton Forum: Pinkertons 1761 to 1888 Fayette Co. Ohio",
+          "type": "genealogy_compilation",
+          "url": "https://www.genealogy.com/forum/surnames/topics/pinkerton/719/",
+          "proves": "Birth 22 May 1798 Allegheny County, PA, parents David Pinkerton and Elizabeth Miskimins, wife Cynthia McCoy."
+        },
+        {
+          "title": "FamilySearch Ancestors 99RY-M4K: Cynthia Amelia Pinkerton (b. 1836)",
+          "type": "familysearch_ancestor",
+          "url": "https://ancestors.familysearch.org/en/99RY-M4K/cynthia-amelia-pinkerton-1836",
+          "proves": "Confirms William C. Pinkerton and Cynthia Ann McCoy in Fayette County, Ohio."
+        }
+      ],
+      "generation": 7,
+      "relation": "5th Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "cynthia-ann-mccoy-1800"
+      ],
+      "children": [
+        "jane-pinkerton-1823"
+      ]
+    },
+    {
+      "id": "william-gulick-1794",
+      "name": "William Gulick",
+      "lifespan": "1794 to 1853",
+      "birth": "1794",
+      "death": "1853",
+      "places": "Romney, Hampshire County, Virginia, United States / Madison County, Ohio, United States",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "William Gulick was born on June 18, 1794 in Romney, Hampshire County, Virginia, the son of Revolutionary War soldier Ferdinand Gulick and Hannah Bell Leigh. He married Ivy Hannah Blue on January 12, 1814 in Hampshire County and served 54 days in the War of 1812 under Captain Jonathan Pugh in the Virginia Militia. He moved to Monroe Township, Madison County, Ohio by 1850 and died there on May 26, 1853; he is distinct from William Gano Gulick (1786 to 1833) of New Jersey and Hamilton County, Ohio.",
+      "sources": [
+        {
+          "title": "Hampshire Review, Back in Time (Sep 28, 2016)",
+          "type": "newspaper",
+          "url": "https://www.hampshirereview.com/living/article_cf6a015e-85a3-11e6-b032-47c55278a1d2.html",
+          "proves": "Documents War of 1812 discharge papers for William Gulick (1794 to 1853) under Capt. Jonathan Pugh, 1814 Hampshire County marriage to Ivy Blue (daughter of Richard Blue), move to Madison County, Ohio, 1851 bounty land application, and 1872 widow pension rejection."
+        },
+        {
+          "title": "SAR Patriot Research System: Ferdinand Gulick (P-171668)",
+          "type": "lineage_society_record",
+          "url": "https://sarpatriots.sar.org/patriot/display/171668",
+          "proves": "Explicitly identifies William Gulick (b. 18 June 1794, m. Ivy Blue) as a son of Revolutionary War Patriot Ferdinand Gulick and Hannah Lee/Leigh."
+        },
+        {
+          "title": "Gulicks of the U.S.A. by David E. Gulick (1961), pp. 283, 308-309 (Entry 6-F-226)",
+          "type": "published_genealogy",
+          "url": "https://archive.org/details/gulicksofusadavi00guli",
+          "proves": "Places William Gulick (6-F-226, b. June 18, 1794, m. Jan 12, 1814 Iva Blue) as son of Ferdinand Gulick (5-E-113) and father of fourteen children including Zachariah Gulick (7-G-574)."
+        },
+        {
+          "title": "WikiTree Profile: William Gulick (1794 to 1853, Gulick-398)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Gulick-398",
+          "proves": "Cites 1850 US Census (Monroe, Madison, Ohio, M432_706 p. 287A) and War of 1812 Widow Pension 5498 / Bounty Land Wd 37559-40-50 and Wd 94493-120-55 with affidavits confirming death 26 May 1853 in Madison County, Ohio."
+        },
+        {
+          "title": "Find a Grave Memorial #223246871: William Gano Gulick (1786 to 1833)",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/223246871/william_gano-gulick",
+          "proves": "Disproves conflation with Nicholas Gulick's son William Gano Gulick (b. 23 Apr 1786 Hunterdon NJ, d. 3 Jul 1833 Hamilton OH, married Sarah Adams and Martha T. Ritchey)."
+        },
+        {
+          "title": "1850 U.S. Federal Census, Ohio (William and Ivy Gulick household)",
+          "type": "census",
+          "url": "https://archive.org/details/populationschedu0706unix/page/n571/mode/1up",
+          "proves": "Places William Gulick and Ivy Hannah Blue together in Ohio in 1850."
+        }
+      ],
+      "generation": 7,
+      "relation": "5th Great Grandparent",
+      "parents": [
+        "ferdinand-gulick",
+        "hannah-bell-leigh"
+      ],
+      "spouses": [
+        "ivy-hannah-blue"
+      ],
+      "children": [
+        "zachariah-gulick"
+      ],
+      "highlightTag": "War of 1812 Veteran"
+    },
+    {
+      "id": "william-h-autry",
+      "name": "William H. Autry",
+      "lifespan": "1794 or 1796 to 1873 or 1875",
+      "birth": "1794 or 1796",
+      "death": "1873 or 1875",
+      "places": "Sampson County, North Carolina / Berlin Township, Otoe County, Nebraska",
+      "branch": "jones",
+      "status": "confirmed",
+      "bio": "William H. Autry (also recorded as Autery and Outerye) was born in Sampson County, North Carolina, with his gravestone reading January 11, 1794, and family records and the 1850 census pointing to January 12, 1796. He married Mary Ann Lane around 1823 in Tennessee and farmed in Hickman County, Tennessee, during the 1820s and 1830s before relocating to District 3 of Obion County, Tennessee, by the late 1840s. He later moved to the Missouri and Nebraska border region, dying at age 79 in Berlin Township, Otoe County, Nebraska, on January 27, 1873 (gravestone) or January 27, 1875 (family record), and was buried at English Grove Cemetery near Fairfax in Atchison County, Missouri. His exact parents in Sampson County, North Carolina, remain unproven by primary records.",
+      "sources": [
+        {
+          "title": "Find a Grave Memorial #94004923: William H Autery (1794 to 1873), English Grove Cemetery, Fairfax, Atchison County, MO",
+          "type": "gravestone_memorial",
+          "url": "https://www.findagrave.com/memorial/94004923/william-h-autery",
+          "proves": "Gravestone photo and memorial for William H. Autery (11 Jan 1794 to 27 Jan 1873, age 79), buried English Grove Cemetery, Fairfax, Atchison County, MO, with spouse Mary A. Lane and children Nancy Autry Jones and Sarah Scott Autry Bigley."
+        },
+        {
+          "title": "WikiTree Profile Autry-359: William H. Autry (1796 to 1875)",
+          "type": "secondary_with_primary_citations",
+          "url": "https://www.wikitree.com/wiki/Autry-359",
+          "proves": "Cites 1850 US Federal Census (District 3, Obion County, TN, Roll 891, p. 366a, Line 38: William Outerye, 53, Farmer, b. NC; Mary Outerye, 44, b. TN; children James, Sarah, Garret, John, Margaret, Powatna, Waliburton), Sampson County NC birthplace, and explicitly confirms parents are unknown."
+        },
+        {
+          "title": "TNGenWeb Obion County, Tennessee: Autry Family",
+          "type": "local_genealogy",
+          "url": "https://tngenweb.org/obion/autry-family/",
+          "proves": "Documents children James (b. 8 Nov 1824, probably Hickman Co., TN) and Sarah Scott Autry Guthrie Bigley (b. 27 May 1831, Hickman Co., TN; d. 21 Jun 1917 in Nebraska) and the family's 1840s move from Hickman County to Obion County, Tennessee."
+        },
+        {
+          "title": "FamilySearch Ancestors: James Columbus Autry (1825 to 1885), ID K2JK-YWH",
+          "type": "genealogy_index",
+          "url": "https://ancestors.familysearch.org/en/K2JK-YWH/james-columbus-autry-1825-1885",
+          "proves": "Corroborates William H. Autry and Mary Anna Lane living in Hickman County, Tennessee, in 1825."
+        }
+      ],
+      "generation": 7,
+      "relation": "5th Great Grandparent",
+      "parents": [
+        "cornelius-autry-sr"
+      ],
+      "spouses": [
+        "mary-ann-lane"
+      ],
+      "children": [
+        "nancy-l-autry"
+      ]
+    },
+    {
+      "id": "david-dailey",
+      "name": "David Dailey",
+      "lifespan": "1752 to 1826",
+      "birth": "1752",
+      "death": "1826",
+      "places": "Pownal, Bennington County, Vermont, USA / Carthage Township, Athens County, Ohio, USA",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "David Dailey was born on August 3, 1752 in Vermont and served in the Revolutionary War in 1776 and 1777 with Seth Warner's Green Mountain Boys, Colonel Samuel Elmore's Connecticut Continental Regiment, and Captain Jonas Galusha's Vermont company at the Battle of Bennington, later receiving federal pension S.43445. In 1797 he migrated down the Ohio River in a pirogue with his family to become the first settler of Rome Township in Athens County, Ohio, before moving to Carthage Township. He died on June 9, 1826 and is buried in Glazier Cemetery in Carthage Township, Athens County, Ohio, where his descendants rediscovered and rededicated his grave in April 2024.",
+      "sources": [
+        {
+          "title": "SAR Patriot Record P-143189, David DAILEY/DAILY",
+          "type": "lineage_society_record",
+          "url": "https://sarpatriots.sar.org/patriot/display/143189",
+          "proves": "Confirms Revolutionary War service in Col. Elmore's Regiment Connecticut Continental Line, Pension S.43445, spouse Vanity Matteson, son Silas, and Glazier Cemetery burial in Athens County, Ohio."
+        },
+        {
+          "title": "History of Athens County, Ohio (1869) by Charles Manning Walker, pp. 502-503 (via Genealogy Trails)",
+          "type": "county_history",
+          "url": "https://www.genealogytrails.com/ohio/athens/bios/bio_DavidDailey.html",
+          "proves": "Authoritative 1869 county history documenting David Dailey's Revolutionary War service, 1797 arrival in Rome Township, Athens County, Ohio with two daughters and five sons, and settlement in Carthage Township."
+        },
+        {
+          "title": "David Dailey (1752 to 1826), Find a Grave Memorial #135315085",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/135315085/david-dailey",
+          "proves": "Documents exact birth date August 3, 1752, death date June 9, 1826, Revolutionary War service units, June 15, 1818 pension application, 1789 Shaftsbury VT deed, 1797 Ohio Company 100-acre grant, and Glazier Cemetery burial."
+        },
+        {
+          "title": "David Dailey's descendants rediscover gravesite, The Athens Messenger (May 7, 2024)",
+          "type": "newspaper_article",
+          "url": "https://www.athensmessenger.com/news/david-daileys-descendants-rediscover-gravesite/article_65486f10-0c9e-11ef-a6fb-2f1204ae881e.html",
+          "proves": "Confirms the physical rediscovery and bronze marker dedication of David Dailey's gravestone in Glazier Cemetery near Guysville, Athens County, Ohio on April 21, 2024."
+        }
+      ],
+      "generation": 8,
+      "relation": "6th Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "vanity-matteson"
+      ],
+      "children": [
+        "silas-w-dailey"
+      ],
+      "isPatriot": true,
+      "patriotNote": "Rev War Patriot (Vermont Militia & Continental Service)",
+      "highlightTag": "Rev War Patriot"
+    },
+    {
+      "id": "ferdinand-gulick",
+      "name": "Ferdinand Gulick",
+      "lifespan": "1756 to 1836",
+      "birth": "1756",
+      "death": "1836",
+      "places": "Sussex County, New Jersey / Muhlenberg Township, Pickaway County, Ohio, United States",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Ferdinand Gulick was born on November 15, 1756 in Sussex County, New Jersey, the son of John M. Gulick and Magdalena Leanor Quick. He served six tours as a Private in the New Jersey Militia and Virginia troops during the Revolutionary War, fighting at Millstone Creek and receiving Pension S.2586. After marrying Hannah Bell Leigh around 1779, he lived in Loudoun and Hampshire Counties, Virginia before settling in Muhlenberg Township, Pickaway County, Ohio in 1827, where he died on June 4, 1836.",
+      "sources": [
+        {
+          "title": "SAR Patriot Research System: Ferdinand Gulick (P-171668, DAR A048288)",
+          "type": "lineage_society_record",
+          "url": "https://sarpatriots.sar.org/patriot/display/171668",
+          "proves": "Confirms Revolutionary War service (Private, NJ/VA, Pension S.2586/W2586, Pickaway Co. Probate #0-1813), birth 15 Nov 1756 Sussex NJ, death 4 Jun 1836 Muhlenberg Twp, Pickaway OH, marriage to Hannah Lee/Leigh, and son William (b. 18 Jun 1794, m. Ivy Blue)."
+        },
+        {
+          "title": "Gulicks of the U.S.A. by David E. Gulick (1961), pp. 254-256, 283 (Entry 5-E-113)",
+          "type": "published_genealogy",
+          "url": "https://archive.org/details/gulicksofusadavi00guli",
+          "proves": "Confirms Ferdinand Gulick (5-E-113) as son of John Gulick (4-D-36), named in John's 1807 Loudoun County will for 90 pounds, and lists his children including William (6-F-226)."
+        },
+        {
+          "title": "WikiTree Profile: Ferdinand Gulick (1756 to 1836, Gulick-285)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Gulick-285",
+          "proves": "Summarizes Revolutionary War tours, DAR Lineage Book Vol. 149 p. 180, Oct 27, 1832 pension approval, and migration from NJ to Loudoun VA, Hampshire VA, and Pickaway OH."
+        },
+        {
+          "title": "Find a Grave Memorial #98541262: Ferdinand Gulick",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/98541262/ferdinand-gulick",
+          "proves": "Documents Coleman Hill Cemetery burial listing in Muhlenberg Township, Pickaway County, Ohio and Virginia Land Warrant #2586."
+        }
+      ],
+      "generation": 8,
+      "relation": "6th Great Grandparent",
+      "parents": [
+        "john-m-gulick",
+        "magdalena-leanor-quick"
+      ],
+      "spouses": [
+        "hannah-bell-leigh"
+      ],
+      "children": [
+        "william-gulick-1794"
+      ],
+      "isPatriot": true,
+      "patriotNote": "Rev War Patriot (Pension S.2586, SAR P-171668)",
+      "highlightTag": "Rev War Patriot"
+    },
+    {
+      "id": "garrett-lane-1782",
+      "name": "Garrett Lane",
+      "lifespan": "1782 to 1862",
+      "birth": "18 Jun 1782, Washington County, North Carolina (now Tennessee)",
+      "death": "after 1862, Hickman County, Tennessee",
+      "places": "18 Jun 1782, Washington County, North Carolina (now Tennessee) / after 1862, Hickman County, Tennessee",
+      "branch": "jones",
+      "status": "confirmed",
+      "bio": "Garrett Lane was born on June 18, 1782 in what is now eastern Tennessee to Revolutionary War soldier Aquilla Lane and Agnes Fitzgerald. He married Nancy Hale in Jefferson County, Tennessee on September 19, 1801 under marriage license 379 and settled in Hickman County, Tennessee, appearing there in every federal census from 1820 through 1850. He lived past 1862 in Hickman County.",
+      "sources": [
+        {
+          "title": "WikiTree Lane-4599: Garrett Lane (1782 to aft. 1862)",
+          "type": "wikitree",
+          "url": "https://www.wikitree.com/wiki/Lane-4599",
+          "proves": "Cites Jefferson County, TN Marriage License 379 (19 Sep 1801 to Nancy Hale), 1820 to 1850 Hickman County, TN censuses, parents Aquilla Lane and Agnes Fitzgerald, and daughter Mary Ann Lane Autry."
+        },
+        {
+          "title": "FamilySearch Ancestors LL93-P3G: Garrett Lane (1782 to 1863)",
+          "type": "familysearch_ancestor",
+          "url": "https://ancestors.familysearch.org/en/LL93-P3G/garrett-lane-1782-1863",
+          "proves": "Birth 18 Jun 1782, parents Aquilla Lane and Agnes Fitzgerald, marriage to Nancy Hale 19 Sep 1801 Jefferson County, TN."
+        }
+      ],
+      "generation": 8,
+      "relation": "6th Great Grandparent",
+      "parents": [
+        "aquilla-lane-1753",
+        "agnes-fitzgerald-1763"
+      ],
+      "spouses": [
+        "nancy-hale-lane-1784"
+      ],
+      "children": [
+        "mary-ann-lane"
+      ]
+    },
+    {
+      "id": "hannah-bell-leigh",
+      "name": "Hannah Bell Leigh",
+      "lifespan": "1755 to 1820",
+      "birth": "1755",
+      "death": "1820",
+      "places": "Virginia or New Jersey / Hampshire County, Virginia, United States",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Hannah Bell Leigh was born on July 26, 1755 and married Revolutionary War soldier Ferdinand Gulick around 1779 or 1780. She was the mother of twelve children, including William Gulick born in Romney, Hampshire County, Virginia in 1794. She died on October 2, 1820.",
+      "sources": [
+        {
+          "title": "SAR Patriot Research System: Ferdinand Gulick (P-171668)",
+          "type": "lineage_society_record",
+          "url": "https://sarpatriots.sar.org/patriot/display/171668",
+          "proves": "Confirms Hannah Lee/Leigh as spouse of Ferdinand Gulick and mother of his children including William."
+        },
+        {
+          "title": "WikiTree Profile: Ferdinand Gulick (1756 to 1836, Gulick-285)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Gulick-285",
+          "proves": "Documents Hannah Bell Leigh (b. July 26, 1755, d. Oct 2, 1820) and notes she was not the sister of Light Horse Harry Lee."
+        }
+      ],
+      "generation": 8,
+      "relation": "6th Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "ferdinand-gulick"
+      ],
+      "children": [
+        "william-gulick-1794"
+      ]
+    },
+    {
+      "id": "hannah-newman-1773",
+      "name": "Hannah Newman",
+      "lifespan": "1773 to 1838",
+      "birth": "1773 or 1775, Romney, Hampshire County, Virginia",
+      "death": "29 Jun 1838, Romney, Hampshire County, Virginia",
+      "places": "1773 or 1775, Romney, Hampshire County, Virginia / 29 Jun 1838, Romney, Hampshire County, Virginia",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Hannah Newman was born in Romney, Hampshire County, Virginia about 1773 to 1775, the daughter of Johann George Newman and Mary Elizabeth Robertson. She married Richard C. Blue about 1793 and was the mother of Ivy Hannah Blue Gulick and her siblings. She died in Romney on June 29, 1838.",
+      "sources": [
+        {
+          "title": "WikiTree Newman-9777: Hannah (Newman) Blue (1775 to 1838)",
+          "type": "wikitree",
+          "url": "https://www.wikitree.com/wiki/Newman-9777",
+          "proves": "Death 29 Jun 1838 Romney, Hampshire County, VA, parents Johann George Newman and Mary Elizabeth Robertson, spouse Richard C. Blue, daughter Ivy Hannah Blue Gulick."
+        },
+        {
+          "title": "FamilySearch Ancestors 2HMS-1DP: Hannah Newman (1773 to 1838)",
+          "type": "familysearch_ancestor",
+          "url": "https://ancestors.familysearch.org/en/2HMS-1DP/hannah-newman-1773-1838",
+          "proves": "Parents George Newman and Elizabeth Robertson; marriage to Richard C. Blue in 1793."
+        }
+      ],
+      "generation": 8,
+      "relation": "6th Great Grandparent",
+      "parents": [
+        "johann-george-newman-1745"
+      ],
+      "spouses": [
+        "richard-c-blue-1773"
+      ],
+      "children": [
+        "ivy-hannah-blue"
+      ]
+    },
+    {
+      "id": "jeremiah-gregory",
+      "name": "Jeremiah Gregory",
+      "lifespan": "1759 to 1833",
+      "birth": "1759",
+      "death": "1833",
+      "places": "Lunenburg County, Virginia, USA / Union County, South Carolina, USA",
+      "branch": "hancock",
+      "status": "probable",
+      "bio": "Jeremiah Gregory was born about 1759 in Lunenburg County, Colony of Virginia, the son of Isaac Gregory and Alsey Gerard Garrett, and moved with his family to Union County, South Carolina. He married Letitia Young, with whom he had children including George Young Gregory, and later married Ann Hartwell Macon in 1809. He died about November 1833 in Union County, South Carolina, where his probate records are indexed.",
+      "sources": [
+        {
+          "title": "Jeremiah Gregory (1759-abt.1833), WikiTree Profile Gregory-1355",
+          "type": "compiled_genealogy_with_citations",
+          "url": "https://www.wikitree.com/wiki/Gregory-1355",
+          "proves": "Cites South Carolina Wills and Probate Records for Jeremiah Gregory and documents his birth in Lunenburg County, Virginia, marriage to Letitia Young, and son George Young Gregory."
+        }
+      ],
+      "generation": 8,
+      "relation": "6th Great Grandparent",
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "george-young-gregory"
+      ]
+    },
+    {
+      "id": "martin-luther-miller-1758",
+      "name": "Martin Luther Miller",
+      "lifespan": "1758 to 1838",
+      "birth": "10 Feb 1758, Heidelberg, Baden Wuerttemberg, Germany",
+      "death": "29 Aug 1838, Sharps Chapel, Union County, Tennessee",
+      "places": "10 Feb 1758, Heidelberg, Baden Wuerttemberg, Germany / 29 Aug 1838, Sharps Chapel, Union County, Tennessee",
+      "branch": "miller",
+      "status": "confirmed",
+      "bio": "Martin Luther Miller was born in Germany in 1758 and arrived in Pennsylvania as a boy before settling in North Carolina. He enlisted in 1776 and served three years in the American Revolution as a private and musician in Captain Cook's company of the 9th North Carolina Regiment. After the war he moved to Union County, Tennessee, where he died in 1838 and is buried in Skaggs Cemetery under a Revolutionary War military marker.",
+      "sources": [
+        {
+          "title": "Find a Grave #11710091: Martin Luther Miller (1758 to 1838)",
+          "type": "gravestone",
+          "url": "https://www.findagrave.com/memorial/11710091/martin_luther-miller",
+          "proves": "Revolutionary War gravestone inscription (Pvt. Cook's Co., 9 NC Regt.), burial at Skaggs Cemetery, Maynardville, Union County, TN, wives Sarah Ritchie and Mary Elizabeth Giddens, and son George Miller (1785 to 1827)."
+        },
+        {
+          "title": "WikiTree Miller-41107: Martin Luther Miller (1758 to 1838)",
+          "type": "wikitree",
+          "url": "https://www.wikitree.com/wiki/Miller-41107",
+          "proves": "Cites DAR Lineage Book No. 82179 through first wife Sallie Richie and 9th North Carolina Regiment service."
+        }
+      ],
+      "generation": 8,
+      "relation": "6th Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "sarah-ritchie-miller-1760"
+      ],
+      "children": [
+        "george-miller-1785"
+      ],
+      "isPatriot": true,
+      "patriotNote": "Rev War Patriot (NC/TN Service, Heidelberg born)",
+      "highlightTag": "Rev War Patriot"
+    },
+    {
+      "id": "nancy-hale-lane-1784",
+      "name": "Nancy Hale",
+      "lifespan": "Born 1784",
+      "birth": "abt. 1784",
+      "death": "unknown, Hickman County, Tennessee",
+      "places": "abt. 1784 / unknown, Hickman County, Tennessee",
+      "branch": "jones",
+      "status": "confirmed",
+      "bio": "Nancy Hale was born about 1784 and married Garrett Lane in Jefferson County, Tennessee on September 19, 1801. She moved with Garrett to Hickman County, Tennessee and was the mother of nine children including Mary Ann Lane Autry.",
+      "sources": [
+        {
+          "title": "WikiTree Lane-4599: Garrett Lane",
+          "type": "wikitree",
+          "url": "https://www.wikitree.com/wiki/Lane-4599",
+          "proves": "Jefferson County, TN marriage license 379 (19 Sep 1801) to Garrett Lane."
+        }
+      ],
+      "generation": 8,
+      "relation": "6th Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "garrett-lane-1782"
+      ],
+      "children": [
+        "mary-ann-lane"
+      ]
+    },
+    {
+      "id": "richard-c-blue-1773",
+      "name": "Richard C. Blue",
+      "lifespan": "1773 to 1851",
+      "birth": "20 Oct 1773, Hampshire County, Virginia",
+      "death": "24 Mar 1851, Romney, Hampshire County, Virginia",
+      "places": "20 Oct 1773, Hampshire County, Virginia / 24 Mar 1851, Romney, Hampshire County, Virginia",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Richard C. Blue was born in Hampshire County, Virginia on October 20, 1773 to Uriah Blue and Susannah Williams. He married Hannah Newman about 1793 while his brother John Uriah Blue married Hannah's sister Sarah Newman. He lived his entire life in Hampshire County and died in Romney on March 24, 1851.",
+      "sources": [
+        {
+          "title": "WikiTree Blue-1336: Richard C. Blue (1773 to 1851)",
+          "type": "wikitree",
+          "url": "https://www.wikitree.com/wiki/Blue-1336",
+          "proves": "Birth 20 Oct 1773 Hampshire County, VA, death 1851, parents Uriah Blue and Susannah Williams, wife Hannah Newman, daughter Ivy Hannah Blue Gulick."
+        },
+        {
+          "title": "DAR Genealogical Research Database: Richard Blue (Ancestor A011540)",
+          "type": "dar_record",
+          "url": "https://services.dar.org/Public/DAR_Research/search_descendants/default.cfm?action=search&MyLast_Name=Blue&First_name=Richard",
+          "proves": "Confirms birth 20 Oct 1773 VA, death 24 Mar 1851 VA, lineage under DAR Ancestor A011540."
+        }
+      ],
+      "generation": 8,
+      "relation": "6th Great Grandparent",
+      "parents": [
+        "uriah-blue-1746",
+        "susannah-williams-1754"
+      ],
+      "spouses": [
+        "hannah-newman-1773"
+      ],
+      "children": [
+        "ivy-hannah-blue"
+      ]
+    },
+    {
+      "id": "sarah-ritchie-miller-1760",
+      "name": "Sarah \"Sallie\" Ritchie",
+      "lifespan": "1760 to 1798",
+      "birth": "abt. 1760",
+      "death": "abt. 1798, North Carolina",
+      "places": "abt. 1760 / abt. 1798, North Carolina",
+      "branch": "miller",
+      "status": "confirmed",
+      "bio": "Sarah Ritchie married Revolutionary War soldier Martin Luther Miller in North Carolina about 1780 and was the mother of his eldest children including George Miller. She died about 1798 before Martin remarried in Wilkes County, North Carolina.",
+      "sources": [
+        {
+          "title": "Find a Grave #11710091: Martin Luther Miller",
+          "type": "gravestone",
+          "url": "https://www.findagrave.com/memorial/11710091/martin_luther-miller",
+          "proves": "First wife of Martin Luther Miller and mother of George Miller (1785 to 1827)."
+        },
+        {
+          "title": "WikiTree Miller-41107: Martin Luther Miller",
+          "type": "wikitree",
+          "url": "https://www.wikitree.com/wiki/Miller-41107",
+          "proves": "DAR Lineage Book No. 82179 traces descent through first wife Sallie Richie."
+        }
+      ],
+      "generation": 8,
+      "relation": "6th Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "martin-luther-miller-1758"
+      ],
+      "children": [
+        "george-miller-1785"
+      ]
+    },
+    {
+      "id": "vanity-matteson",
+      "name": "Vanity Matteson",
+      "lifespan": "1747 to bef. 1816",
+      "birth": "1747",
+      "death": "bef. 1816",
+      "places": "West Greenwich, Kent County, Rhode Island, USA / Athens County, Ohio, USA",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "Vanity Matteson, also recorded as Verity or Varity Matteson, was born about 1747 in West Greenwich, Kent County, Rhode Island. She married Revolutionary War soldier David Dailey about 1770 in Shaftsbury, Bennington County, Vermont, and migrated with him to Athens County, Ohio. She died in Athens County, Ohio prior to David's later marriage, though one secondary tree gives an uncertain 1826 death date.",
+      "sources": [
+        {
+          "title": "SAR Patriot Record P-143189, David DAILEY/DAILY",
+          "type": "lineage_society_record",
+          "url": "https://sarpatriots.sar.org/patriot/display/143189",
+          "proves": "Identifies Vanity Matteson as spouse of Revolutionary War patriot David Dailey."
+        },
+        {
+          "title": "Verity (Matteson) Daily (abt.1747-abt.1826), WikiTree Profile Matteson-1386",
+          "type": "compiled_genealogy",
+          "url": "https://www.wikitree.com/wiki/Matteson-1386",
+          "proves": "Documents West Greenwich, Rhode Island origin, 1770 Shaftsbury, Vermont marriage to David Dailey, and variant spellings Vanity, Verity, and Varity."
+        }
+      ],
+      "generation": 8,
+      "relation": "6th Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "david-dailey"
+      ],
+      "children": [
+        "silas-w-dailey"
+      ]
+    },
+    {
+      "id": "agnes-fitzgerald-1763",
+      "name": "Agnes Fitzgerald",
+      "lifespan": "1763 to 1848",
+      "birth": "18 Jun 1763, Virginia",
+      "death": "abt. 1848, Tennessee",
+      "places": "18 Jun 1763, Virginia / abt. 1848, Tennessee",
+      "branch": "jones",
+      "status": "confirmed",
+      "bio": "Agnes Fitzgerald was born in Virginia on June 18, 1763, the daughter of Garrett Fitzgerald and Jane Lamkin Moore. She married Revolutionary War soldier Aquilla Lane on February 1, 1780 and applied for a widow's pension under file R6116. She was the mother of twelve children including Garrett Lane.",
+      "sources": [
+        {
+          "title": "WikiTree Lane-1326: Aquilla Lane",
+          "type": "wikitree",
+          "url": "https://www.wikitree.com/wiki/Lane-1326",
+          "proves": "Marriage 1 Feb 1780, Revolutionary War widow pension application R6116, parents Garrett Fitzgerald and Jane Lamkin Moore."
+        }
+      ],
+      "generation": 9,
+      "relation": "7th Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "aquilla-lane-1753"
+      ],
+      "children": [
+        "garrett-lane-1782"
+      ]
+    },
+    {
+      "id": "aquilla-lane-1753",
+      "name": "Aquilla Lane",
+      "lifespan": "1753 to 1819",
+      "birth": "18 May 1753, Virginia",
+      "death": "bef. Mar 1819, Jefferson County, Tennessee",
+      "places": "18 May 1753, Virginia / bef. Mar 1819, Jefferson County, Tennessee",
+      "branch": "jones",
+      "status": "confirmed",
+      "bio": "Aquilla Lane was born in Virginia on May 18, 1753, the son of Reverend Tidence Lane and Hester Van Bibber. He served as a private in the Virginia Militia during the American Revolution, is recognized as DAR Patriot Ancestor A068550, and also served in the War of 1812. He married Agnes Fitzgerald on February 1, 1780 in Washington County, North Carolina and died in Jefferson County, Tennessee before March 1819.",
+      "sources": [
+        {
+          "title": "WikiTree Lane-1326: Aquilla Lane (1753 to bef. 1819)",
+          "type": "wikitree",
+          "url": "https://www.wikitree.com/wiki/Lane-1326",
+          "proves": "DAR Patriot Ancestor A068550, Revolutionary War pension file R6116 (NARA M804 Roll 1519), War of 1812 service (NARA M602), parents Rev. Tidence Lane and Hester Van Bibber, wife Agnes Fitzgerald, son Garrett Lane."
+        },
+        {
+          "title": "Find a Grave #32743085: Aquilla Lane",
+          "type": "gravestone",
+          "url": "https://www.findagrave.com/memorial/32743085/aquilla-lane",
+          "proves": "Burial at Tidence Lane Cemetery, Tennessee, Revolutionary War veteran."
+        }
+      ],
+      "generation": 9,
+      "relation": "7th Great Grandparent",
+      "parents": [
+        "rev-tidence-lane-1724"
+      ],
+      "spouses": [
+        "agnes-fitzgerald-1763"
+      ],
+      "children": [
+        "garrett-lane-1782"
+      ],
+      "isPatriot": true,
+      "patriotNote": "Rev War Patriot (DAR #A068550)",
+      "highlightTag": "Rev War Patriot"
+    },
+    {
+      "id": "cornelius-autry-sr",
+      "name": "Cornelius Autry Sr.",
+      "lifespan": "abt. 1709 to 1720 to abt. 1778 to 1788",
+      "birth": "abt. 1709 to 1720",
+      "death": "abt. 1778 to 1788",
+      "places": "Uncertain (traditionally France or Ireland; unproven by primary records) / Edgecombe or Sampson County, North Carolina",
+      "branch": "jones",
+      "status": "candidate",
+      "bio": "Cornelius Autry Sr. was a colonial planter in Edgecombe County, North Carolina, appearing in land records by 1745 and 1746 and associated with several thousand acres in Edgecombe, Pitt, Duplin, and Sampson Counties. He is documented as the progenitor of the Sampson County, North Carolina, Autry clan whose sons and grandsons headed all six Autry households in the 1790 Sampson County census and all ten in the 1800 census. He is listed here as a candidate ancestral progenitor only because no primary record has yet proved which specific son or grandson of Cornelius Autry Sr. fathered William H. Autry in 1794 or 1796.",
+      "sources": [
+        {
+          "title": "WikiTree Profile Autrey-44: Cornelius George Autrey Sr (abt. 1709 to 1778)",
+          "type": "secondary_with_primary_citations",
+          "url": "https://www.wikitree.com/wiki/Autrey-44",
+          "proves": "Summarizes Edgecombe/Duplin/Sampson County NC land, tax (1783 Duplin, 1784 Sampson), and genealogical literature (Bundy & Brooks, Mahan Blair Autry) establishing Cornelius Autry Sr. as the NC Autry progenitor."
+        },
+        {
+          "title": "NCGenWeb Sampson County 1790 Federal Census Index",
+          "type": "census_index",
+          "url": "https://www.ncgenweb.us/sampson/census/1790Index.htm",
+          "proves": "Documents the six pre-1800 Autry heads of household in Sampson County, NC in 1790: Cornelius, Drury, Isam, John, Rachael, and Theophilus Autry."
+        },
+        {
+          "title": "NCGenWeb Sampson County 1800 Federal Census Index",
+          "type": "census_index",
+          "url": "https://www.ncgenweb.us/sampson/census/1800Index.htm",
+          "proves": "Documents all ten Autry/Aughtry heads of household in Sampson County, NC in 1800: Alexander, Hardy, Isam (two), Cornelius, Drury, John, Newsom, Rachel, and Theophilus."
+        }
+      ],
+      "generation": 9,
+      "relation": "Candidate 7th Great Grandparent (Colonial Autry Progenitor)",
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "william-h-autry"
+      ]
+    },
+    {
+      "id": "johann-george-newman-1745",
+      "name": "Johann George \"George\" Newman",
+      "lifespan": "1745 to 1804",
+      "birth": "abt. Jan 1745, Prince William County, Virginia",
+      "death": "abt. 27 Apr 1804, Londonderry, Ross County, Ohio",
+      "places": "abt. Jan 1745, Prince William County, Virginia / abt. 27 Apr 1804, Londonderry, Ross County, Ohio",
+      "branch": "gulick",
+      "status": "probable",
+      "bio": "Johann George Newman was born in Virginia about 1745 and married Mary Elizabeth Robertson about 1765. He lived in Hampshire County, Virginia before moving to Ross County, Ohio, where he died about 1804 and is buried at Concord Cemetery in Londonderry.",
+      "sources": [
+        {
+          "title": "WikiTree Newman-9778: Johann George Newman (abt. 1745 to abt. 1804)",
+          "type": "wikitree",
+          "url": "https://www.wikitree.com/wiki/Newman-9778",
+          "proves": "Wife Mary Elizabeth Robertson and children including Hannah Newman Blue."
+        }
+      ],
+      "generation": 9,
+      "relation": "7th Great Grandparent",
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "hannah-newman-1773"
+      ]
+    },
+    {
+      "id": "john-m-gulick",
+      "name": "John M. Gulick",
+      "lifespan": "1729 to 1808",
+      "birth": "1729",
+      "death": "1808",
+      "places": "Montgomery Township, Somerset County, New Jersey / Loudoun County, Virginia, United States",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "John M. Gulick was born in 1729 in Somerset County, New Jersey, the son of Johannes Gulick and Ranscha Van Sicklen. He lived in Amwell Township, Hunterdon County, New Jersey in 1752 and moved to Loudoun County, Virginia around 1778, buying 608 acres near Middleburg in May 1785. His 1807 Loudoun County will explicitly names his wife Leanor and leaves ninety pounds to his son Ferdinand Gulick.",
+      "sources": [
+        {
+          "title": "Gulicks of the U.S.A. by David E. Gulick (1961), pp. 227, 254-256 (Entry 4-D-36)",
+          "type": "published_genealogy",
+          "url": "https://archive.org/details/gulicksofusadavi00guli",
+          "proves": "Transcribes John's Aug 6, 1795 letter from Loudoun Co., VA naming siblings Minor (Minne) and Jemima, and abstracts his 1807 Loudoun Co. will naming wife Leanor and son Ferdinand (90 pounds)."
+        },
+        {
+          "title": "WikiTree Profile: John M Gulick (abt. 1729-abt. 1807, Gulick-159)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Gulick-159",
+          "proves": "Cites Loudoun County Deed Book P pp. 355-356 (May 3-4, 1785, 608 acres), Deed Book 2P p. 32 (Dec 1, 1807, John and wife Lenah to Moses and George Gulick), and Francis Quick's Jan 6, 1772 Hunterdon County will."
+        },
+        {
+          "title": "Find a Grave Memorial #157359131: John Gulick (1729 to 1808)",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/157359131/john-gulick",
+          "proves": "Documents John Gulick's parents Johannes Gulick and Reinshe Van Sicklen, Virginia State Archives death entry for son George Gulick, and 1808 Loudoun County probate."
+        }
+      ],
+      "generation": 9,
+      "relation": "7th Great Grandparent",
+      "parents": [
+        "johannes-gulick",
+        "ranscha-van-sicklen"
+      ],
+      "spouses": [
+        "magdalena-leanor-quick"
+      ],
+      "children": [
+        "ferdinand-gulick"
+      ]
+    },
+    {
+      "id": "magdalena-leanor-quick",
+      "name": "Magdalena Leanor Quick",
+      "lifespan": "abt 1730 to aft 1807",
+      "birth": "abt 1730",
+      "death": "aft 1807",
+      "places": "Hunterdon County, New Jersey / Loudoun County, Virginia, United States",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Magdalena Leanor Quick was born around 1730 in Hunterdon County, New Jersey, the daughter of Francis Quick of Amwell Township. Her father's January 6, 1772 will explicitly identifies her as Lenah, wife of John Gulick. She moved with John to Loudoun County, Virginia, where she co-signed a deed in December 1807 and was provided for in his 1807 will.",
+      "sources": [
+        {
+          "title": "Gulicks of the U.S.A. by David E. Gulick (1961), pp. 254-256 (Entry 4-D-36)",
+          "type": "published_genealogy",
+          "url": "https://archive.org/details/gulicksofusadavi00guli",
+          "proves": "Cites NJ Archives Abstracts of Wills Vol. V (1771 to 1780) for Francis Quick of Amwell Twp, Hunterdon Co., NJ, naming daughter Lenah wife of John Gulick, and John's 1807 will providing for wife Leanor."
+        },
+        {
+          "title": "WikiTree Profile: John M Gulick (Gulick-159)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Gulick-159",
+          "proves": "Documents Loudoun County Deed Book 2P p. 32 (Dec 1, 1807) executed by John Gulick and wife Lenah."
+        }
+      ],
+      "generation": 9,
+      "relation": "7th Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "john-m-gulick"
+      ],
+      "children": [
+        "ferdinand-gulick"
+      ]
+    },
+    {
+      "id": "susannah-williams-1754",
+      "name": "Susannah Williams",
+      "lifespan": "1754 to 1815",
+      "birth": "25 Nov 1754, Hampshire County, Virginia",
+      "death": "19 Sep 1815, Hampshire County, Virginia",
+      "places": "25 Nov 1754, Hampshire County, Virginia / 19 Sep 1815, Hampshire County, Virginia",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Susannah Williams was born in Hampshire County, Virginia on November 25, 1754 to Richard Williams and Susannah Peters. She married Uriah Blue in Hampshire County about 1770 to 1772 and was the mother of Richard C. Blue. She died in Hampshire County on September 19, 1815.",
+      "sources": [
+        {
+          "title": "WikiTree Blue-1336: Richard C. Blue",
+          "type": "wikitree",
+          "url": "https://www.wikitree.com/wiki/Blue-1336",
+          "proves": "Birth 25 Nov 1754, death 19 Sep 1815 Hampshire County, VA, parents Richard Williams (d. 3 Sep 1786) and Susannah Peters (d. 1785)."
+        },
+        {
+          "title": "WikiTree Peters-12012: Susannah (Peters) Williams",
+          "type": "wikitree",
+          "url": "https://www.wikitree.com/wiki/Peters-12012",
+          "proves": "Mother Susannah Peters Williams (bef. 1732 to 1785, Hampshire County, VA)."
+        }
+      ],
+      "generation": 9,
+      "relation": "7th Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "uriah-blue-1746"
+      ],
+      "children": [
+        "richard-c-blue-1773"
+      ]
+    },
+    {
+      "id": "uriah-blue-1746",
+      "name": "Uriah Blue",
+      "lifespan": "1746 to 1814",
+      "birth": "2 Dec 1746, Somerset County, New Jersey or Hampshire County, Virginia",
+      "death": "14 Apr 1814, Hampshire County, Virginia",
+      "places": "2 Dec 1746, Somerset County, New Jersey or Hampshire County, Virginia / 14 Apr 1814, Hampshire County, Virginia",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Uriah Blue was born on December 2, 1746, the son of Revolutionary War patriot John J. Blue Sr. and Mary Marshall. He inherited Fairfax Lot 27 in Hampshire County, Virginia under his father's 1791 will and married Susannah Williams about 1770 to 1772. He died intestate in Hampshire County on April 14, 1814.",
+      "sources": [
+        {
+          "title": "WikiTree Blue-416: Uriah Blue (1746 to 1814)",
+          "type": "wikitree",
+          "url": "https://www.wikitree.com/wiki/Blue-416",
+          "proves": "Birth 2 Dec 1746, death 14 Apr 1814 Hampshire County, VA, parents John J. Blue Sr. and Mary Marshall, wife Susannah Williams, son Richard C. Blue."
+        },
+        {
+          "title": "FamilySearch Ancestors L7JB-ZFV: Uriah Blue (1746 to 1814)",
+          "type": "familysearch_ancestor",
+          "url": "https://ancestors.familysearch.org/en/L7JB-ZFV/uriah-blue-1746-1814",
+          "proves": "Birth 2 Dec 1746 Somerset, NJ, parents John Blue and Mary Marshall, marriage to Susannah Williams in 1770 Hampshire County, VA."
+        }
+      ],
+      "generation": 9,
+      "relation": "7th Great Grandparent",
+      "parents": [
+        "john-j-blue-sr-1713",
+        "mary-marshall-blue-1717"
+      ],
+      "spouses": [
+        "susannah-williams-1754"
+      ],
+      "children": [
+        "richard-c-blue-1773"
+      ]
+    },
+    {
+      "id": "johannes-gulick",
+      "name": "Johannes Gulick",
+      "lifespan": "1695 to bef 1751",
+      "birth": "1695",
+      "death": "bef 1751",
+      "places": "Gravesend, Kings County, Long Island, New York / Rocky Hill, Somerset County, New Jersey",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Johannes Gulick was born in 1695 at Gravesend, Long Island, the youngest son of Jochem Hendrick Gulick and Jacomyntie Teunisse Van Pelt. He married Ranscha Van Sicklen around 1722 and purchased a 220-acre plantation at Rocky Hill on the Millstone River in Somerset County, New Jersey in February 1727. His will dated March 24, 1731 names his wife Rantsha, his brothers Hendrick, Jocham, and Peter as executors, and his five underage children including son John.",
+      "sources": [
+        {
+          "title": "Gulicks of the U.S.A. by David E. Gulick (1961), p. 227 (Entry 3-C-12)",
+          "type": "published_genealogy",
+          "url": "https://archive.org/details/gulicksofusadavi00guli",
+          "proves": "Abstracts Trenton NJ Will File 365-J (dated Mar 24, 1730/31, proved Jul 23, 1755) naming wife Rantsha, brothers Hendrick, Jocham, and Peter Gulick, and five children: Jochem, Jacomyntie, Fernandus, John, and Minnah."
+        },
+        {
+          "title": "WikiTree Profile: Johannes Gulick (1695 to 1753, Gulick-286)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Gulick-286",
+          "proves": "Documents 1727 Somerset County 220-acre land purchase (Liber 25 p. 113), 1731 will, and 1754 inventory."
+        }
+      ],
+      "generation": 10,
+      "relation": "8th Great Grandparent",
+      "parents": [
+        "jochem-hendrick-gulick",
+        "jacomyntie-van-pelt"
+      ],
+      "spouses": [
+        "ranscha-van-sicklen"
+      ],
+      "children": [
+        "john-m-gulick"
+      ]
+    },
+    {
+      "id": "john-j-blue-sr-1713",
+      "name": "John J. Blue Sr.",
+      "lifespan": "1713 to 1791",
+      "birth": "1713, Somerset County, New Jersey",
+      "death": "bef. 14 Apr 1791, Hampshire County, Virginia",
+      "places": "1713, Somerset County, New Jersey / bef. 14 Apr 1791, Hampshire County, Virginia",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "John J. Blue Sr. was born in Somerset County, New Jersey in 1713, the son of John Uriah Blew III and Cattron Van Meter, and married Mary Marshall in 1739 before migrating to Hampshire County, Virginia. During the American Revolution he rendered patriotic service by furnishing a horse to Virginia forces, earning recognition as DAR Ancestor A011540. His Hampshire County will was proved on April 14, 1791 and explicitly devised Fairfax Lot 27 to his son Uriah Blue.",
+      "sources": [
+        {
+          "title": "Find a Grave #47581291: John Blue (1713 to 1791)",
+          "type": "gravestone_and_probate",
+          "url": "https://www.findagrave.com/memorial/47581291/john_j-blue",
+          "proves": "Cites Hampshire County Will Book Vol. 2 p. 261 (1790) and Vol. 1 #28 (1791) plus DAR Ancestor A011540 (Abercrombie and Slatten, VA Rev Pub Claims Vol. 2 p. 453, furnished a horse)."
+        },
+        {
+          "title": "WikiTree Blue-344: John J. Blue Sr. (1713 to bef. 1791)",
+          "type": "wikitree",
+          "url": "https://www.wikitree.com/wiki/Blue-344",
+          "proves": "Will proved 14 Apr 1791 dividing land among eldest sons by Mary Marshall including Lot 27 to Uriah Blue."
+        }
+      ],
+      "generation": 10,
+      "relation": "8th Great Grandparent",
+      "parents": [
+        "john-uriah-blew-1691"
+      ],
+      "spouses": [
+        "mary-marshall-blue-1717"
+      ],
+      "children": [
+        "uriah-blue-1746"
+      ],
+      "isPatriot": true,
+      "patriotNote": "Rev War Patriot (DAR #A011540)",
+      "highlightTag": "Rev War Patriot"
+    },
+    {
+      "id": "mary-marshall-blue-1717",
+      "name": "Mary Marshall",
+      "lifespan": "1717 to 1753",
+      "birth": "1717, Somerset County, New Jersey",
+      "death": "abt. 1753, Somerset County, New Jersey",
+      "places": "1717, Somerset County, New Jersey / abt. 1753, Somerset County, New Jersey",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Mary Marshall was born in Somerset County, New Jersey in 1717 and married John J. Blue Sr. in 1739. She was the mother of his four eldest sons John, Michael, Uriah, and Garrett before her death about 1753.",
+      "sources": [
+        {
+          "title": "WikiTree Marshall-16180: Mary (Marshall) Blue",
+          "type": "wikitree",
+          "url": "https://www.wikitree.com/wiki/Marshall-16180",
+          "proves": "First wife of John J. Blue Sr. and mother of Uriah Blue."
+        }
+      ],
+      "generation": 10,
+      "relation": "8th Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "john-j-blue-sr-1713"
+      ],
+      "children": [
+        "uriah-blue-1746"
+      ]
+    },
+    {
+      "id": "ranscha-van-sicklen",
+      "name": "Ranscha Van Sicklen",
+      "lifespan": "abt 1692 to aft 1753",
+      "birth": "abt 1692",
+      "death": "aft 1753",
+      "places": "Gravesend, Kings County, Long Island, New York / Somerset County, New Jersey",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Ranscha Van Sicklen, also recorded as Rensie, Rantsha, or Renige, was born around 1692 in Gravesend, Long Island, the daughter of Ferdinandus Van Sicklen and Geertje Minnes. She is named in her father's New York will and married Johannes Gulick around 1722, moving with him to Rocky Hill, Somerset County, New Jersey. After Johannes's death she remarried Samuel Gulick.",
+      "sources": [
+        {
+          "title": "WikiTree Profile: Renige van Sicklen (abt. 1692, Van_Sicklen-32)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Van_Sicklen-32",
+          "proves": "Cites NYHS Abstracts of Wills Liber 15 (1896) for the will of Ferdinandus van Sickelen naming daughter Renige, and marriage to Johannes Gulick."
+        },
+        {
+          "title": "Gulicks of the U.S.A. by David E. Gulick (1961), p. 227",
+          "type": "published_genealogy",
+          "url": "https://archive.org/details/gulicksofusadavi00guli",
+          "proves": "Confirms Ranscha (Rensie) Van Sicklen as wife of Johannes Gulick and transcribes the May 1, 1749 estate receipt signed by her second husband Samuel Gulick."
+        }
+      ],
+      "generation": 10,
+      "relation": "8th Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "johannes-gulick"
+      ],
+      "children": [
+        "john-m-gulick"
+      ]
+    },
+    {
+      "id": "rev-tidence-lane-1724",
+      "name": "Rev. Tidence Lane Sr.",
+      "lifespan": "1724 to 1806",
+      "birth": "31 Aug 1724, St. Paul's Parish, Baltimore County, Maryland",
+      "death": "30 Jan 1806, Whitesburg, Jefferson (now Hamblen) County, Tennessee",
+      "places": "31 Aug 1724, St. Paul's Parish, Baltimore County, Maryland / 30 Jan 1806, Whitesburg, Jefferson (now Hamblen) County, Tennessee",
+      "branch": "jones",
+      "status": "confirmed",
+      "bio": "Reverend Tidence Lane Sr. was born in St. Paul's Parish, Baltimore County, Maryland on August 31, 1724, the son of Richard Lane and Sarah Fuller. He married Hester Van Bibber in All Saints Parish, Frederick, Maryland on May 9, 1743 and later led pioneer settlers into Tennessee, founding Buffalo Ridge Baptist Church, the first permanent church in Tennessee. Recognized as DAR Patriot Ancestor A068802, he left a will dated July 5, 1805 in Jefferson County, Tennessee and died on January 30, 1806.",
+      "sources": [
+        {
+          "title": "WikiTree Lane-1274: Tidence Lane (1724 to 1806)",
+          "type": "wikitree",
+          "url": "https://www.wikitree.com/wiki/Lane-1274",
+          "proves": "DAR Patriot Ancestor A068802, All Saints Parish Frederick MD marriage register (9 May 1743 to Hester Van Bibber), Jefferson County TN will (5 Jul 1805), parents Richard Lane (1702 to 1770) and Sarah Fuller (1702 to 1784), grandparents Dutton Lane (abt. 1672 to 1716) and Pretiosa Tydings."
+        },
+        {
+          "title": "Find a Grave #32743064: Rev. Tidence Lane Sr.",
+          "type": "gravestone",
+          "url": "https://www.findagrave.com/memorial/32743064/tidence-lane",
+          "proves": "Birth 31 Aug 1724 St. Paul's, Baltimore County, MD, death 30 Jan 1806 Whitesburg, Hamblen County, TN."
+        }
+      ],
+      "generation": 10,
+      "relation": "8th Great Grandparent",
+      "parents": [
+        "richard-lane-1702"
+      ],
+      "spouses": [],
+      "children": [
+        "aquilla-lane-1753"
+      ],
+      "isPatriot": true,
+      "patriotNote": "Rev War Patriot (DAR #A068802)",
+      "highlightTag": "Rev War Patriot"
+    },
+    {
+      "id": "jacomyntie-van-pelt",
+      "name": "Jacomyntie Teunisse Van Pelt",
+      "lifespan": "abt 1652 to bef 1723",
+      "birth": "abt 1652",
+      "death": "bef 1723",
+      "places": "Tuil, Gelderland, Netherlands / Gravesend, Kings County, New York",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Jacomyntie Teunisse Van Pelt was born around 1652 in Gelderland, Netherlands, the daughter of Anthonius Teunis Jansen Lanen Van Pelt and Grietje Jans. She emigrated to New Netherland with her family in 1663 and married Jochem Hendrick Gulick around 1676 at Gravesend, Long Island. She is named as wife Jaquimyntie in Jochem's December 1711 will.",
+      "sources": [
+        {
+          "title": "WikiTree Profile: Jacomyntie Teunisse (Van Pelt) Gulick (abt. 1652 to 1723, Van_Pelt-124)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Van_Pelt-124",
+          "proves": "Documents Jacomyntie Teunisse Van Pelt as wife of Jochem Hendrick Gulick and mother of their Gravesend children."
+        },
+        {
+          "title": "WikiTree Profile: Jochem Hendrick Gulick (Gulick-29)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Gulick-29",
+          "proves": "Transcribes Jochem's Dec 20, 1711 will leaving his Gravesend estate to loving wife Jaquimyntie."
+        }
+      ],
+      "generation": 11,
+      "relation": "9th Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "jochem-hendrick-gulick"
+      ],
+      "children": [
+        "johannes-gulick"
+      ]
+    },
+    {
+      "id": "jochem-hendrick-gulick",
+      "name": "Jochem Hendrick Gulick",
+      "lifespan": "abt 1650 to bef 1723",
+      "birth": "abt 1650",
+      "death": "bef 1723",
+      "places": "Netherlands or New Netherland / Gravesend, Kings County, New York",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Jochem Hendrick Gulick was born around 1650 to immigrant Hendrick Gulick and Geertruijd Jochems Willekens. When he took the Kings County Oath of Allegiance in 1687 he stated he had been in the colony thirty-four years, confirming his 1653 arrival in New Netherland. He married Jacomyntie Teunisse Van Pelt around 1676 and wrote his Gravesend will on December 20, 1711, proved August 26, 1723, naming his wife and children including youngest son Johannes.",
+      "sources": [
+        {
+          "title": "WikiTree Profile: Jochem Hendrick Gulick (abt. 1649-aft. 1711, Gulick-29)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Gulick-29",
+          "proves": "Transcribes Jochem Guylick's Dec 20, 1711 Gravesend will (proved Aug 26, 1723) naming wife Jaquimyntie and children including Johannes, and cites the 1687 Oath of Allegiance."
+        },
+        {
+          "title": "Gulicks of the U.S.A. by David E. Gulick (1961), Entry 2-B-2",
+          "type": "published_genealogy",
+          "url": "https://archive.org/details/gulicksofusadavi00guli",
+          "proves": "Establishes Jochem Gulick (2-B-2) as son of Hendrick Gulick (1-A-1), husband of Jacomyntie Van Pelt, and father of twelve children including Johannes (3-C-12)."
+        }
+      ],
+      "generation": 11,
+      "relation": "9th Great Grandparent",
+      "parents": [
+        "hendrick-gulick",
+        "geertruijd-jochems-willekens"
+      ],
+      "spouses": [
+        "jacomyntie-van-pelt"
+      ],
+      "children": [
+        "johannes-gulick"
+      ]
+    },
+    {
+      "id": "john-uriah-blew-1691",
+      "name": "John Uriah (Blew) Blue III",
+      "lifespan": "1691 to 1770",
+      "birth": "abt. 1691, Jamaica, Queens, New York Colony",
+      "death": "20 Jun 1770, Romney, Hampshire County, Virginia",
+      "places": "abt. 1691, Jamaica, Queens, New York Colony / 20 Jun 1770, Romney, Hampshire County, Virginia",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "John Uriah Blew III was born in New York Colony about 1691 to Jan Jansz Blaauw Sr. and Marytje, and moved with his family to Somerset County, New Jersey before later settling in Romney, Hampshire County, Virginia. He married Cattron Van Meter about 1712 and was the father of John J. Blue Sr. His estate is recorded in Hampshire County Wills Volumes 1 to 2.",
+      "sources": [
+        {
+          "title": "WikiTree Blew-31: John Uriah (Blew) Blue III (abt. 1691 to 1770)",
+          "type": "wikitree",
+          "url": "https://www.wikitree.com/wiki/Blew-31",
+          "proves": "Cites New Jersey Archives Vol. XXXII (Abstracts of Wills 1751 to 1760), Hampshire County Wills Vol. 1 to 2, and William H. Blue's Descendants of John Blaw (Blue) d. 1757 Somerset County, NJ (4th ed., 1990)."
+        }
+      ],
+      "generation": 11,
+      "relation": "9th Great Grandparent",
+      "parents": [
+        "jan-jansz-blaauw-1677"
+      ],
+      "spouses": [],
+      "children": [
+        "john-j-blue-sr-1713"
+      ]
+    },
+    {
+      "id": "richard-lane-1702",
+      "name": "Richard Lane",
+      "lifespan": "1702 to 1770",
+      "birth": "15 Jul 1702, Baltimore County, Maryland",
+      "death": "abt. 1770, Baltimore County, Maryland",
+      "places": "15 Jul 1702, Baltimore County, Maryland / abt. 1770, Baltimore County, Maryland",
+      "branch": "jones",
+      "status": "confirmed",
+      "bio": "Richard Lane was born in Baltimore County, Maryland on July 15, 1702, the son of Dutton Lane and Pretiosa Tydings. He married Sarah Fuller and was the father of Reverend Tidence Lane Sr.",
+      "sources": [
+        {
+          "title": "WikiTree Lane-1274 citing Larry A. James, The Lane Family (1986)",
+          "type": "published_genealogy",
+          "url": "https://www.wikitree.com/wiki/Lane-1274",
+          "proves": "Parents of Rev. Tidence Lane Sr. (1724 to 1806) in Baltimore County, Maryland."
+        }
+      ],
+      "generation": 11,
+      "relation": "9th Great Grandparent",
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "rev-tidence-lane-1724"
+      ]
+    },
+    {
+      "id": "geertruijd-jochems-willekens",
+      "name": "Geertruijd Jochems Willekens",
+      "lifespan": "abt 1625 to bef 1678",
+      "birth": "abt 1625",
+      "death": "bef 1678",
+      "places": "Meldorf, Schleswig-Holstein, Germany / New York",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Geertruijd Jochems Willekens was born around 1625 at Meldorf near Hamburg and married Dutch seaman Hendrick Gulick on December 19, 1643. She arrived in New Amsterdam with Hendrick by May 1653 and remarried Claes Claeszen after Hendrick's death later that year. In February 1659 she sailed back to New Amsterdam aboard De Trouw with two young children, including seven-year-old Jochem Gulick.",
+      "sources": [
+        {
+          "title": "WikiTree Profile: Hendrik (Gulick) Van Gulick (Gulick-108)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Gulick-108",
+          "proves": "Cites Dec 19, 1643 marriage register, 1653 New Amsterdam remarriage to Claes Claeszen, and Feb 1659 passenger list of De Trouw (Tepper, New World Immigrants Vol. 1 p. 173)."
+        }
+      ],
+      "generation": 12,
+      "relation": "10th Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "hendrick-gulick"
+      ],
+      "children": [
+        "jochem-hendrick-gulick"
+      ]
+    },
+    {
+      "id": "hendrick-gulick",
+      "name": "Hendrick Gulick",
+      "lifespan": "abt 1625 to 1653",
+      "birth": "abt 1625",
+      "death": "1653",
+      "places": "Nes, Ameland, Friesland, Netherlands / New Amsterdam or Gravesend, New Netherland",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Hendrick Gulick was a Dutch seaman born around 1625 at Nes on the Frisian island of Ameland, who married Geertie Jochems Willekens on December 19, 1643. He emigrated to New Amsterdam by May 11, 1653, when he served as a baptismal sponsor at the Reformed Dutch Church of New Amsterdam. He died shortly afterward before September 11, 1653, leaving his son Jochem as the progenitor of the American Gulick line.",
+      "sources": [
+        {
+          "title": "WikiTree Profile: Hendrik (Gulick) Van Gulick (abt. 1625 to 1653, Gulick-108)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Gulick-108",
+          "proves": "Cites Dec 19, 1643 marriage register No. 460 fol. 158, May 11, 1653 Reformed Dutch Church of New Amsterdam baptismal sponsorship (Evans p. 34), widow's remarriage to Claes Claeszen in Sep 1653, and O'Callaghan's Documentary History of NY Vol. 1 p. 661."
+        },
+        {
+          "title": "Gulicks of the U.S.A. by David E. Gulick (1961), Entry 1-A-1",
+          "type": "published_genealogy",
+          "url": "https://archive.org/details/gulicksofusadavi00guli",
+          "proves": "Establishes Hendrick Gulick (1-A-1) as the 1653 immigrant ancestor and father of Jochem Gulick (2-B-2)."
+        }
+      ],
+      "generation": 12,
+      "relation": "10th Great Grandparent",
+      "parents": [],
+      "spouses": [
+        "geertruijd-jochems-willekens"
+      ],
+      "children": [
+        "jochem-hendrick-gulick"
+      ]
+    },
+    {
+      "id": "jan-jansz-blaauw-1677",
+      "name": "Jan Jansz Blaauw Sr. (John Blaw)",
+      "lifespan": "1677 to 1757",
+      "birth": "bef. 9 Dec 1677, Gowanus, Kings County, New York",
+      "death": "11 Oct 1757, Somerset County, New Jersey",
+      "places": "bef. 9 Dec 1677, Gowanus, Kings County, New York / 11 Oct 1757, Somerset County, New Jersey",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Jan Jansz Blaauw Sr., known in New Jersey records as John Blaw, was baptized in Kings County, New York by December 1677 and settled in Somerset County, New Jersey. He is the documented progenitor of the Blue family of Somerset County and Hampshire County, Virginia, with his 1757 will abstracted in Volume XXXII of the New Jersey Archives.",
+      "sources": [
+        {
+          "title": "WikiTree Blew-31 citing NJ Archives Vol. XXXII and William H. Blue (1990)",
+          "type": "probate_abstract",
+          "url": "https://www.wikitree.com/wiki/Blew-31",
+          "proves": "New Jersey Abstracts of Wills 1751 to 1760 (Vol. XXXII) and National Blue Family Association genealogy document John Blaw (d. 11 Oct 1757, Somerset County, NJ)."
+        }
+      ],
+      "generation": 12,
+      "relation": "10th Great Grandparent",
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "john-uriah-blew-1691"
+      ]
+    },
+    {
+      "id": "ellen-horrall-barber-1827",
+      "name": "Ellen (Eleanor) Horrall Barber",
+      "lifespan": "1827 to 1885",
+      "birth": "26 Oct 1827, Daviess County, Indiana",
+      "death": "2 Feb 1885, Daviess County, Indiana",
+      "places": "Daviess County, Indiana",
+      "generation": 6,
+      "relation": "4th Great Grandparent",
+      "branch": "hancock",
+      "status": "probable",
+      "bio": "Ellen, also recorded as Eleanor, Horrall Barber was born on October 26, 1827 in Daviess County, Indiana, and died there on February 2, 1885. She married Samuel L. Barber and is named as the mother of Margaret Jane Barber on Margaret's 1942 Indiana death certificate. Find a Grave lists Margaret Jane Barber Goodwin among her children and places Ellen in Mount Gilead Cemetery, Veale Township, the same cemetery where Margaret is buried. The link is probable rather than confirmed because it rests on the death certificate naming Ellen Barber together with the memorial, not on a household record that names both parents together.",
+      "sources": [
+        {
+          "title": "Find a Grave #229639933 Ellen Horrall Barber (1827 to 1885)",
+          "type": "record",
+          "url": "https://www.findagrave.com/memorial/229639933/ellen-barber",
+          "proves": "Birth 26 Oct 1827 Daviess Co. IN, death 2 Feb 1885, burial Mount Gilead Cemetery, married Samuel L Barber 28 Apr 1847, parents William Buckey Horrall Jr and Margaret Stone, child Margaret Jane Barber Goodwin 1853 to 1942."
+        },
+        {
+          "title": "Carolina Cousins #122107 Margaret Jane Barber (Indiana death certificate)",
+          "type": "record",
+          "url": "https://carolinacousins.org/g122/p122107.htm",
+          "proves": "Death certificate names mother Ellen Barber."
+        },
+        {
+          "title": "FamilySearch Ancestors 21JN-F17 Samuel L. Barber (1823 to 1878)",
+          "type": "record",
+          "url": "https://ancestors.familysearch.org/en/21JN-F17/samuel-l.-barber-1823-1878",
+          "proves": "Samuel L. Barber married Eleanor Horrall about 1850; buried Mount Gilead Cemetery; parents Allan Barber and Rachael Hughbanks."
+        }
+      ],
+      "parents": [
+        "william-buckey-horrall-jr-1793",
+        "margaret-stone-horrall-1793"
+      ],
+      "spouses": [
+        "samuel-barber-indiana"
+      ],
+      "children": [
+        "margaret-jane-barber"
+      ]
+    },
+    {
+      "id": "william-buckey-horrall-jr-1793",
+      "name": "William Buckey Horrall Jr.",
+      "lifespan": "1793 to 1866",
+      "birth": "1793",
+      "death": "1866",
+      "places": "Indiana",
+      "generation": 7,
+      "relation": "5th Great Grandparent",
+      "branch": "hancock",
+      "status": "probable",
+      "bio": "William Buckey Horrall Jr. was born in 1793 and died in 1866. Find a Grave lists him as the father of Ellen Horrall Barber, wife of Samuel L. Barber and probable mother of Margaret Jane Barber.",
+      "sources": [
+        {
+          "title": "Find a Grave #229639933",
+          "type": "record",
+          "url": "https://www.findagrave.com/memorial/229639933/ellen-barber",
+          "proves": "Listed as father of Ellen Horrall Barber."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "margaret-stone-horrall-1793"
+      ],
+      "children": [
+        "ellen-horrall-barber-1827"
+      ]
+    },
+    {
+      "id": "margaret-stone-horrall-1793",
+      "name": "Margaret Peggy Stone Horrall",
+      "lifespan": "1793 to 1881",
+      "birth": "1793",
+      "death": "1881",
+      "places": "Indiana",
+      "generation": 7,
+      "relation": "5th Great Grandparent",
+      "branch": "hancock",
+      "status": "probable",
+      "bio": "Margaret Peggy Stone was born in 1793 and died in 1881. Find a Grave lists her as the mother of Ellen Horrall Barber and the wife of William Buckey Horrall Jr.",
+      "sources": [
+        {
+          "title": "Find a Grave #229639933",
+          "type": "record",
+          "url": "https://www.findagrave.com/memorial/229639933/ellen-barber",
+          "proves": "Listed as mother of Ellen Horrall Barber."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "william-buckey-horrall-jr-1793"
+      ],
+      "children": [
+        "ellen-horrall-barber-1827"
+      ]
+    },
+    {
+      "id": "allan-barber-1790",
+      "name": "Allan (Allen) Barber",
+      "lifespan": "Born about 1790",
+      "birth": "abt 1790",
+      "death": "",
+      "places": "Indiana",
+      "generation": 7,
+      "relation": "5th Great Grandparent",
+      "branch": "hancock",
+      "status": "probable",
+      "bio": "Allan, also recorded as Allen, Barber was born about 1790. FamilySearch names him as the father of Samuel L. Barber, born in 1823 in Daviess County, Indiana.",
+      "sources": [
+        {
+          "title": "FamilySearch Ancestors 21JN-F17",
+          "type": "record",
+          "url": "https://ancestors.familysearch.org/en/21JN-F17/samuel-l.-barber-1823-1878",
+          "proves": "Named as father of Samuel L. Barber (b. 1823 Daviess Co. IN)."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "rachael-hughbanks-1799"
+      ],
+      "children": [
+        "samuel-barber-indiana"
+      ]
+    },
+    {
+      "id": "rachael-hughbanks-1799",
+      "name": "Rachael Hughbanks",
+      "lifespan": "Born about 1799",
+      "birth": "abt 1799",
+      "death": "",
+      "places": "Indiana",
+      "generation": 7,
+      "relation": "5th Great Grandparent",
+      "branch": "hancock",
+      "status": "probable",
+      "bio": "Rachael Hughbanks was born about 1799. FamilySearch names her as the mother of Samuel L. Barber and the wife of Allan Barber.",
+      "sources": [
+        {
+          "title": "FamilySearch Ancestors 21JN-F17",
+          "type": "record",
+          "url": "https://ancestors.familysearch.org/en/21JN-F17/samuel-l.-barber-1823-1878",
+          "proves": "Named as mother of Samuel L. Barber."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "allan-barber-1790"
+      ],
+      "children": [
+        "samuel-barber-indiana"
+      ]
+    },
+    {
+      "id": "cynthia-ann-mccoy-1800",
+      "name": "Cynthia Ann McCoy Pinkerton",
+      "lifespan": "1800 to 1851",
+      "birth": "2 Apr 1800, Bourbon County, Kentucky",
+      "death": "23 Sep 1851, Fayette County, Ohio",
+      "places": "Bourbon County, Kentucky / Fayette County, Ohio",
+      "generation": 7,
+      "relation": "5th Great Grandparent",
+      "branch": "gulick",
+      "status": "probable",
+      "bio": "Cynthia Ann McCoy was born on April 2, 1800 in Bourbon County, Kentucky, and died on September 23, 1851 in Fayette County, Ohio. She married William Pinkerton on March 21, 1820 in Ross County, Ohio, and is named as the mother of Jane Pinkerton in the Walter Gibson Pinkerton notes. She appears in the 1850 Madison Township, Fayette County, Ohio household and is memorialized at Bloomingburg Cemetery.",
+      "sources": [
+        {
+          "title": "WikiTree Mccoy-5657 Cynthia (McCoy) Pinkerton",
+          "type": "record",
+          "url": "https://www.wikitree.com/wiki/Mccoy-5657",
+          "proves": "Married William Pinkerton 21 Mar 1820 Ross Co. OH; 1850 Madison Twp Fayette Co. OH household; memorial at Bloomingburg Cemetery."
+        },
+        {
+          "title": "Genealogy.com Pinkerton forum, Walter Gibson pre 1932 notes",
+          "type": "record",
+          "url": "https://www.genealogy.com/forum/surnames/topics/pinkerton/721/",
+          "proves": "Jane Pinkerton daughter of William C. Pinkerton and Cynthia McCoy."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "william-c-pinkerton-1798"
+      ],
+      "children": [
+        "jane-pinkerton-1823"
+      ]
+    }
+  ],
+  "notes": [
+    "Nellie Belle Miller to Samuel E. Miller and Martha J. Miller is probable. The 1880 Kansas census page n330 lists Anna L. (7), Francis E. (5), and Mary J. (3) and does not visibly show Nellie."
+  ]
+}

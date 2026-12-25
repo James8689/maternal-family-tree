@@ -12,7 +12,8 @@ export function PatriotsPanel({ onJump }: PatriotsPanelProps) {
   return (
     <div className="patriots-panel">
       <p className="panel-lead">
-        Six Revolutionary War Patriots currently documented on Jenny Solberg&apos;s maternal lines.
+        {patriots.length} Revolutionary War {patriots.length === 1 ? 'Patriot' : 'Patriots'} currently
+        documented on Jenny Solberg&apos;s maternal lines.
       </p>
       {patriots.map((person) =>
         person ? (

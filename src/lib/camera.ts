@@ -1,6 +1,6 @@
 import type { Camera, LayoutNode } from '../types'
 
-export const MIN_SCALE = 0.28
+export const MIN_SCALE = 0.05
 export const MAX_SCALE = 2.2
 
 export function clamp(value: number, min: number, max: number): number {
@@ -65,12 +65,13 @@ export function cameraForNode(
   viewH: number,
   scale: number,
   offsetY = 0,
+  offsetX = 0,
 ): Camera {
   const cx = node.x + node.width / 2
   const cy = node.y + node.height / 2
   return {
     scale,
-    x: viewW / 2 - cx * scale,
+    x: viewW / 2 + offsetX - cx * scale,
     y: viewH / 2 + offsetY - cy * scale,
   }
 }
@@ -82,33 +83,33 @@ export function homeCamera(
   headerH: number,
 ): Camera {
   const jenny = nodes.find((node) => node.id === 'jenny') ?? nodes[0]
-  const framed = nodes.filter((node) => node.depth <= 3)
+  const framed = nodes.filter((node) => node.depth <= (viewW < 760 ? 3 : 4))
   const minX = Math.min(...framed.map((node) => node.x))
   const minY = Math.min(...framed.map((node) => node.y))
   const maxX = Math.max(...framed.map((node) => node.x + node.width))
   const maxY = Math.max(...framed.map((node) => node.y + node.height))
   const boxH = maxY - minY
   const mobile = viewW < 760
-  const usableTop = headerH + 52
-  const usableH = viewH - usableTop - (mobile ? 118 : 40)
+  const usableTop = headerH + 64
+  const usableH = viewH - usableTop - (mobile ? 132 : 48)
 
   if (!mobile) {
     return fitBox(
       { x: minX, y: minY, width: maxX - minX, height: boxH },
       viewW,
       viewH,
-      { top: usableTop, right: 36, bottom: 40, left: 28 },
-      0.68,
-      0.9,
+      { top: usableTop, right: 88, bottom: 48, left: 28 },
+      0.62,
+      0.86,
     )
   }
 
-  const scale = clamp(Math.min(0.72, usableH / boxH), 0.66, 0.76)
+  const scale = clamp(Math.min(0.68, usableH / boxH), 0.58, 0.72)
   const x = 16 - (jenny.x - 6) * scale
   const y =
     boxH * scale <= usableH
       ? usableTop + (usableH - boxH * scale) / 2 - minY * scale
-      : viewH / 2 - (jenny.y + jenny.height / 2) * scale
+      : usableTop - minY * scale
   return { x, y, scale }
 }
 

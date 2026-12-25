@@ -1,3 +1,4 @@
+import { familyData, familyGraph } from '../lib/family'
 import type { OverlayKind } from '../types'
 
 interface TopBarProps {
@@ -7,13 +8,21 @@ interface TopBarProps {
 }
 
 export function TopBar({ overlay, onSearch, onOverlay }: TopBarProps) {
+  const peopleCount = familyData.summary.total_people || familyData.people.length
+  const patriotCount = familyGraph.patriotIds.length
+  const maxGeneration = familyData.summary.generations
+    ? familyData.summary.generations - 1
+    : Math.max(...familyData.people.map((person) => person.generation ?? 0))
+
   return (
     <header className="top-bar">
       <div className="top-bar-brand">
         <span className="brand-mark" aria-hidden="true" />
         <div>
           <strong>Solberg Line</strong>
-          <span>Jenny&apos;s maternal pedigree</span>
+          <span>
+            {peopleCount} relatives · Gen {maxGeneration} · {patriotCount} Patriots
+          </span>
         </div>
       </div>
       <div className="top-bar-actions">

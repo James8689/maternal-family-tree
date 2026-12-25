@@ -1,6 +1,6 @@
 # Solberg maternal family tree
 
-Mobile-first interactive pedigree for Jenny Solberg's maternal lineage, from James Friedman back to 1625 New Amsterdam.
+Mobile-first interactive pedigree for Jenny Solberg's maternal lineage, from James Friedman back through the documented generations in `src/data/familyTree.json`.
 
 The tree opens full screen, pans and zooms with touch or mouse, and reads every relative from a single JSON file.
 
@@ -31,7 +31,7 @@ Edit `src/data/familyTree.json`. Keep the same person fields:
 
 Parent order is father first, then mother. After a JSON edit, the pedigree re-lays out automatically. No coordinates are stored in the data.
 
-Open ancestor slots through generation 6 are generated at runtime for missing parents, including Martha J. Miller's parents and the generation after Grandma Myrna Vega's still unnamed parents.
+Open ancestor slots through generation 6 are generated at runtime for missing parents, including any still unnamed parents on Grandma Myrna Varela's side.
 
 ## What the app shows
 

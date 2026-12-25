@@ -37,11 +37,12 @@ export function TreeCanvas({
       <div className="generation-rail" aria-hidden="true">
         {(() => {
           let lastRight = -Infinity
+          if (camera.scale < 0.42) return null
           return layout.columns.map((column) => {
             const screenX = column.x * camera.scale + camera.x
-            const width = Math.max(92, column.label.length * 6.4 + 22)
+            const width = Math.max(108, column.label.length * 6.8 + 24)
             if (screenX < 8 || screenX + width > window.innerWidth - 8) return null
-            if (screenX < lastRight + 10) return null
+            if (screenX < lastRight + 12) return null
             lastRight = screenX + width
             return (
               <div

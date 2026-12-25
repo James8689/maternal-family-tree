@@ -4,6 +4,7 @@ import { relativesOf } from '../lib/family'
 import {
   branchLabel,
   cleanProse,
+  displayRelation,
   lifespanLabel,
   sourceTypeLabel,
   statusLabel,
@@ -77,7 +78,9 @@ export function PersonSheet({ person, onClose, onJump }: PersonSheetProps) {
           <p className="sheet-years">
             {lifespanLabel(person.lifespan, person.birth, person.death)}
           </p>
-          {person.relation ? <p className="sheet-relation">{person.relation}</p> : null}
+          {person.relation ? (
+            <p className="sheet-relation">{displayRelation(person.relation, person.depth)}</p>
+          ) : null}
           <dl className="sheet-facts">
             {person.birth ? (
               <>

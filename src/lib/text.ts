@@ -41,50 +41,49 @@ export function branchLabel(branch: string): string {
       return 'Jones'
     case 'miller':
       return 'Miller'
-    case 'vega':
-      return 'Vega'
+    case 'varela':
+      return 'Varela'
     default:
-      return branch
+      return branch ? branch.charAt(0).toUpperCase() + branch.slice(1) : branch
+  }
+}
+
+function ordinal(value: number): string {
+  const mod100 = value % 100
+  if (mod100 >= 11 && mod100 <= 13) return `${value}th`
+  switch (value % 10) {
+    case 1:
+      return `${value}st`
+    case 2:
+      return `${value}nd`
+    case 3:
+      return `${value}rd`
+    default:
+      return `${value}th`
   }
 }
 
 export function generationTitle(depth: number): string {
-  switch (depth) {
-    case 0:
-      return 'You'
-    case 1:
-      return 'Mother'
-    case 2:
-      return 'Grandparents'
-    case 3:
-      return 'Great-Grandparents'
-    case 4:
-      return '2nd Great-Grandparents'
-    case 5:
-      return '3rd Great-Grandparents'
-    case 6:
-      return '4th Great-Grandparents'
-    case 7:
-      return '5th Great-Grandparents'
-    case 8:
-      return '6th Great-Grandparents'
-    case 9:
-      return '7th Great-Grandparents'
-    case 10:
-      return '8th Great-Grandparents'
-    case 11:
-      return '9th Great-Grandparents'
-    case 12:
-      return '1625'
-    default:
-      return `Generation ${depth}`
-  }
+  if (depth === 0) return 'You'
+  if (depth === 1) return 'Mother'
+  if (depth === 2) return 'Grandparents'
+  if (depth === 3) return 'Great-Grandparents'
+  if (depth > 3) return `${ordinal(depth - 2)} Great-Grandparents`
+  return `Generation ${depth}`
 }
 
 export function generationHeader(depth: number): string {
   if (depth === 0) return 'Start · James'
-  if (depth === 12) return 'Gen 12 · 1625'
   return `Gen ${depth} · ${generationTitle(depth)}`
+}
+
+export function displayRelation(relation: string | undefined, depth: number): string {
+  const cleaned = cleanProse(relation)
+  if (!cleaned) return ''
+  if (/^(?:\d+(?:st|nd|rd|th) )?Great Grandparent$/i.test(cleaned)) {
+    return generationTitle(depth).replace(/Grandparents$/, 'Grandparent')
+  }
+  return cleaned
 }
 
 export function sourceTypeLabel(type: string): string {

@@ -49,6 +49,7 @@ export function PersonCard({
         onSelect(person.id)
       }}
       data-person-id={person.id}
+      title={person.name}
       aria-label={`${person.name}, ${years}`}
     >
       <span className="person-card-accent" />

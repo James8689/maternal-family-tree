@@ -115,7 +115,7 @@ button {
 
 .generation-rail {
   position: absolute;
-  top: calc(var(--header-h) + 6px);
+  top: calc(var(--header-h) + 52px);
   left: 0;
   right: 0;
   height: 28px;
@@ -685,5 +685,170 @@ button {
   .pill-btn {
     padding: 0 10px;
     font-size: 12px;
+  }
+
+  .view-toggle button {
+    min-width: 96px;
+    font-size: 13px;
+  }
+}
+
+.app-shell.is-interesting .generation-rail {
+  display: none;
+}
+
+.view-toggle {
+  position: absolute;
+  top: calc(var(--header-h) + 8px);
+  left: 50%;
+  z-index: 9;
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 253, 249, 0.94);
+  box-shadow: var(--shadow);
+  transform: translateX(-50%);
+}
+
+.view-toggle button {
+  min-width: 108px;
+  min-height: 40px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.view-toggle button.is-active {
+  background: #2b241c;
+  color: #faf8f4;
+}
+
+.interesting-panel {
+  position: absolute;
+  inset: 0;
+  z-index: 7;
+  background:
+    linear-gradient(180deg, rgba(250, 248, 244, 0.96), rgba(246, 241, 232, 0.98)),
+    var(--bg);
+  touch-action: pan-y;
+  overscroll-behavior: contain;
+}
+
+.interesting-scroll {
+  height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding: calc(var(--header-h) + 60px) 16px calc(28px + var(--safe-bottom));
+  touch-action: pan-y;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.interesting-filters {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 4px 0 14px;
+  touch-action: pan-x;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+}
+
+.interesting-filters::-webkit-scrollbar {
+  display: none;
+}
+
+.filter-pill {
+  flex: 0 0 auto;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 253, 249, 0.94);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.filter-pill.is-active {
+  background: #2b241c;
+  color: #faf8f4;
+}
+
+.interesting-list {
+  display: grid;
+  gap: 12px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.interesting-card {
+  padding: 16px 16px 14px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  cursor: pointer;
+}
+
+.interesting-card-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.interesting-card h2 {
+  margin: 0;
+  font-family: Fraunces, serif;
+  font-size: 22px;
+  line-height: 1.15;
+}
+
+.interesting-dates {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.interesting-hook {
+  margin: 10px 0 14px;
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.view-tree-btn {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 999px;
+  background: #2b241c;
+  color: #faf8f4;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.badge.branch-core { background: #e7ebf3; color: #3d4f6f; }
+.badge.branch-gulick { background: #f6e8e1; color: #a65d3f; }
+.badge.branch-hancock { background: #e5efe9; color: #3f6b5a; }
+.badge.branch-jones { background: #e7ebf4; color: #4a5f8a; }
+.badge.branch-miller { background: #f3e8ef; color: #7a4e6d; }
+.badge.branch-varela { background: #f8ebe3; color: #c46b3a; }
+
+@media (min-width: 900px) {
+  .interesting-scroll {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+
+  .interesting-list {
+    grid-template-columns: 1fr 1fr;
+    max-width: 980px;
   }
 }

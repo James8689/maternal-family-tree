@@ -105,3 +105,5 @@ export interface Camera {
 }
 
 export type OverlayKind = 'scope' | 'patriots' | 'notes' | 'search' | null
+
+export type AppView = 'tree' | 'interesting'

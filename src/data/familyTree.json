@@ -8,7 +8,7 @@
     "probable": 27,
     "candidate": 14,
     "revolutionary_war_patriots": 7,
-    "total_source_links": 340
+    "total_source_links": 341
   },
   "corrections": [
     {
@@ -357,13 +357,19 @@
       "id": "hector-miguel-varela",
       "name": "CWO Hector Miguel Varela",
       "lifespan": "1918 to 1959",
-      "birth": "June 10, 1918, Puerto Rico (probable)",
+      "birth": "June 10, 1918, Puerto Rico",
       "death": "April 28, 1959, Virginia",
-      "places": "Puerto Rico (probable) / Germany and South Dakota (military postings) / Hampton, Virginia",
+      "places": "Puerto Rico / Germany and South Dakota (military postings) / Hampton, Virginia",
       "branch": "varela",
       "status": "confirmed",
-      "bio": "Chief Warrant Officer Hector Miguel Varela, father of Myrna Iris Varela, was born on June 10, 1918 and served in the United States Army, rising to Chief Warrant Officer W-2. Family accounts recall military postings in Germany and South Dakota. He married Leticia Castro Mercado, daughter of Juan B. Castro and Providencia Mercado, and they had daughter Myrna Iris Varela (born May 11, 1948) and sons Hector, Victor, and possibly Ramon. He died on April 28, 1959 at age 40, when Myrna was 10 years old, and is buried at Hampton National Cemetery in Hampton, Virginia, Section H, Site 1152. His parents are not yet named in open records; his April 28, 1959 Virginia death certificate and his June 10, 1918 Puerto Rico civil birth registration should name them.",
+      "bio": "Chief Warrant Officer Hector Miguel Varela, father of Myrna Iris Varela, was born on June 10, 1918 in Puerto Rico. His NARA AAD World War II Army enlistment record, Army Serial Number 30441230, shows he was inducted on January 8, 1945 in San Juan, Puerto Rico as a Private, with the civilian occupation of stenographer and typist. The record confirms he was born in Puerto Rico and was already married to Leticia by January 1945. He rose to Chief Warrant Officer W-2. Family accounts recall military postings in Germany and South Dakota. He married Leticia Castro Mercado, daughter of Juan B. Castro and Providencia Mercado, and they had daughter Myrna Iris Varela (born May 11, 1948) and sons Hector, Victor, and possibly Ramon. He died on April 28, 1959 at age 40, when Myrna was 10 years old, and is buried at Hampton National Cemetery in Hampton, Virginia, Section H, Site 1152. His parents are not yet named in open records; his April 28, 1959 Virginia death certificate and his June 10, 1918 Puerto Rico civil birth registration should name them.",
       "sources": [
+        {
+          "title": "NARA AAD WWII U.S. Army Enlistment Record, Army Serial Number 30441230",
+          "type": "military_enlistment_record",
+          "url": "https://aad.archives.gov/aad/free-text-search-results.jsp?q=30441230&bc=&btnSearch=Search",
+          "proves": "Confirms Hector Miguel Varela, Army Serial Number 30441230, inducted 8 Jan 1945 in San Juan, Puerto Rico as a Private, civilian occupation stenographer and typist, born in Puerto Rico, and already married by January 1945."
+        },
         {
           "title": "West Side Newspaper (Polk County / West Salem, OR), September 2022, Issue 16, p. 3",
           "type": "newspaper_profile",

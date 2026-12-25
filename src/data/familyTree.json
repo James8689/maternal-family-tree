@@ -1,14 +1,14 @@
 {
-  "generated_at_pt": "2026-12-24T18:16:00-08:00",
+  "generated_at_pt": "2026-12-24T19:01:46-08:00",
   "summary": {
-    "total_people": 88,
-    "generations": 13,
-    "earliest_year": 1625,
-    "confirmed": 72,
-    "probable": 12,
-    "candidate": 4,
-    "revolutionary_war_patriots": 6,
-    "total_source_links": 207
+    "total_people": 152,
+    "generations": 16,
+    "earliest_year": 1569,
+    "confirmed": 111,
+    "probable": 27,
+    "candidate": 14,
+    "revolutionary_war_patriots": 7,
+    "total_source_links": 340
   },
   "corrections": [
     {
@@ -26,18 +26,31 @@
     {
       "title": "Lettitia Gregory Separated from Different Lettice Gregory Vance",
       "summary": "Our Lettitia Letty Gregory (married Green McCafferty in 1830, later married widower Campbell A. Vance in 1860 in Daviess County, IN) is distinct from Find a Grave #59506146 (a different Lettice Gregory Vance who died in 1857)."
+    },
+    {
+      "title": "Grandma Myrna's Maiden Surname Corrected to Varela",
+      "summary": "The September 2022 West Side Newspaper profile misprinted Grandma Myrna's maiden surname. Family confirmation establishes her birth name as Myrna Iris Varela, daughter of U.S. Army Chief Warrant Officer Hector Miguel Varela (June 10, 1918 to April 28, 1959, buried at Hampton National Cemetery, Virginia) and Leticia Castro Mercado de Varela (April 15, 1914 to March 7, 2001). Her brothers are Hector Varela, Victor Varela, and Ramon Varela."
+    },
+    {
+      "title": "Nellie Belle Miller's Parents Confirmed, Mother Identified as Martha Jane Walker",
+      "summary": "Nellie Belle Gulick's January 7, 1959 Washington death certificate names her father as Sam Miller and her mother as Jane Walker, and the 1880 Bourbon County, Kansas census lists Nellie B. Miller, age 1, daughter, on the continuation of dwelling 161. This upgrades the link from probable to confirmed and gives Martha J. Miller her maiden name, Walker."
     }
   ],
   "dinner_questions": [
     {
       "priority": "Highest Leverage",
-      "question": "What were Grandma Myrna's parents' first names, her full middle name (I.), or her mother's maiden surname in Puerto Rico?",
-      "why": "Even after scanning every 1950 Puerto Rico census schedule for Myrna and Mirna, post 1947 Puerto Rico birth records and her 1967 marriage certificate are not publicly indexed. Just one parent's first name or her maternal surname unlocks 4+ generations of Puerto Rico censuses (1910 to 1950) and Civil Registrations (1885 to 2001) immediately."
+      "question": "Does anyone have papers, a Bible, or memories naming the parents of CWO Hector Miguel Varela, or the town in Puerto Rico where he was born?",
+      "why": "His Virginia death certificate of April 28, 1959 and his Puerto Rico birth registration of June 10, 1918 should name both parents, but a family name or birthplace would speed up the search."
     },
     {
       "priority": "Brother Confirmation",
-      "question": "Can Grandma Myrna or Jenny confirm brothers Hector (confirmed, NY / military), Victor (probable), and Ramon (candidate) plus their middle names?",
-      "why": "Middle names or military service branch for Hector and Victor will let us pull exact 1940 and 1950 Puerto Rico household schedules."
+      "question": "Can Grandma Myrna or Jenny confirm brothers Hector (confirmed, New York and military), Victor (probable), and Ramon (candidate), plus their middle names and birth years?",
+      "why": "Middle names or birth years for Hector, Victor, and Ramon will help match exact census households and military records."
+    },
+    {
+      "priority": "Castro and Mercado Line",
+      "question": "Does the family know anything about Leticia Castro's brother Federico Castro Mercado, or about Juan B. Castro and Providencia Mercado's own parents?",
+      "why": "Leticia's April 15, 1914 Santurce birth certificate should name all four of her grandparents, and family details could confirm the probable 1892 to 1984 dates for Providencia."
     },
     {
       "priority": "Deep Line Verification",
@@ -87,7 +100,7 @@
       ],
       "parents": [
         "jim-gulick",
-        "myrna-vega"
+        "myrna-varela"
       ],
       "spouses": [],
       "children": [
@@ -95,15 +108,15 @@
       ]
     },
     {
-      "id": "hector-vega",
-      "name": "Hector Vega",
+      "id": "hector-varela",
+      "name": "Hector Varela",
       "lifespan": "Born before 1948",
       "birth": "before 1948",
       "death": "",
       "places": "Puerto Rico (probable)",
-      "branch": "vega",
+      "branch": "varela",
       "status": "confirmed",
-      "bio": "Hector Vega is an older brother of Myrna Vega. In 1966 he lived in New York, where Myrna and their mother stayed with him to shop for winter clothes before Myrna started at Radford College in Virginia. Family accounts note that Hector also served in the United States military.",
+      "bio": "Hector Varela is an older brother of Myrna Iris Varela and a son of CWO Hector Miguel Varela and Leticia Castro Mercado de Varela. In fall 1966 he lived in New York, where Myrna and their mother stayed with him before Myrna started at Radford College in Virginia. Family accounts note that Hector also served in the United States military.",
       "sources": [
         {
           "title": "West Side Newspaper (Polk County / West Salem, OR), September 2022, Issue 16, p. 3",
@@ -115,8 +128,8 @@
       "generation": 2,
       "relation": "Maternal Great Uncle (Grandma Myrna's Brother)",
       "parents": [
-        "father-of-myrna-vega",
-        "mother-of-myrna-vega"
+        "hector-miguel-varela",
+        "leticia-castro-de-varela"
       ],
       "spouses": [],
       "children": []
@@ -132,7 +145,7 @@
       "relation": "Maternal Grandfather",
       "branch": "core",
       "status": "confirmed",
-      "bio": "Son of Estel Gulick and Rhoma Marie Hancock, and brother to Willard Bill Estel Gulick, Evelyn Miller, and Robert Bob Ray Gulick Sr. Met Myrna I. Vega in high school in Puerto Rico when Estel went down to build an A&W restaurant for Evelyn and Don Miller. Married Myrna in Puerto Rico, raised daughters Lisa, Michelle, and Jennifer in Salem, Oregon, and built 18 Chalet Restaurants, Keystone Granite, and West Hills Vineyards.",
+      "bio": "Son of Estel Gulick and Rhoma Marie Hancock, and brother to Willard Bill Estel Gulick, Evelyn Miller, and Robert Bob Ray Gulick Sr. Met Myrna Iris Varela in high school in Puerto Rico when Estel went down to build an A&W restaurant for Evelyn and Don Miller. Married Myrna in Puerto Rico, raised daughters Lisa, Michelle, and Jennifer in Salem, Oregon, and built 18 Chalet Restaurants, Keystone Granite, and West Hills Vineyards.",
       "sources": [
         {
           "title": "Robert Ray Gulick Sr. Obituary (Restlawn Funeral Home, Sep 24, 2025)",
@@ -152,28 +165,28 @@
         "rhoma-marie-hancock"
       ],
       "spouses": [
-        "myrna-vega"
+        "myrna-varela"
       ],
       "children": [
         "jenny"
       ]
     },
     {
-      "id": "myrna-vega",
-      "name": "Myrna I. Vega (Gulick)",
-      "lifespan": "Born 1948-05-11 (Living)",
-      "birth": "1948-05-11",
+      "id": "myrna-varela",
+      "name": "Myrna Iris Varela (Gulick)",
+      "lifespan": "Born May 11, 1948 (Living)",
+      "birth": "May 11, 1948",
       "death": "",
       "places": "Puerto Rico",
-      "branch": "vega",
+      "branch": "varela",
       "status": "confirmed",
-      "bio": "Myrna I. Vega was born on May 11, 1948 and grew up in Puerto Rico, where she attended high school and met Jim Gulick when his family moved there to build an A&W restaurant. In 1966 she and her mother traveled to New York to stay with her brother Hector before she attended Radford College in Virginia, and she married Jim in Puerto Rico at age 19 before finishing her elementary education degree at Western Washington State College. She and Jim raised three daughters (Lisa, Michelle, and Jennifer) in Salem, Oregon, where they built 18 Chalet Restaurants, Keystone Granite, and West Hills Vineyards.",
+      "bio": "Myrna Iris Varela was born on May 11, 1948 in Puerto Rico, the daughter of U.S. Army Chief Warrant Officer Hector Miguel Varela and Leticia Castro Mercado de Varela. A September 2022 newspaper profile misprinted her maiden name as Vega; family confirmation establishes Varela. She grew up in a military family with time in Germany, South Dakota, and Puerto Rico, attended high school in Puerto Rico, and met Jim Gulick when his family moved there to build an A&W restaurant. In fall 1966 she and her mother traveled to New York to stay with her brother Hector before she attended Radford College in Virginia, and she married Jim in Puerto Rico at age 19 before finishing her elementary education degree at Western Washington State College. She and Jim raised three daughters (Lisa, Michelle, and Jennifer) in Salem, Oregon, where they built 18 Chalet Restaurants, Keystone Granite, and West Hills Vineyards.",
       "sources": [
         {
           "title": "West Side Newspaper (Polk County / West Salem, OR), September 2022, Issue 16, pp. 1 and 3, 'Jim and Myrna Gulick' by LeRoy Hedberg",
           "type": "newspaper_profile",
           "url": "https://static1.squarespace.com/static/5d9e790872c5493e0a00bc69/t/630fa2b978bed854d1f53e8c/1661969099073/Sept+2022+-+WSN+16-compressed.pdf",
-          "proves": "Confirms Myrna met Jim Gulick in high school in Puerto Rico, stayed with her brother Hector in New York with her mother before attending Radford College in Virginia, married Jim in Puerto Rico at age 19 (honeymooned at El Conquistador Resort), earned an elementary education degree at Western Washington State College, and raised daughters Lisa, Michelle, and Jennifer in Salem, Oregon while building 18 Chalet Restaurants, Keystone Granite, and West Hills Vineyards."
+          "proves": "Confirms Myrna met Jim Gulick in high school in Puerto Rico, stayed with her brother Hector in New York with her mother before attending Radford College in Virginia, married Jim in Puerto Rico at age 19 (honeymooned at El Conquistador Resort), earned an elementary education degree at Western Washington State College, and raised daughters Lisa, Michelle, and Jennifer in Salem, Oregon while building 18 Chalet Restaurants, Keystone Granite, and West Hills Vineyards. This profile is the source that misprinted her maiden surname as Vega."
         },
         {
           "title": "West Hills Vineyards, About",
@@ -203,52 +216,53 @@
       "generation": 2,
       "relation": "Maternal Grandmother",
       "parents": [
-        "father-of-myrna-vega",
-        "mother-of-myrna-vega"
+        "hector-miguel-varela",
+        "leticia-castro-de-varela"
       ],
       "spouses": [
         "jim-gulick"
       ],
       "children": [
         "jenny"
-      ]
+      ],
+      "highlightTag": "Maiden name Varela"
     },
     {
-      "id": "ramon-vega",
-      "name": "Ramon Vega",
+      "id": "ramon-varela",
+      "name": "Ramon Varela",
       "lifespan": "Dates unknown",
       "birth": "",
       "death": "",
       "places": "Puerto Rico (probable)",
-      "branch": "vega",
+      "branch": "varela",
       "status": "candidate",
-      "bio": "Ramon Vega is noted in family recollection as possibly another brother of Myrna Vega alongside Hector and Victor. Primary records confirming his relationship to this household have not yet been found.",
+      "bio": "Ramon Varela is noted in family recollection as possibly another brother of Myrna Iris Varela alongside Hector and Victor, and a son of CWO Hector Miguel Varela and Leticia Castro Mercado de Varela. Primary records confirming his relationship to this household have not yet been found.",
       "sources": [],
       "generation": 2,
       "relation": "Maternal Great Uncle (Grandma Myrna's Brother)",
       "parents": [
-        "father-of-myrna-vega",
-        "mother-of-myrna-vega"
+        "hector-miguel-varela",
+        "leticia-castro-de-varela"
       ],
       "spouses": [],
       "children": []
     },
     {
-      "id": "victor-vega",
-      "name": "Victor Vega",
+      "id": "victor-varela",
+      "name": "Victor Varela",
       "lifespan": "Dates unknown",
       "birth": "",
       "death": "",
       "places": "Puerto Rico (probable)",
-      "branch": "vega",
+      "branch": "varela",
       "status": "probable",
-      "bio": "Victor Vega is identified through family knowledge as a brother of Myrna Vega and Hector Vega. Primary vital or obituary records linking him to Myrna and their parents have not yet been isolated from other Puerto Rican men of the same name.",
+      "bio": "Victor Varela is identified through family knowledge as a brother of Myrna Iris Varela and Hector Varela, and a son of CWO Hector Miguel Varela and Leticia Castro Mercado de Varela. Primary vital or obituary records linking him to Myrna and their parents have not yet been isolated from other Puerto Rican men of the same name.",
       "sources": [],
       "generation": 2,
       "relation": "Maternal Great Uncle (Grandma Myrna's Brother)",
       "parents": [
-        "father-of-myrna-vega",
-        "mother-of-myrna-vega"
+        "hector-miguel-varela",
+        "leticia-castro-de-varela"
       ],
       "spouses": [],
       "children": []
@@ -262,7 +276,7 @@
       "places": "Idaho or Washington, United States / Washington or Oregon, United States",
       "branch": "gulick",
       "status": "confirmed",
-      "bio": "Born Estel Robert Gulick on November 30, 1905 in Pullman, Whitman County, Washington (later records use Estel M. and November 29), confirmed son of James Robert Gulick and Nellie Belle Miller. Married Rhoma Marie Hancock in 1927 in Weiser, Washington County, Idaho, and raised four children: Willard Bill Estel Gulick, Robert Bob Ray Gulick Sr., Evelyn Miller, and Jim Gulick. Operated Gulick's store at 3116 Rucker Avenue in Everett, Washington in 1961, and later traveled to Puerto Rico to build an A&W restaurant for Evelyn and Don Miller, where Jim met Myrna Vega.",
+      "bio": "Born Estel Robert Gulick on November 30, 1905 in Pullman, Whitman County, Washington (later records use Estel M. and November 29), confirmed son of James Robert Gulick and Nellie Belle Miller. Married Rhoma Marie Hancock in 1927 in Weiser, Washington County, Idaho, and raised four children: Willard Bill Estel Gulick, Robert Bob Ray Gulick Sr., Evelyn Miller, and Jim Gulick. Operated Gulick's store at 3116 Rucker Avenue in Everett, Washington in 1961, and later traveled to Puerto Rico to build an A&W restaurant for Evelyn and Don Miller, where Jim met Myrna Varela.",
       "sources": [
         {
           "title": "Robert Ray Gulick Sr. Obituary (Restlawn Funeral Home, Sep 24, 2025)",
@@ -340,65 +354,96 @@
       ]
     },
     {
-      "id": "father-of-myrna-vega",
-      "name": "Unknown Father of Myrna Vega (Mr. Vega)",
-      "lifespan": "Born circa 1905 to 1928",
-      "birth": "circa 1905 to 1928",
-      "death": "",
-      "places": "Puerto Rico (probable)",
-      "branch": "vega",
+      "id": "hector-miguel-varela",
+      "name": "CWO Hector Miguel Varela",
+      "lifespan": "1918 to 1959",
+      "birth": "June 10, 1918, Puerto Rico (probable)",
+      "death": "April 28, 1959, Virginia",
+      "places": "Puerto Rico (probable) / Germany and South Dakota (military postings) / Hampton, Virginia",
+      "branch": "varela",
       "status": "confirmed",
-      "bio": "Myrna Vega's father carried the Vega surname. He is not mentioned as present during Myrna's 1966 college trip or Jim Gulick's 1967 marriage proposal, and Myrna's mother's warning that a husband can die, become disabled, or divorce is consistent with him having passed away earlier, possibly matching the 1957 to 1958 Santurce death book lead. His given name awaits verification from paywalled Puerto Rico civil or passenger records or family knowledge.",
+      "bio": "Chief Warrant Officer Hector Miguel Varela, father of Myrna Iris Varela, was born on June 10, 1918 and served in the United States Army, rising to Chief Warrant Officer W-2. Family accounts recall military postings in Germany and South Dakota. He married Leticia Castro Mercado, daughter of Juan B. Castro and Providencia Mercado, and they had daughter Myrna Iris Varela (born May 11, 1948) and sons Hector, Victor, and possibly Ramon. He died on April 28, 1959 at age 40, when Myrna was 10 years old, and is buried at Hampton National Cemetery in Hampton, Virginia, Section H, Site 1152. His parents are not yet named in open records; his April 28, 1959 Virginia death certificate and his June 10, 1918 Puerto Rico civil birth registration should name them.",
       "sources": [
         {
           "title": "West Side Newspaper (Polk County / West Salem, OR), September 2022, Issue 16, p. 3",
           "type": "newspaper_profile",
           "url": "https://static1.squarespace.com/static/5d9e790872c5493e0a00bc69/t/630fa2b978bed854d1f53e8c/1661969099073/Sept+2022+-+WSN+16-compressed.pdf",
-          "proves": "Provides circumstantial context that Myrna's mother handled college travel and marriage consent alone in 1966 and 1967."
+          "proves": "Provides circumstantial context that Myrna's mother handled college travel and marriage consent alone in 1966 and 1967, consistent with her father CWO Hector Miguel Varela having died in 1959. This profile misprinted the family surname."
+        },
+        {
+          "title": "U.S. Department of Veterans Affairs Burial Record, Hampton National Cemetery, page 261 (via Interment.net)",
+          "type": "military_burial_record",
+          "url": "https://www.interment.net/united-states/virginia/hampton/hampton-national-cemetery/transcription/953.php?page=261",
+          "proves": "Lists Varela, Hector M: born 6/10/1918, died 4/28/1959, Section H, Site 1152, US Army, CWO W-2."
+        },
+        {
+          "title": "Find a Grave Memorial #3095716, Hector M Varela",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/3095716/hector-m-varela",
+          "proves": "Created by the U.S. Veterans Affairs Office on March 3, 2000; confirms birth 10 Jun 1918, death 28 Apr 1959 (aged 40), and burial at Hampton National Cemetery, Hampton, VA, Plot H, 1152."
         }
       ],
       "generation": 3,
       "relation": "Maternal Great Grandparent",
-      "parents": [],
+      "parents": [
+        "unknown-father-of-hector-miguel-varela",
+        "unknown-mother-of-hector-miguel-varela"
+      ],
       "spouses": [
-        "mother-of-myrna-vega"
+        "leticia-castro-de-varela"
       ],
       "children": [
-        "myrna-vega",
-        "hector-vega",
-        "victor-vega",
-        "ramon-vega"
-      ]
+        "myrna-varela",
+        "hector-varela",
+        "victor-varela",
+        "ramon-varela"
+      ],
+      "highlightTag": "U.S. Army CWO W-2"
     },
     {
-      "id": "mother-of-myrna-vega",
-      "name": "Unknown Mother of Myrna Vega (Mrs. Vega)",
-      "lifespan": "Born circa 1910 to 1930",
-      "birth": "circa 1910 to 1930",
-      "death": "",
-      "places": "Puerto Rico (probable)",
-      "branch": "vega",
+      "id": "leticia-castro-de-varela",
+      "name": "Leticia \"Letty\" Castro Mercado de Varela",
+      "lifespan": "1914 to 2001",
+      "birth": "April 15, 1914, Santurce, San Juan, Puerto Rico",
+      "death": "March 7, 2001, Miami, Florida 33177",
+      "places": "Santurce, San Juan, Puerto Rico / New York City / Miami, Florida",
+      "branch": "varela",
       "status": "confirmed",
-      "bio": "Myrna Vega's mother lived in Puerto Rico in 1966 and 1967, traveled with Myrna to New York to visit her son Hector and then to Roanoke for Radford College, and hosted Jim Gulick when he asked to marry Myrna in 1967. She insisted that Myrna promise to finish her college degree so she would always be self sufficient. Her given name and maiden surname are not yet confirmed in public records.",
+      "bio": "Leticia \"Letty\" Castro Mercado de Varela, mother of Myrna Iris Varela, was born on April 15, 1914 in Santurce, San Juan, Puerto Rico, the daughter of Juan B. Castro and Providencia Mercado. She married U.S. Army Chief Warrant Officer Hector Miguel Varela. Her Social Security records list her as Letty C. Varela and Letty Castro Varela. After Hector's death in April 1959 she raised their children, lived in Puerto Rico in 1966 and 1967, traveled with Myrna to New York to visit her son Hector and then to Roanoke for Radford College, and hosted Jim Gulick when he asked to marry Myrna in 1967, insisting that Myrna promise to finish her college degree. She died on March 7, 2001 at age 86, with her last residence in Miami, Florida 33177.",
       "sources": [
         {
           "title": "West Side Newspaper (Polk County / West Salem, OR), September 2022, Issue 16, p. 3",
           "type": "newspaper_profile",
           "url": "https://static1.squarespace.com/static/5d9e790872c5493e0a00bc69/t/630fa2b978bed854d1f53e8c/1661969099073/Sept+2022+-+WSN+16-compressed.pdf",
           "proves": "Confirms Myrna's mother lived in Puerto Rico in 1966 and 1967, traveled with Myrna to stay with brother Hector in New York and to Radford College, and required Myrna to promise to finish college before marrying Jim Gulick."
+        },
+        {
+          "title": "Social Security NUMIDENT and Death Master File transcription (Mercado index 229, SortedByName)",
+          "type": "vital_index",
+          "url": "https://sortedbyname.com/letter_m/mercado/index_229.html",
+          "proves": "Confirms Letty C. Varela / Letty Castro Varela, born 15 April 1914 in Santurce, PR, died 7 March 2001 (ZIP 33177), daughter of Juan B. Castro and Providencia Mercado."
+        },
+        {
+          "title": "Social Security NUMIDENT and Death Master File transcription (Juan B. Castro index, SortedByName)",
+          "type": "vital_index",
+          "url": "https://sortedbyname.com/letter_c/castro/juanb_castro.html",
+          "proves": "Cross indexes Letty C. Varela / Letty Castro Varela as daughter of Juan B. Castro and Providencia Mercado."
         }
       ],
       "generation": 3,
       "relation": "Maternal Great Grandparent",
-      "parents": [],
+      "parents": [
+        "juan-b-castro",
+        "providencia-mercado-de-castro"
+      ],
       "spouses": [
-        "father-of-myrna-vega"
+        "hector-miguel-varela"
       ],
       "children": [
-        "myrna-vega",
-        "hector-vega",
-        "victor-vega",
-        "ramon-vega"
+        "myrna-varela",
+        "hector-varela",
+        "victor-varela",
+        "ramon-varela"
       ]
     },
     {
@@ -520,7 +565,7 @@
       "places": "Kansas, United States / Idaho, Washington, or Oregon, United States",
       "branch": "miller",
       "status": "confirmed",
-      "bio": "Born in 1878 in Kansas and died in 1959. Married James Robert Gulick in Idaho in 1897; the 1905 Whitman County birth record confirms James and Nellie Belle Miller as parents of Estel Robert Gulick. Her own parents are treated as probable: the 1880 Kansas census page for the Samuel E. and Martha J. Miller household lists children Anna L. (7), Francis E. (5), and Mary J. (3), and does not visibly show Nellie. A direct record naming Nellie as their daughter is still needed.",
+      "bio": "Born in 1878 in Kansas and died on January 7, 1959 in Everett, Snohomish County, Washington. Married James Robert Gulick in Idaho in 1897; the 1905 Whitman County birth record confirms James and Nellie Belle Miller as parents of Estel Robert Gulick. Her parents Samuel E. Miller and Martha Jane Walker are now confirmed by two primary records: her 1959 Washington death certificate names her father as Sam Miller and her mother as Jane Walker, and the 1880 Kansas census lists Nellie B. Miller, age 1, daughter, on the continuation of dwelling 161 of the Samuel E. and Martha J. Miller household.",
       "sources": [
         {
           "title": "FamilySearch Ancestors Profile: Iva M. Gulick (1898 to 1901, LZ9S-YMR)",
@@ -551,6 +596,30 @@
           "type": "vital_record",
           "url": "https://digitalarchives.wa.gov/Record/View/2EA3E106E65C3225280F2DA3D507662E",
           "proves": "Confirms Nellie Belle Miller as mother of Estel Robert Gulick."
+        },
+        {
+          "title": "Washington State Death Certificate: Nellie Belle Gulick (7 Jan 1959, Everett, Snohomish Co., WA)",
+          "type": "vital_record",
+          "url": "https://digitalarchives.wa.gov/Record/View/DCF36EC71AF9D9BC41F6978F4A873FC7",
+          "proves": "Confirms death 7 Jan 1959 in Everett, WA at age 80, father Sam Miller, and mother Jane Walker (maiden name Walker)."
+        },
+        {
+          "title": "1880 U.S. Federal Census, Drywood Twp, Bourbon Co., KS, ED 24, p. 17 (Dwelling 161/161)",
+          "type": "census",
+          "url": "https://archive.org/details/10thcensus0373unit/page/n330/mode/1up",
+          "proves": "Lists Samuel E. Miller (29, b. IL, father TN, mother NC) and wife Martha J. (24, b. IL, father IL, mother Ala) with children Anna L. (7), Francis E. (5), Mary J. (3)."
+        },
+        {
+          "title": "1880 U.S. Federal Census, Drywood Twp, Bourbon Co., KS, ED 24, p. 18 line 1 (Dwelling 161/161 continuation)",
+          "type": "census",
+          "url": "https://archive.org/details/10thcensus0373unit/page/n331/mode/1up",
+          "proves": "Line 1 explicitly continues Dwelling 161/161 with Nellie B. Miller, age 1, Daughter, born Kansas."
+        },
+        {
+          "title": "Washington State Death Certificate: Boyd Elwin Gulick (17 May 1960, Seattle, King Co., WA)",
+          "type": "vital_record",
+          "url": "https://digitalarchives.wa.gov/Record/View/0BCBFEF9AA7656124725AB64A01B0A71",
+          "proves": "Confirms James R. Gulick and Nellie Miller as parents of Estel Gulick's brother Boyd Elwin Gulick (d. 17 May 1960, age 60)."
         }
       ],
       "generation": 4,
@@ -789,14 +858,14 @@
     },
     {
       "id": "martha-j-miller",
-      "name": "Martha J. Miller",
-      "lifespan": "1850s to unknown",
-      "birth": "Mid 1850s",
+      "name": "Martha Jane Walker (Miller)",
+      "lifespan": "About 1856 to unknown",
+      "birth": "About 1856, Illinois",
       "death": "Unknown",
-      "places": "Kansas",
+      "places": "Illinois / Drywood Township, Bourbon County, Kansas",
       "branch": "miller",
       "status": "confirmed",
-      "bio": "Wife of Samuel E. Miller. The 1880 Kansas census lists Martha J. Miller, age 24, born in Illinois, in the Drywood Township, Bourbon County household with Samuel. The children listed there are Anna L. (7), Francis E. (5), and Mary J. (3). Nellie B. is not visible, so Martha is a probable mother of Nellie Belle Miller rather than a confirmed one. Her maiden name and her own parents remain open.",
+      "bio": "Martha Jane Walker was the wife of Samuel E. Miller and the mother of Nellie Belle Miller. Her daughter Nellie Belle Gulick's Washington State death certificate of January 7, 1959 names her mother as Jane Walker. The 1880 census lists Martha J. Miller, age 24, born in Illinois (father born Illinois, mother born Alabama), in the Drywood Township, Bourbon County, Kansas household of Samuel E. Miller, and the same dwelling 161 continues on the next page with Nellie B. Miller, age 1, daughter. Her own parents remain open.",
       "sources": [
         {
           "title": "1880 U.S. Federal Census, Kansas (Samuel E. and Martha J. Miller household, p. 330)",
@@ -809,6 +878,30 @@
           "type": "census",
           "url": "https://archive.org/details/10thcensus0373unit/page/n331/mode/1up",
           "proves": "The next archive page begins with a different household and does not continue a listing of Nellie B. Miller."
+        },
+        {
+          "title": "Washington State Death Certificate: Nellie Belle Gulick (7 Jan 1959, Everett, Snohomish Co., WA)",
+          "type": "vital_record",
+          "url": "https://digitalarchives.wa.gov/Record/View/DCF36EC71AF9D9BC41F6978F4A873FC7",
+          "proves": "Confirms death 7 Jan 1959 in Everett, WA at age 80, father Sam Miller, and mother Jane Walker (maiden name Walker)."
+        },
+        {
+          "title": "1880 U.S. Federal Census, Drywood Twp, Bourbon Co., KS, ED 24, p. 17 (Dwelling 161/161)",
+          "type": "census",
+          "url": "https://archive.org/details/10thcensus0373unit/page/n330/mode/1up",
+          "proves": "Lists Samuel E. Miller (29, b. IL, father TN, mother NC) and wife Martha J. (24, b. IL, father IL, mother Ala) with children Anna L. (7), Francis E. (5), Mary J. (3)."
+        },
+        {
+          "title": "1880 U.S. Federal Census, Drywood Twp, Bourbon Co., KS, ED 24, p. 18 line 1 (Dwelling 161/161 continuation)",
+          "type": "census",
+          "url": "https://archive.org/details/10thcensus0373unit/page/n331/mode/1up",
+          "proves": "Line 1 explicitly continues Dwelling 161/161 with Nellie B. Miller, age 1, Daughter, born Kansas."
+        },
+        {
+          "title": "Washington State Death Certificate: Boyd Elwin Gulick (17 May 1960, Seattle, King Co., WA)",
+          "type": "vital_record",
+          "url": "https://digitalarchives.wa.gov/Record/View/0BCBFEF9AA7656124725AB64A01B0A71",
+          "proves": "Confirms James R. Gulick and Nellie Miller as parents of Estel Gulick's brother Boyd Elwin Gulick (d. 17 May 1960, age 60)."
         }
       ],
       "generation": 5,
@@ -873,7 +966,7 @@
       "places": "abt. 1849, Macoupin County, Illinois / unknown",
       "branch": "miller",
       "status": "confirmed",
-      "bio": "Samuel E. Miller was born about 1849 to 1851 in Illinois and appeared at age one in the household of Martin and Jane Miller in the 1850 Macoupin County, Illinois federal census. In 1880 he and Martha J. Miller headed a household in Drywood Township, Bourbon County, Kansas. That household lists children Anna L. (7), Francis E. (5), and Mary J. (3), and does not visibly show Nellie Belle Miller, born 1878. The link from Nellie to Samuel and Martha is therefore probable until a record that names Nellie is found.",
+      "bio": "Samuel E. Miller was born about 1849 to 1851 in Illinois and appeared at age one in the household of Martin and Jane Miller in the 1850 Macoupin County, Illinois federal census. In 1880 he and Martha J. Miller headed a household in Drywood Township, Bourbon County, Kansas. The 1880 census continuation of dwelling 161 lists Nellie B. Miller, age 1, daughter, and Nellie Belle Gulick's 1959 Washington death certificate names her father as Sam Miller, confirming Samuel as Nellie's father.",
       "sources": [
         {
           "title": "1850 U.S. Census, Macoupin County, Illinois, pp. 197B to 198A (31 Aug 1850)",
@@ -892,6 +985,30 @@
           "type": "census",
           "url": "https://archive.org/details/populationschedu0429unit/page/n24/mode/1up",
           "proves": "Places Samuel E. Miller in the household of Martin and Jane Miller (confirms parent link)."
+        },
+        {
+          "title": "Washington State Death Certificate: Nellie Belle Gulick (7 Jan 1959, Everett, Snohomish Co., WA)",
+          "type": "vital_record",
+          "url": "https://digitalarchives.wa.gov/Record/View/DCF36EC71AF9D9BC41F6978F4A873FC7",
+          "proves": "Confirms death 7 Jan 1959 in Everett, WA at age 80, father Sam Miller, and mother Jane Walker (maiden name Walker)."
+        },
+        {
+          "title": "1880 U.S. Federal Census, Drywood Twp, Bourbon Co., KS, ED 24, p. 17 (Dwelling 161/161)",
+          "type": "census",
+          "url": "https://archive.org/details/10thcensus0373unit/page/n330/mode/1up",
+          "proves": "Lists Samuel E. Miller (29, b. IL, father TN, mother NC) and wife Martha J. (24, b. IL, father IL, mother Ala) with children Anna L. (7), Francis E. (5), Mary J. (3)."
+        },
+        {
+          "title": "1880 U.S. Federal Census, Drywood Twp, Bourbon Co., KS, ED 24, p. 18 line 1 (Dwelling 161/161 continuation)",
+          "type": "census",
+          "url": "https://archive.org/details/10thcensus0373unit/page/n331/mode/1up",
+          "proves": "Line 1 explicitly continues Dwelling 161/161 with Nellie B. Miller, age 1, Daughter, born Kansas."
+        },
+        {
+          "title": "Washington State Death Certificate: Boyd Elwin Gulick (17 May 1960, Seattle, King Co., WA)",
+          "type": "vital_record",
+          "url": "https://digitalarchives.wa.gov/Record/View/0BCBFEF9AA7656124725AB64A01B0A71",
+          "proves": "Confirms James R. Gulick and Nellie Miller as parents of Estel Gulick's brother Boyd Elwin Gulick (d. 17 May 1960, age 60)."
         }
       ],
       "generation": 5,
@@ -1074,7 +1191,10 @@
       ],
       "generation": 6,
       "relation": "4th Great Grandparent",
-      "parents": [],
+      "parents": [
+        "levi-p-davis-1776",
+        "ellender-miller-davis-1776"
+      ],
       "spouses": [
         "benjamin-goodwin-1804"
       ],
@@ -1544,7 +1664,7 @@
       "death": "26 Oct 1828",
       "places": "1753 / 26 Oct 1828",
       "branch": "hancock",
-      "status": "probable",
+      "status": "confirmed",
       "bio": "Aaron Goodwin was born in 1753 and married Mary Chapman. They were the parents of Benjamin Goodwin, born in Champaign County, Ohio in 1804. Aaron died on October 26, 1828.",
       "sources": [
         {
@@ -1552,6 +1672,18 @@
           "type": "genealogy_compilation",
           "url": "https://carolinacousins.org/g122/p122109.htm",
           "proves": "Names Aaron Goodwin (1753 to 26 Oct 1828) and Mary Chapman as parents of Benjamin Goodwin."
+        },
+        {
+          "title": "William and Mary College Quarterly, Appendix B: The Goodwins of Washington County, Indiana, pp. 68 to 69",
+          "type": "published_genealogy",
+          "url": "https://archive.org/download/jstor-1914646/1914646.pdf#page=2",
+          "proves": "Documents Aaron Goodwin (b. 1753 VA, d. 26 Oct 1828 near Washington, IN), his 1803 Champaign Co., OH marriage to Mary Chapman (daughter of Elijah and Achsah Borden Chapman), and son Benjamin Goodwin (b. 17 Aug 1804, m. Drucilla Davis)."
+        },
+        {
+          "title": "Find a Grave #97573189: Mary Polly Chapman Johnson (1785 to 1860)",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/97573189/mary-johnson",
+          "proves": "Confirms Mary Polly Chapman (b. 1 Oct 1785 Burlington Co., NJ, d. 1860 White Co., IL) was widow of Aaron Goodwin (m. 23 Aug 1803) and later married John Harmon Johnson (1 Jun 1843); lists children Benjamin, Rev. Elijah, Moses Aaron, Luranah, and Achsah Goodwin."
         }
       ],
       "generation": 7,
@@ -1736,7 +1868,10 @@
       ],
       "generation": 7,
       "relation": "5th Great Grandparent",
-      "parents": [],
+      "parents": [
+        "elijah-chapman-1756",
+        "achsah-borden-1755"
+      ],
       "spouses": [
         "aaron-goodwin-1753"
       ],
@@ -2106,7 +2241,10 @@
       ],
       "generation": 8,
       "relation": "6th Great Grandparent",
-      "parents": [],
+      "parents": [
+        "william-john-daily-1725",
+        "fair-matteson-1730"
+      ],
       "spouses": [
         "vanity-matteson"
       ],
@@ -2238,7 +2376,10 @@
       ],
       "generation": 8,
       "relation": "6th Great Grandparent",
-      "parents": [],
+      "parents": [
+        "joseph-leigh-1726",
+        "syche-hogeland-1734"
+      ],
       "spouses": [
         "ferdinand-gulick"
       ],
@@ -2690,7 +2831,10 @@
       ],
       "generation": 9,
       "relation": "7th Great Grandparent",
-      "parents": [],
+      "parents": [
+        "francis-quick-1695",
+        "mary-frances-williamson-1700"
+      ],
       "spouses": [
         "john-m-gulick"
       ],
@@ -2899,7 +3043,10 @@
       ],
       "generation": 10,
       "relation": "8th Great Grandparent",
-      "parents": [],
+      "parents": [
+        "ferdinandus-van-sicklen-1675",
+        "geertje-minnes-1680"
+      ],
       "spouses": [
         "johannes-gulick"
       ],
@@ -2970,7 +3117,10 @@
       ],
       "generation": 11,
       "relation": "9th Great Grandparent",
-      "parents": [],
+      "parents": [
+        "anthonius-teunis-laenen-van-pelt-1622",
+        "grietje-jans-1620"
+      ],
       "spouses": [
         "jochem-hendrick-gulick"
       ],
@@ -3063,7 +3213,10 @@
       ],
       "generation": 11,
       "relation": "9th Great Grandparent",
-      "parents": [],
+      "parents": [
+        "dutton-lane-1672",
+        "pretiosa-tydings-1680"
+      ],
       "spouses": [],
       "children": [
         "rev-tidence-lane-1724"
@@ -3151,7 +3304,10 @@
       ],
       "generation": 12,
       "relation": "10th Great Grandparent",
-      "parents": [],
+      "parents": [
+        "jan-frederickse-blauw-1649",
+        "aeltje-jans-1652"
+      ],
       "spouses": [],
       "children": [
         "john-uriah-blew-1691"
@@ -3220,7 +3376,10 @@
           "proves": "Listed as father of Ellen Horrall Barber."
         }
       ],
-      "parents": [],
+      "parents": [
+        "william-glenn-horrall-1757",
+        "priscilla-calvert-houghton-1757"
+      ],
       "spouses": [
         "margaret-stone-horrall-1793"
       ],
@@ -3248,7 +3407,10 @@
           "proves": "Listed as mother of Ellen Horrall Barber."
         }
       ],
-      "parents": [],
+      "parents": [
+        "elias-stone-1768",
+        "elizabeth-fowler-1772"
+      ],
       "spouses": [
         "william-buckey-horrall-jr-1793"
       ],
@@ -3276,7 +3438,10 @@
           "proves": "Named as father of Samuel L. Barber (b. 1823 Daviess Co. IN)."
         }
       ],
-      "parents": [],
+      "parents": [
+        "lemuel-barber-1763",
+        "judith-barnes-1763"
+      ],
       "spouses": [
         "rachael-hughbanks-1799"
       ],
@@ -3345,9 +3510,2141 @@
       "children": [
         "jane-pinkerton-1823"
       ]
+    },
+    {
+      "id": "federico-castro-mercado",
+      "name": "Federico Castro Mercado",
+      "lifespan": "1920 to 2005",
+      "birth": "March 19, 1920, New York City, New York",
+      "death": "May 21, 2005, Hato Rey, San Juan, Puerto Rico 00918",
+      "places": "New York City, New York / Hato Rey, San Juan, Puerto Rico",
+      "generation": 3,
+      "relation": "Maternal Great Grand Uncle (Grandma Myrna's Maternal Uncle)",
+      "branch": "varela",
+      "status": "confirmed",
+      "bio": "Federico Castro Mercado was the younger brother of Leticia Castro Mercado de Varela and the maternal uncle of Myrna Iris Varela. He was born on March 19, 1920 in New York City to Juan B. Castro and Providencia Mercado, which shows the family moved from Santurce, Puerto Rico to New York City between April 1914 and March 1920 before returning to Puerto Rico. He died on May 21, 2005 at age 85, with his last residence in Hato Rey, San Juan, Puerto Rico 00918.",
+      "sources": [
+        {
+          "title": "Social Security NUMIDENT and Death Master File transcription (Juan B. Castro index, SortedByName)",
+          "type": "vital_index",
+          "url": "https://sortedbyname.com/letter_c/castro/juanb_castro.html",
+          "proves": "Confirms Federico Castro / Federico Castro Mercado, born 19 March 1920 in New York City, died 21 May 2005 (ZIP 00918), son of Juan B. Castro and Providencia Mercado."
+        },
+        {
+          "title": "Social Security NUMIDENT and Death Master File transcription (Mercado index 229, SortedByName)",
+          "type": "vital_index",
+          "url": "https://sortedbyname.com/letter_m/mercado/index_229.html",
+          "proves": "Cross indexes Federico Castro Mercado as son of Juan B. Castro and Providencia Mercado alongside his sister Letty Castro Varela."
+        },
+        {
+          "title": "Social Security NUMIDENT and Death Master File transcription (Juan Castro text index, SortedByName)",
+          "type": "vital_index",
+          "url": "https://sortedbyname.com/letter_c/castro/juan_castro.txt",
+          "proves": "Confirms the NUMIDENT death record dated 26 May 2005 for Federico Castro Mercado (died 21 May 2005, ZIP 00918)."
+        }
+      ],
+      "parents": [
+        "juan-b-castro",
+        "providencia-mercado-de-castro"
+      ],
+      "spouses": [],
+      "children": []
+    },
+    {
+      "id": "juan-b-castro",
+      "name": "Juan B. Castro",
+      "lifespan": "Dates unknown",
+      "birth": "",
+      "death": "",
+      "places": "Puerto Rico (probable) / New York City",
+      "generation": 4,
+      "relation": "Maternal 2nd Great Grandparent (Grandma Myrna's Maternal Grandfather)",
+      "branch": "varela",
+      "status": "confirmed",
+      "bio": "Juan B. Castro was the maternal grandfather of Myrna Iris Varela and the husband of Providencia Mercado. He is named as Juan B. Castro in the Social Security records of his daughter Letty Castro Varela (born April 15, 1914 in Santurce, San Juan, Puerto Rico) and his son Federico Castro Mercado (born March 19, 1920 in New York City). His own parents are not yet identified in open records; Leticia's April 15, 1914 Santurce birth certificate should name them.",
+      "sources": [
+        {
+          "title": "Social Security NUMIDENT and Death Master File transcription (Juan B. Castro index, SortedByName)",
+          "type": "vital_index",
+          "url": "https://sortedbyname.com/letter_c/castro/juanb_castro.html",
+          "proves": "Confirms Juan B. Castro as father of both Letty Castro Varela (born 1914 Santurce) and Federico Castro Mercado (born 1920 NYC) with Providencia Mercado."
+        }
+      ],
+      "parents": [
+        "unknown-father-of-juan-b-castro",
+        "unknown-mother-of-juan-b-castro"
+      ],
+      "spouses": [
+        "providencia-mercado-de-castro"
+      ],
+      "children": [
+        "leticia-castro-de-varela",
+        "federico-castro-mercado"
+      ]
+    },
+    {
+      "id": "providencia-mercado-de-castro",
+      "name": "Providencia Mercado de Castro",
+      "lifespan": "Probably 1892 to 1984",
+      "birth": "Probably November 7, 1892, Puerto Rico",
+      "death": "Probably October 1984, Santurce, San Juan, Puerto Rico 00913",
+      "places": "Santurce, San Juan, Puerto Rico / New York City",
+      "generation": 4,
+      "relation": "Maternal 2nd Great Grandparent (Grandma Myrna's Maternal Grandmother)",
+      "branch": "varela",
+      "status": "confirmed",
+      "bio": "Providencia Mercado de Castro was the maternal grandmother of Myrna Iris Varela and the wife of Juan B. Castro. She is named as Providencia (Providenci) Mercado in the Social Security records of her daughter Letty Castro Varela (born April 15, 1914 in Santurce) and her son Federico Castro Mercado (born March 19, 1920 in New York City). A Death Master File entry for Providenci Castro, born November 7, 1892 and died October 1984 in Santurce, San Juan, Puerto Rico 00913, is a probable match for her vital dates, pending a civil record that confirms the maiden name Mercado. Her own parents are not yet identified in open records; Leticia's April 15, 1914 Santurce birth certificate should name them.",
+      "sources": [
+        {
+          "title": "Social Security NUMIDENT and Death Master File transcription (Mercado index 229, SortedByName)",
+          "type": "vital_index",
+          "url": "https://sortedbyname.com/letter_m/mercado/index_229.html",
+          "proves": "Confirms Providencia Mercado as mother of Letty Castro Varela (born 1914 Santurce) and Federico Castro Mercado (born 1920 NYC) with Juan B. Castro."
+        },
+        {
+          "title": "Social Security Death Master File transcription (Castro index 524, SortedByName)",
+          "type": "vital_index",
+          "url": "https://sortedbyname.com/letter_c/castro/index_524.html",
+          "proves": "Documents Providenci Castro (Puerto Rico SSN series), born 7 November 1892, died October 1984, last residence ZIP 00913 (Santurce, PR); probable vital dates match."
+        }
+      ],
+      "parents": [
+        "unknown-father-of-providencia-mercado-de-castro",
+        "unknown-mother-of-providencia-mercado-de-castro"
+      ],
+      "spouses": [
+        "juan-b-castro"
+      ],
+      "children": [
+        "leticia-castro-de-varela",
+        "federico-castro-mercado"
+      ]
+    },
+    {
+      "id": "unknown-father-of-hector-miguel-varela",
+      "name": "Unknown Father of CWO Hector Miguel Varela",
+      "lifespan": "Not yet identified",
+      "birth": "",
+      "death": "",
+      "places": "",
+      "generation": 4,
+      "relation": "Maternal 2nd Great Grandparent (Open Slot)",
+      "branch": "varela",
+      "status": "candidate",
+      "bio": "This father of CWO Hector Miguel Varela is still an open slot. Two records should name both of his parents: his Virginia death certificate of April 28, 1959 (Virginia death records, Ancestry or FamilySearch) and his Puerto Rico civil birth registration of June 10, 1918 (FamilySearch collection 1682798, Puerto Rico Civil Registration).",
+      "sources": [
+        {
+          "title": "Find a Grave Memorial #3095716, Hector M Varela",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/3095716/hector-m-varela",
+          "proves": "Gives Hector M. Varela's exact birth date (10 Jun 1918) and death date (28 Apr 1959), the keys to the two records that should name his parents."
+        },
+        {
+          "title": "U.S. Department of Veterans Affairs Burial Record, Hampton National Cemetery, page 261 (via Interment.net)",
+          "type": "military_burial_record",
+          "url": "https://www.interment.net/united-states/virginia/hampton/hampton-national-cemetery/transcription/953.php?page=261",
+          "proves": "Confirms the Hampton, Virginia burial, which points to the April 28, 1959 Virginia death certificate."
+        }
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "hector-miguel-varela"
+      ]
+    },
+    {
+      "id": "unknown-mother-of-hector-miguel-varela",
+      "name": "Unknown Mother of CWO Hector Miguel Varela",
+      "lifespan": "Not yet identified",
+      "birth": "",
+      "death": "",
+      "places": "",
+      "generation": 4,
+      "relation": "Maternal 2nd Great Grandparent (Open Slot)",
+      "branch": "varela",
+      "status": "candidate",
+      "bio": "This mother of CWO Hector Miguel Varela is still an open slot. Two records should name both of his parents: his Virginia death certificate of April 28, 1959 (Virginia death records, Ancestry or FamilySearch) and his Puerto Rico civil birth registration of June 10, 1918 (FamilySearch collection 1682798, Puerto Rico Civil Registration).",
+      "sources": [
+        {
+          "title": "Find a Grave Memorial #3095716, Hector M Varela",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/3095716/hector-m-varela",
+          "proves": "Gives Hector M. Varela's exact birth date (10 Jun 1918) and death date (28 Apr 1959), the keys to the two records that should name his parents."
+        },
+        {
+          "title": "U.S. Department of Veterans Affairs Burial Record, Hampton National Cemetery, page 261 (via Interment.net)",
+          "type": "military_burial_record",
+          "url": "https://www.interment.net/united-states/virginia/hampton/hampton-national-cemetery/transcription/953.php?page=261",
+          "proves": "Confirms the Hampton, Virginia burial, which points to the April 28, 1959 Virginia death certificate."
+        }
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "hector-miguel-varela"
+      ]
+    },
+    {
+      "id": "unknown-father-of-juan-b-castro",
+      "name": "Unknown Father of Juan B. Castro",
+      "lifespan": "Not yet identified",
+      "birth": "",
+      "death": "",
+      "places": "",
+      "generation": 5,
+      "relation": "Maternal 3rd Great Grandparent (Open Slot)",
+      "branch": "varela",
+      "status": "candidate",
+      "bio": "This father of Juan B. Castro is still an open slot. Leticia Castro Mercado's civil birth record of April 15, 1914 in Santurce, San Juan, Puerto Rico (Puerto Rico Civil Registration, FamilySearch collection 1682798) should name both parents and all four grandparents with full surnames.",
+      "sources": [
+        {
+          "title": "Social Security NUMIDENT and Death Master File transcription (Mercado index 229, SortedByName)",
+          "type": "vital_index",
+          "url": "https://sortedbyname.com/letter_m/mercado/index_229.html",
+          "proves": "Gives Leticia (Letty) Castro Varela's exact birth date and birthplace, April 15, 1914, Santurce, PR, the key to her birth certificate."
+        }
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "juan-b-castro"
+      ]
+    },
+    {
+      "id": "unknown-mother-of-juan-b-castro",
+      "name": "Unknown Mother of Juan B. Castro",
+      "lifespan": "Not yet identified",
+      "birth": "",
+      "death": "",
+      "places": "",
+      "generation": 5,
+      "relation": "Maternal 3rd Great Grandparent (Open Slot)",
+      "branch": "varela",
+      "status": "candidate",
+      "bio": "This mother of Juan B. Castro is still an open slot. Leticia Castro Mercado's civil birth record of April 15, 1914 in Santurce, San Juan, Puerto Rico (Puerto Rico Civil Registration, FamilySearch collection 1682798) should name both parents and all four grandparents with full surnames.",
+      "sources": [
+        {
+          "title": "Social Security NUMIDENT and Death Master File transcription (Mercado index 229, SortedByName)",
+          "type": "vital_index",
+          "url": "https://sortedbyname.com/letter_m/mercado/index_229.html",
+          "proves": "Gives Leticia (Letty) Castro Varela's exact birth date and birthplace, April 15, 1914, Santurce, PR, the key to her birth certificate."
+        }
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "juan-b-castro"
+      ]
+    },
+    {
+      "id": "unknown-father-of-providencia-mercado-de-castro",
+      "name": "Unknown Father of Providencia Mercado de Castro",
+      "lifespan": "Not yet identified",
+      "birth": "",
+      "death": "",
+      "places": "",
+      "generation": 5,
+      "relation": "Maternal 3rd Great Grandparent (Open Slot)",
+      "branch": "varela",
+      "status": "candidate",
+      "bio": "This father of Providencia Mercado de Castro is still an open slot. Leticia Castro Mercado's civil birth record of April 15, 1914 in Santurce, San Juan, Puerto Rico (Puerto Rico Civil Registration, FamilySearch collection 1682798) should name both parents and all four grandparents with full surnames.",
+      "sources": [
+        {
+          "title": "Social Security NUMIDENT and Death Master File transcription (Mercado index 229, SortedByName)",
+          "type": "vital_index",
+          "url": "https://sortedbyname.com/letter_m/mercado/index_229.html",
+          "proves": "Gives Leticia (Letty) Castro Varela's exact birth date and birthplace, April 15, 1914, Santurce, PR, the key to her birth certificate."
+        }
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "providencia-mercado-de-castro"
+      ]
+    },
+    {
+      "id": "unknown-mother-of-providencia-mercado-de-castro",
+      "name": "Unknown Mother of Providencia Mercado de Castro",
+      "lifespan": "Not yet identified",
+      "birth": "",
+      "death": "",
+      "places": "",
+      "generation": 5,
+      "relation": "Maternal 3rd Great Grandparent (Open Slot)",
+      "branch": "varela",
+      "status": "candidate",
+      "bio": "This mother of Providencia Mercado de Castro is still an open slot. Leticia Castro Mercado's civil birth record of April 15, 1914 in Santurce, San Juan, Puerto Rico (Puerto Rico Civil Registration, FamilySearch collection 1682798) should name both parents and all four grandparents with full surnames.",
+      "sources": [
+        {
+          "title": "Social Security NUMIDENT and Death Master File transcription (Mercado index 229, SortedByName)",
+          "type": "vital_index",
+          "url": "https://sortedbyname.com/letter_m/mercado/index_229.html",
+          "proves": "Gives Leticia (Letty) Castro Varela's exact birth date and birthplace, April 15, 1914, Santurce, PR, the key to her birth certificate."
+        }
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "providencia-mercado-de-castro"
+      ]
+    },
+    {
+      "id": "anthonius-teunis-laenen-van-pelt-1622",
+      "name": "Anthonius (Teunis) Jansen Laenen van Pelt",
+      "lifespan": "1622 to 1696",
+      "birth": "bef. 5 May 1622, Overpelt, Limburg, Prinsbisdom Luik (now Belgium)",
+      "death": "1696, New Utrecht, Kings County, New York",
+      "places": "Overpelt, Limburg, Belgium / Tuil, Gelderland, Netherlands / New Utrecht, Kings County, New York",
+      "generation": 12,
+      "relation": "9th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Anthonius Laenen, known in New Netherland as Teunis Jansen Lanen Van Pelt, was baptized on May 5, 1622 in Overpelt, Limburg (Prinsbisdom Luik, now Belgium), the son of Joannes Laenen and Catharina Bakelmans. He married Grietje Jans on February 28, 1647 in Tuil, Gelderland, and emigrated to New Netherland in 1663 aboard De Rooseboom (The Rosetree) with his wife, six children, and brother Mathias. He settled in New Utrecht, Long Island, appeared on Dongan's 1686 patent, took the 1687 Oath of Allegiance, and was known as Tunis the Fisher.",
+      "sources": [
+        {
+          "title": "Overpelt Parish Register Baptism (5 May 1622), FamilySearch Image 84",
+          "type": "church_record",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSL6-BSG1-S?i=133&cat=56293",
+          "proves": "Cited for Anthonius (Teunis) Jansen Laenen van Pelt in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Anthonius (Laenen) van Pelt (Laenen-28)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Laenen-28",
+          "proves": "Cited for Anthonius (Teunis) Jansen Laenen van Pelt in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "New Netherland Connections, Vol. 4 No. 1 (Jan 1999) pp. 7 to 12 & Vol. 5 No. 1 (Jan 2000) pp. 11 to 16",
+          "type": "published_genealogy",
+          "url": "https://www.wikitree.com/wiki/Laenen-28",
+          "proves": "Cited for Anthonius (Teunis) Jansen Laenen van Pelt in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [
+        "joannes-laenen-1590",
+        "catharina-bakelmans-1595"
+      ],
+      "spouses": [
+        "grietje-jans-1620"
+      ],
+      "children": [
+        "jacomyntie-van-pelt"
+      ]
+    },
+    {
+      "id": "grietje-jans-1620",
+      "name": "Grietje Jans",
+      "lifespan": "1620 to bef. 1696",
+      "birth": "abt. 1620, Asch, Buren, Gelderland, Netherlands",
+      "death": "bef. 2 Aug 1696, New Utrecht, Kings County, New York",
+      "places": "Asch, Gelderland, Netherlands / Tuil, Gelderland, Netherlands / New Utrecht, Kings County, New York",
+      "generation": 12,
+      "relation": "9th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Grietje Jans married Anthonius (Teunis) Jansen Laenen van Pelt on February 28, 1647 in Tuil, Gelderland, Netherlands, and emigrated with him and their children to New Netherland aboard De Rooseboom in 1663. She died in New Utrecht, Kings County, New York before August 1696 when Teunis remarried. Her parents remain unverified in primary Gelderland records.",
+      "sources": [
+        {
+          "title": "WikiTree: Grietje (Anthoines) Jans (Anthoines-1)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Anthoines-1",
+          "proves": "Cited for Grietje Jans in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Anthonius (Laenen) van Pelt (Laenen-28)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Laenen-28",
+          "proves": "Cited for Grietje Jans in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "anthonius-teunis-laenen-van-pelt-1622"
+      ],
+      "children": [
+        "jacomyntie-van-pelt"
+      ]
+    },
+    {
+      "id": "joannes-laenen-1590",
+      "name": "Joannes Laenen",
+      "lifespan": "abt. 1590 to bef. 1640",
+      "birth": "abt. 1590, Overpelt, Limburg, Prinsbisdom Luik (now Belgium)",
+      "death": "bef. Aug 1640, Overpelt, Limburg, Prinsbisdom Luik",
+      "places": "Overpelt, Limburg, Belgium",
+      "generation": 13,
+      "relation": "10th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Joannes Laenen was born around 1590 in Overpelt, Limburg, and married Catharina Bakelmans on August 11, 1613 in Overpelt (Parish Register 704, page 18). Overpelt Catholic parish registers record the baptisms of their children, including twin Anthonius (Teunis) Laenen on May 5, 1622 and Mathias Laenen on April 12, 1618, both of whom emigrated to New Netherland in 1663. Joannes died before August 1640 when Catharina remarried.",
+      "sources": [
+        {
+          "title": "Overpelt Parish Register 704, p. 18 & FamilySearch Baptismal Images 75, 84, 121, 126, 134",
+          "type": "church_record",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSL6-BSG1-S?i=133&cat=56293",
+          "proves": "Cited for Joannes Laenen in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Joannes Laenen (Laenen-21)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Laenen-21",
+          "proves": "Cited for Joannes Laenen in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [
+        "bartholomeus-laenen-1570",
+        "catharina-baeken-1559"
+      ],
+      "spouses": [
+        "catharina-bakelmans-1595"
+      ],
+      "children": [
+        "anthonius-teunis-laenen-van-pelt-1622"
+      ]
+    },
+    {
+      "id": "catharina-bakelmans-1595",
+      "name": "Catharina Bakelmans",
+      "lifespan": "abt. 1584 or 1595, died aft. 1640",
+      "birth": "abt. 1584 to 1595, Prinsbisdom Luik (now Belgium)",
+      "death": "aft. Aug 1640, Overpelt, Limburg, Prinsbisdom Luik",
+      "places": "Overpelt, Limburg, Belgium",
+      "generation": 13,
+      "relation": "10th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Catharina Bakelmans, daughter of Henricus Bakelmans and Elisabeth, married Joannes Laenen in Overpelt on August 11, 1613. She was the mother of New Netherland emigrants Anthonius (Teunis) and Mathias Laenen van Pelt, and remarried Martinus Thonis in August 1640 after Joannes's death.",
+      "sources": [
+        {
+          "title": "WikiTree: Catharina Bakelmans (Bakelmans-1)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Bakelmans-1",
+          "proves": "Cited for Catharina Bakelmans in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Joannes Laenen (Laenen-21)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Laenen-21",
+          "proves": "Cited for Catharina Bakelmans in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "joannes-laenen-1590"
+      ],
+      "children": [
+        "anthonius-teunis-laenen-van-pelt-1622"
+      ]
+    },
+    {
+      "id": "bartholomeus-laenen-1570",
+      "name": "Bartholomeus Laenen",
+      "lifespan": "abt. 1560 or 1570, died 1626",
+      "birth": "abt. 1560 to 1570, Overpelt, Limburg, Prinsbisdom Luik",
+      "death": "10 Feb 1626, Overpelt, Limburg, Prinsbisdom Luik",
+      "places": "Overpelt, Limburg, Belgium",
+      "generation": 14,
+      "relation": "11th Great Grandparent",
+      "branch": "gulick",
+      "status": "probable",
+      "bio": "Bartholomeus Laenen of Overpelt, Limburg, married Catharina Baeken and is identified in New Netherland Connections (Vol. 4 No. 1, 1999; Vol. 5 No. 1, 2000) and Overpelt family reconstructions as the father of Joannes Laenen (born around 1590) and several younger children baptized in Overpelt between 1595 and 1601. He died on February 10, 1626 in Overpelt.",
+      "sources": [
+        {
+          "title": "WikiTree: Bartholomeus Laenen (Laenen-9) citing New Netherland Connections Vol. 4 to 5",
+          "type": "published_genealogy",
+          "url": "https://www.wikitree.com/wiki/Laenen-9",
+          "proves": "Cited for Bartholomeus Laenen in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "catharina-baeken-1559"
+      ],
+      "children": [
+        "joannes-laenen-1590"
+      ]
+    },
+    {
+      "id": "catharina-baeken-1559",
+      "name": "Catharina Baeken",
+      "lifespan": "abt. 1559 to abt. 1628",
+      "birth": "abt. 1559, Overpelt, Limburg, Prinsbisdom Luik",
+      "death": "abt. 1628, Overpelt, Limburg, Prinsbisdom Luik",
+      "places": "Overpelt, Limburg, Belgium",
+      "generation": 14,
+      "relation": "11th Great Grandparent",
+      "branch": "gulick",
+      "status": "probable",
+      "bio": "Catharina Baeken married Bartholomeus Laenen in Overpelt, Limburg, and is identified in New Netherland Connections and Overpelt parish reconstructions as the mother of Joannes Laenen.",
+      "sources": [
+        {
+          "title": "WikiTree: Bartholomeus Laenen (Laenen-9)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Laenen-9",
+          "proves": "Cited for Catharina Baeken in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "bartholomeus-laenen-1570"
+      ],
+      "children": [
+        "joannes-laenen-1590"
+      ]
+    },
+    {
+      "id": "ferdinandus-van-sicklen-1675",
+      "name": "Ferdinandus Van Sicklen Jr.",
+      "lifespan": "abt. 1675 to abt. 1744",
+      "birth": "abt. 1675, Gravesend, Long Island, Province of New York",
+      "death": "abt. 1744, Gravesend, Kings County, Province of New York",
+      "places": "Gravesend, Kings County, New York",
+      "generation": 11,
+      "relation": "8th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Ferdinandus Van Sicklen Jr. was born around 1675 on Long Island, the son of New Netherland immigrant Ferdinando Van Sichelen and Eva Antonis van Salee. He married Geertje (Gertruy) Minnes around 1696. His Gravesend will dated June 25, 1737 (New-York Historical Society Collections, Abstracts of Wills, Liber 15, pp. 1 to 2) names his wife Gertruy, sons Ferdinandus and Minnie, and six daughters including Renige (Ranscha), wife of Johannes Gulick.",
+      "sources": [
+        {
+          "title": "Pelletreau, NYHS Abstracts of Wills, Liber 15 (1896), pp. 1 to 2 (Will of Ferdinandus van Sickelen, 25 June 1737)",
+          "type": "probate_abstract",
+          "url": "https://www.wikitree.com/wiki/Van_Sycklin-7",
+          "proves": "Cited for Ferdinandus Van Sicklen Jr. in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Ferdinand Van Sicklen (Van_Sycklin-7)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Van_Sycklin-7",
+          "proves": "Cited for Ferdinandus Van Sicklen Jr. in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Renige van Sicklen (Van_Sicklen-32)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Van_Sicklen-32",
+          "proves": "Cited for Ferdinandus Van Sicklen Jr. in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [
+        "ferdinandus-van-sichelen-1635",
+        "eva-antonis-van-salee-1641"
+      ],
+      "spouses": [
+        "geertje-minnes-1680"
+      ],
+      "children": [
+        "ranscha-van-sicklen"
+      ]
+    },
+    {
+      "id": "geertje-minnes-1680",
+      "name": "Geertje (Geertruy) Minnes",
+      "lifespan": "abt. 1680 to abt. 1759",
+      "birth": "abt. 1680, Province of New York",
+      "death": "abt. 1759, Province of New York",
+      "places": "Gravesend, Kings County, New York",
+      "generation": 11,
+      "relation": "8th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Geertje (Gertruy) married Ferdinandus Van Sicklen Jr. around 1696 and is named as his wife Gertruy in his June 25, 1737 Gravesend will. Although no baptismal record survives, Dutch naming customs strongly indicate she was the daughter of New Netherland settlers Minne Johannes and Rensje Feddens, after whom she named her children Minne and Renige (Ranscha).",
+      "sources": [
+        {
+          "title": "WikiTree: Geertje (Minnes) Van Sickelen (Minnes-104)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Minnes-104",
+          "proves": "Cited for Geertje (Geertruy) Minnes in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "Pelletreau, NYHS Abstracts of Wills, Liber 15, pp. 1 to 2",
+          "type": "probate_abstract",
+          "url": "https://www.wikitree.com/wiki/Van_Sycklin-7",
+          "proves": "Cited for Geertje (Geertruy) Minnes in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [
+        "minne-johannes-1640",
+        "rensje-feddens-1645"
+      ],
+      "spouses": [
+        "ferdinandus-van-sicklen-1675"
+      ],
+      "children": [
+        "ranscha-van-sicklen"
+      ]
+    },
+    {
+      "id": "ferdinandus-van-sichelen-1635",
+      "name": "Ferdinando (Ferdinandus) Van Sichelen",
+      "lifespan": "abt. 1635 to bef. 1712",
+      "birth": "abt. 1635, Netherlands or Ghent, Flanders",
+      "death": "bef. 20 Apr 1712, Gravesend, Kings County, Province of New York",
+      "places": "Ghent, Flanders (probable) / Flatlands, Kings County, New York / Gravesend, Kings County, New York",
+      "generation": 12,
+      "relation": "9th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Ferdinando Van Sichelen, progenitor of the American Van Sicklen family, was born around 1635 in the Low Countries and emigrated to New Netherland in 1652 as a teenager. He married Eva Antonis van Salee around 1660, received a plantation deed from her father Anthony Jansen van Salee in 1661, and settled at Flatlands and Gravesend on Long Island. Letters of administration on his estate were issued to his son Johannes on April 20, 1712 (NYHS Abstracts of Wills, Liber 8, p. 87).",
+      "sources": [
+        {
+          "title": "WikiTree: Ferdinandus Janz Van Sichelen (Van_Sichelen-1)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Van_Sichelen-1",
+          "proves": "Cited for Ferdinando (Ferdinandus) Van Sichelen in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "NYHS Abstracts of Wills, Liber 8, p. 87 (Estate Administration, 20 Apr 1712)",
+          "type": "probate_abstract",
+          "url": "https://www.wikitree.com/wiki/Antonis-3",
+          "proves": "Cited for Ferdinando (Ferdinandus) Van Sichelen in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "eva-antonis-van-salee-1641"
+      ],
+      "children": [
+        "ferdinandus-van-sicklen-1675"
+      ]
+    },
+    {
+      "id": "eva-antonis-van-salee-1641",
+      "name": "Eva Antonis Jansen van Salee",
+      "lifespan": "1641 to aft. 1712",
+      "birth": "abt. 1641, New Amsterdam, New Netherland",
+      "death": "aft. 20 Apr 1712, Flatlands, Kings County, Province of New York",
+      "places": "New Amsterdam, New Netherland / Gravesend, Kings County, New York / Flatlands, Kings County, New York",
+      "generation": 12,
+      "relation": "9th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Eva Antonis Jansen van Salee was born around 1641 in New Amsterdam, the daughter of Anthony Jansen van Salee and Grietje Reyniers, and was baptized at age six on November 3, 1647 at the Reformed Dutch Church of New Amsterdam. She married immigrant Ferdinando Van Sichelen and was still living on April 20, 1712 when letters of administration were issued for his estate.",
+      "sources": [
+        {
+          "title": "Reformed Dutch Church of New Amsterdam Baptismal Register (3 Nov 1647)",
+          "type": "church_record",
+          "url": "https://www.wikitree.com/wiki/Antonis-3",
+          "proves": "Cited for Eva Antonis Jansen van Salee in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Eva (Antonis) van Salee (Antonis-3)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Antonis-3",
+          "proves": "Cited for Eva Antonis Jansen van Salee in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [
+        "anthonis-jansen-van-salee-1607",
+        "grietje-reyniers-1602"
+      ],
+      "spouses": [
+        "ferdinandus-van-sichelen-1635"
+      ],
+      "children": [
+        "ferdinandus-van-sicklen-1675"
+      ]
+    },
+    {
+      "id": "minne-johannes-1640",
+      "name": "Minne Johannes",
+      "lifespan": "abt. 1640 to bef. 1699",
+      "birth": "abt. 1640, Netherlands",
+      "death": "bef. 1699, Province of New York",
+      "places": "Flatbush, Kings County, New York / Haverstraw, New York",
+      "generation": 12,
+      "relation": "9th Great Grandparent",
+      "branch": "gulick",
+      "status": "probable",
+      "bio": "Minne Johannes was a New Netherland settler married to Rensje Feddens. He is widely identified as the probable father of Geertje Minnes (wife of Ferdinandus Van Sicklen Jr.) based on Dutch naming patterns of her children Minne and Renige.",
+      "sources": [
+        {
+          "title": "WikiTree: Geertje (Minnes) Van Sickelen (Minnes-104)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Minnes-104",
+          "proves": "Cited for Minne Johannes in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "rensje-feddens-1645"
+      ],
+      "children": [
+        "geertje-minnes-1680"
+      ]
+    },
+    {
+      "id": "rensje-feddens-1645",
+      "name": "Rensje Feddens",
+      "lifespan": "abt. 1645 to bef. 1695",
+      "birth": "abt. 1645, Netherlands",
+      "death": "bef. 1695, Province of New York",
+      "places": "Flatbush, Kings County, New York",
+      "generation": 12,
+      "relation": "9th Great Grandparent",
+      "branch": "gulick",
+      "status": "probable",
+      "bio": "Rensje Feddens was the first wife of New Netherland settler Minne Johannes and probable mother of Geertje Minnes, whose daughter Renige (Ranscha) Van Sicklen carried her name.",
+      "sources": [
+        {
+          "title": "WikiTree: Geertje (Minnes) Van Sickelen (Minnes-104)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Minnes-104",
+          "proves": "Cited for Rensje Feddens in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "minne-johannes-1640"
+      ],
+      "children": [
+        "geertje-minnes-1680"
+      ]
+    },
+    {
+      "id": "anthonis-jansen-van-salee-1607",
+      "name": "Anthonis (Anthony) Jansen van Salee",
+      "lifespan": "abt. 1607 to 1676",
+      "birth": "abt. 1607, Sale, Morocco (probable)",
+      "death": "Mar 1676, Gravesend, Kings County, Province of New York",
+      "places": "Amsterdam, Netherlands / New Amsterdam, New Netherland / Gravesend, Kings County, New York",
+      "generation": 13,
+      "relation": "10th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Anthony Jansen van Salee, known in early New Amsterdam records as Anthony the Turk, registered his marriage to Grietje Reyniers in Amsterdam on December 15, 1629 (Stadsarchief Amsterdam) and settled in New Amsterdam in 1630. He became one of the earliest and wealthiest landholders in Gravesend and Brooklyn on Long Island, holding a 200-acre patent across from Coney Island. Historians identify him as the probable son of Dutch-Barbary corsair admiral Jan Janszoon van Haarlem. He died in Gravesend in March 1676.",
+      "sources": [
+        {
+          "title": "Stadsarchief Amsterdam Marriage Registration Index (15 Dec 1629, Anthonis Janss & Grietje Reijniers)",
+          "type": "marriage_index",
+          "url": "https://www.wikitree.com/wiki/Jansen-455",
+          "proves": "Cited for Anthonis (Anthony) Jansen van Salee in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "Teunis G. Bergen, Early Settlers of Kings County, Long Island (1881), pp. 154 to 156",
+          "type": "published_genealogy",
+          "url": "https://www.wikitree.com/wiki/Jansen-455",
+          "proves": "Cited for Anthonis (Anthony) Jansen van Salee in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Anthonis (Jansen) van Salee (Jansen-455)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Jansen-455",
+          "proves": "Cited for Anthonis (Anthony) Jansen van Salee in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [
+        "jan-janszoon-van-haarlem-1570"
+      ],
+      "spouses": [
+        "grietje-reyniers-1602"
+      ],
+      "children": [
+        "eva-antonis-van-salee-1641"
+      ]
+    },
+    {
+      "id": "grietje-reyniers-1602",
+      "name": "Grietje Reyniers",
+      "lifespan": "abt. 1602 to 1666",
+      "birth": "abt. 1602, Amsterdam, Netherlands or Wesel, Germany",
+      "death": "24 Apr 1666, Long Island, Province of New York",
+      "places": "Amsterdam, Netherlands / New Amsterdam, New Netherland / Gravesend, Kings County, New York",
+      "generation": 13,
+      "relation": "10th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Grietje Reyniers registered her marriage to Anthonis Jansen van Salee on December 15, 1629 in Amsterdam (Stadsarchief Amsterdam) and sailed with him to New Amsterdam in 1630. She was the mother of four daughters who married into prominent New Netherland families, including Eva (wife of Ferdinando Van Sichelen). Her own parentage remains uncertain in Dutch records.",
+      "sources": [
+        {
+          "title": "Stadsarchief Amsterdam Marriage Registration (15 Dec 1629)",
+          "type": "marriage_index",
+          "url": "https://www.wikitree.com/wiki/Jansen-455",
+          "proves": "Cited for Grietje Reyniers in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Grietje Reyniers (Reyniers-3)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Reyniers-3",
+          "proves": "Cited for Grietje Reyniers in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "anthonis-jansen-van-salee-1607"
+      ],
+      "children": [
+        "eva-antonis-van-salee-1641"
+      ]
+    },
+    {
+      "id": "jan-janszoon-van-haarlem-1570",
+      "name": "Jan Janszoon van Haarlem (Murat Reis the Younger)",
+      "lifespan": "abt. 1570 to abt. 1650",
+      "birth": "abt. 1570, Haarlem, Noord-Holland, Netherlands",
+      "death": "abt. 1650, Sale, Morocco",
+      "places": "Haarlem, Noord-Holland, Netherlands / Algiers, Algeria / Sale, Morocco",
+      "generation": 14,
+      "relation": "11th Great Grandparent",
+      "branch": "gulick",
+      "status": "probable",
+      "bio": "Jan Janszoon van Haarlem was a Dutch mariner from Haarlem who was captured in the Canary Islands in 1618, converted to Islam under the name Murat Reis the Younger, and rose to become Grand Admiral and first President of the Corsair Republic of Sale in Morocco. Historians of New Netherland widely regard him as the probable father of Anthony Jansen van Salee, though no primary Moroccan birth certificate survives to make the parentage strictly certain.",
+      "sources": [
+        {
+          "title": "WikiTree: Jan (Jansz) van Haarlem (Jansz-459)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Jansz-459",
+          "proves": "Cited for Jan Janszoon van Haarlem (Murat Reis the Younger) in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree Space: The Van Salee Family (citing PBS Frontline)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Space:The_Van_Salee_Family",
+          "proves": "Cited for Jan Janszoon van Haarlem (Murat Reis the Younger) in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "anthonis-jansen-van-salee-1607"
+      ]
+    },
+    {
+      "id": "francis-quick-1695",
+      "name": "Frans (Francis) Quick",
+      "lifespan": "1695 to 1777",
+      "birth": "bp. 24 Nov 1695, Reformed Dutch Church of Manhattan, New York",
+      "death": "Feb 1777, Amwell Township, Hunterdon County, New Jersey",
+      "places": "New York City, New York / Amwell Township, Hunterdon County, New Jersey",
+      "generation": 10,
+      "relation": "7th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Frans (Francis) Quick was baptized on November 24, 1695 at the Reformed Dutch Church of Manhattan, the son of Cornelis Jacobszen Quick and Marritie Frans Van Hoogten. He settled with his brothers Theunis and Johannes in Amwell Township, Hunterdon County, New Jersey. His will dated January 6, 1772 (New Jersey Archives, Vol. V, 1771 to 1780) explicitly names his daughter Lenah as the wife of John Gulick.",
+      "sources": [
+        {
+          "title": "New Jersey Archives, Vol. V (1771 to 1780), Will Abstract of Francis Quick of Amwell Township (6 Jan 1772)",
+          "type": "probate_abstract",
+          "url": "https://www.wikitree.com/wiki/Quick-1611",
+          "proves": "Cited for Frans (Francis) Quick in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "Reformed Dutch Church of Manhattan Baptismal Register (24 Nov 1695)",
+          "type": "church_record",
+          "url": "https://www.wikitree.com/wiki/Van_Hoogten-1",
+          "proves": "Cited for Frans (Francis) Quick in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "FamilySearch: Frans Francis Quick (1695 to 1777)",
+          "type": "familysearch_ancestor",
+          "url": "https://ancestors.familysearch.org/en/G7LR-6Q1/frans-francis-quick-1695-1777",
+          "proves": "Cited for Frans (Francis) Quick in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [
+        "cornelis-jacobszen-quick-1659",
+        "marritie-frans-van-hoogten-1665"
+      ],
+      "spouses": [
+        "mary-frances-williamson-1700"
+      ],
+      "children": [
+        "magdalena-leanor-quick"
+      ]
+    },
+    {
+      "id": "mary-frances-williamson-1700",
+      "name": "Mary Frances Williamson",
+      "lifespan": "abt. 1700 to aft. 1735",
+      "birth": "abt. 1700, New Jersey",
+      "death": "aft. 1735, Hunterdon County, New Jersey",
+      "places": "Amwell Township, Hunterdon County, New Jersey",
+      "generation": 10,
+      "relation": "7th Great Grandparent",
+      "branch": "gulick",
+      "status": "probable",
+      "bio": "Mary Frances Williamson is identified in Quick and Gulick family compilations as the wife of Francis Quick of Amwell Township, Hunterdon County, New Jersey, and mother of Magdalena Leanor Quick. Primary marriage documentation has not yet been located.",
+      "sources": [
+        {
+          "title": "WikiTree: Magdalena Leanor (Quick) Gulick (Quick-1611)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Quick-1611",
+          "proves": "Cited for Mary Frances Williamson in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "francis-quick-1695"
+      ],
+      "children": [
+        "magdalena-leanor-quick"
+      ]
+    },
+    {
+      "id": "cornelis-jacobszen-quick-1659",
+      "name": "Cornelis Jacobszen Quick",
+      "lifespan": "abt. 1659 to abt. 1712",
+      "birth": "abt. 1659, Beverwijck (Albany), New Netherland",
+      "death": "abt. 1712, New York",
+      "places": "Beverwijck (Albany), New Netherland / New York City, New York",
+      "generation": 11,
+      "relation": "8th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Cornelis Jacobszen Quick was born around 1659 at Beverwijck (later Albany), New Netherland, the son of Jacob Teunissen Quick and Neeltje Cornelis. He joined the Reformed Dutch Church of New York in 1682, married second Marritie Frans Van Hoogten on May 28, 1685 in Manhattan, and lived on Brugh Street in New York City, where his son Frans (Francis) was baptized in 1695.",
+      "sources": [
+        {
+          "title": "WikiTree: Cornelis Jacobsen Quick (Quick-362)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Quick-362",
+          "proves": "Cited for Cornelis Jacobszen Quick in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "Reformed Dutch Church of Manhattan Marriage & Baptismal Registers (1685 to 1704)",
+          "type": "church_record",
+          "url": "https://www.wikitree.com/wiki/Van_Hoogten-1",
+          "proves": "Cited for Cornelis Jacobszen Quick in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [
+        "jacob-teunissen-quick-1630",
+        "neeltje-cornelis-1630"
+      ],
+      "spouses": [
+        "marritie-frans-van-hoogten-1665"
+      ],
+      "children": [
+        "francis-quick-1695"
+      ]
+    },
+    {
+      "id": "marritie-frans-van-hoogten-1665",
+      "name": "Marritie Frans Van Hoogten",
+      "lifespan": "1665 to aft. 1703",
+      "birth": "bp. 13 Dec 1665, Reformed Dutch Church of New York, New York",
+      "death": "aft. 1703, New Jersey or New York",
+      "places": "New York City, New York / New Jersey",
+      "generation": 11,
+      "relation": "8th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Marritie Frans Van Hoogten was baptized on December 13, 1665 at the Reformed Dutch Church of New York, the daughter of Frans Janszen Van Hoogten and Marritie Gerrits. She married Cornelis Jacobszen Quick on May 28, 1685 at the Reformed Dutch Church of Manhattan and had eight children baptized there between 1686 and 1704, including Frans (Francis) Quick.",
+      "sources": [
+        {
+          "title": "Reformed Dutch Church of New York Baptismal Register (13 Dec 1665) & Marriage Register (28 May 1685)",
+          "type": "church_record",
+          "url": "https://www.wikitree.com/wiki/Van_Hoogten-1",
+          "proves": "Cited for Marritie Frans Van Hoogten in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Marritie Frans (Van Hoogten) Quick (Van_Hoogten-1)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Van_Hoogten-1",
+          "proves": "Cited for Marritie Frans Van Hoogten in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [
+        "frans-janszen-van-hoogten-1635",
+        "marritie-gerrits-1640"
+      ],
+      "spouses": [
+        "cornelis-jacobszen-quick-1659"
+      ],
+      "children": [
+        "francis-quick-1695"
+      ]
+    },
+    {
+      "id": "jacob-teunissen-quick-1630",
+      "name": "Jacob Teunissen Quick",
+      "lifespan": "abt. 1630 to bef. 1689",
+      "birth": "abt. 1630, Naarden, Noord-Holland, Netherlands",
+      "death": "bef. 1689, New York County, New York",
+      "places": "Naarden, Noord-Holland, Netherlands / Beverwijck (Albany), New Netherland / New Amsterdam, New Netherland",
+      "generation": 12,
+      "relation": "9th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Jacob Teunissen Quick, recorded as Jacob Theuniszen van Naarden and nicknamed de Looper, was born around 1630 in Naarden, Noord-Holland, the son of Teunis Thomaszen Quick and Belijtgen Jacobus. He came to New Amsterdam as a child in the 1630s, served as a night watchman (schout by nacht), married Neeltje Cornelis, and lived in Beverwijck (Albany) and New York.",
+      "sources": [
+        {
+          "title": "WikiTree: Jacob Teunissen Quick (Quick-155)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Quick-155",
+          "proves": "Cited for Jacob Teunissen Quick in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "Arthur Craig Quick, A Genealogy of the Quick Family in America (1625 to 1942)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Space:A_Genealogy_of_the_Quick_Family_in_America_(1625-1942)",
+          "proves": "Cited for Jacob Teunissen Quick in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [
+        "teunis-thomaszen-quick-1600",
+        "belijtgen-jacobus-1604"
+      ],
+      "spouses": [
+        "neeltje-cornelis-1630"
+      ],
+      "children": [
+        "cornelis-jacobszen-quick-1659"
+      ]
+    },
+    {
+      "id": "neeltje-cornelis-1630",
+      "name": "Neeltje Cornelis",
+      "lifespan": "abt. 1630 to aft. 1670",
+      "birth": "abt. 1630, Amsterdam, Noord-Holland, Netherlands",
+      "death": "aft. 1670, New York",
+      "places": "Amsterdam, Netherlands / Beverwijck (Albany), New Netherland / New York City, New York",
+      "generation": 12,
+      "relation": "9th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Neeltje Cornelis was born around 1630 in Amsterdam and married Jacob Teunissen Quick in New Netherland. She was the mother of Cornelis Jacobszen Quick and three other documented children.",
+      "sources": [
+        {
+          "title": "WikiTree: Cornelis Jacobsen Quick (Quick-362)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Quick-362",
+          "proves": "Cited for Neeltje Cornelis in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Jacob Teunissen Quick (Quick-155)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Quick-155",
+          "proves": "Cited for Neeltje Cornelis in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "jacob-teunissen-quick-1630"
+      ],
+      "children": [
+        "cornelis-jacobszen-quick-1659"
+      ]
+    },
+    {
+      "id": "frans-janszen-van-hoogten-1635",
+      "name": "Frans Janszen Van Hoogten",
+      "lifespan": "abt. 1635 to aft. 1665",
+      "birth": "abt. 1635, Netherlands",
+      "death": "aft. 1665, New York",
+      "places": "New Amsterdam, New Netherland / New York City, New York",
+      "generation": 12,
+      "relation": "9th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Frans Janszen Van Hoogten was a New Netherland settler named with wife Marritie Gerrits as father of Marritie Frans Van Hoogten in the December 13, 1665 New York Reformed Dutch Church baptismal register.",
+      "sources": [
+        {
+          "title": "Reformed Dutch Church of New York Baptismal Register (13 Dec 1665)",
+          "type": "church_record",
+          "url": "https://www.wikitree.com/wiki/Van_Hoogten-1",
+          "proves": "Cited for Frans Janszen Van Hoogten in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "marritie-gerrits-1640"
+      ],
+      "children": [
+        "marritie-frans-van-hoogten-1665"
+      ]
+    },
+    {
+      "id": "marritie-gerrits-1640",
+      "name": "Marritie Gerrits",
+      "lifespan": "abt. 1640 to aft. 1665",
+      "birth": "abt. 1640, Netherlands",
+      "death": "aft. 1665, New York",
+      "places": "New York City, New York",
+      "generation": 12,
+      "relation": "9th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Marritie Gerrits was the wife of Frans Janszen Van Hoogten and mother of Marritie Frans Van Hoogten, baptized December 13, 1665 at the Reformed Dutch Church of New York.",
+      "sources": [
+        {
+          "title": "Reformed Dutch Church of New York Baptismal Register (13 Dec 1665)",
+          "type": "church_record",
+          "url": "https://www.wikitree.com/wiki/Van_Hoogten-1",
+          "proves": "Cited for Marritie Gerrits in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "frans-janszen-van-hoogten-1635"
+      ],
+      "children": [
+        "marritie-frans-van-hoogten-1665"
+      ]
+    },
+    {
+      "id": "teunis-thomaszen-quick-1600",
+      "name": "Teunis Thomaszen Quick",
+      "lifespan": "abt. 1600 to aft. 1670",
+      "birth": "abt. 1600, Naarden, Noord-Holland, Netherlands",
+      "death": "aft. 17 Apr 1670, Manhattan, New York",
+      "places": "Naarden, Noord-Holland, Netherlands / Amsterdam, Netherlands / New Amsterdam, New Netherland",
+      "generation": 13,
+      "relation": "10th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Teunis Thomaszen Quick, a bricklayer (metselaer) from Naarden in Noord-Holland, married Belijtgen Jacobus in Naarden on March 9, 1625. They emigrated to New Amsterdam between 1634 and 1638, where he first appeared under the surname Quick in a November 30, 1654 case before the Court of Burgomasters and Schepens. He was still living in Manhattan in April 1670.",
+      "sources": [
+        {
+          "title": "Naarden Marriage Register (9 March 1625) & New Amsterdam Court of Burgomasters and Schepens (30 Nov 1654)",
+          "type": "marriage_index",
+          "url": "https://www.wikitree.com/wiki/Thomass-15",
+          "proves": "Cited for Teunis Thomaszen Quick in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Teunis (Thomass) Quick (Thomass-15)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Thomass-15",
+          "proves": "Cited for Teunis Thomaszen Quick in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "belijtgen-jacobus-1604"
+      ],
+      "children": [
+        "jacob-teunissen-quick-1630"
+      ]
+    },
+    {
+      "id": "belijtgen-jacobus-1604",
+      "name": "Belijtgen Jacobus",
+      "lifespan": "abt. 1604 to abt. 1675",
+      "birth": "abt. 1604, Naarden, Noord-Holland, Netherlands",
+      "death": "abt. 1675, New York",
+      "places": "Naarden, Noord-Holland, Netherlands / New Amsterdam, New Netherland",
+      "generation": 13,
+      "relation": "10th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Belijtgen Jacobus married Teunis Thomaszen Quick on March 9, 1625 in Naarden, Noord-Holland, and emigrated with him to New Amsterdam in the 1630s. She was the matriarch of the colonial American Quick family.",
+      "sources": [
+        {
+          "title": "Naarden Marriage Register (9 March 1625)",
+          "type": "marriage_index",
+          "url": "https://www.wikitree.com/wiki/Thomass-15",
+          "proves": "Cited for Belijtgen Jacobus in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Belijtgen (Jacobus) Van Vleckensteyn (Jacobus-171)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Jacobus-171",
+          "proves": "Cited for Belijtgen Jacobus in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "teunis-thomaszen-quick-1600"
+      ],
+      "children": [
+        "jacob-teunissen-quick-1630"
+      ]
+    },
+    {
+      "id": "jan-frederickse-blauw-1649",
+      "name": "Jan Frederickse Blauw",
+      "lifespan": "1649 to aft. 1708",
+      "birth": "bp. 1 Aug 1649, Recife, Pernambuco, Dutch Brazil",
+      "death": "aft. 1708, Gowanus, Kings County, New York or Blawenburg, Somerset County, New Jersey",
+      "places": "Recife, Pernambuco, Dutch Brazil / Gowanus, Kings County, New York / Blawenburg, Somerset County, New Jersey",
+      "generation": 13,
+      "relation": "10th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Jan Frederickse Blauw was baptized on August 1, 1649 in Recife, Pernambuco, Dutch Brazil (Doopregister der Hollanders in Brasilie, 1633 to 1654, p. 30) alongside his twin sister Aeltge, the children of Frederick Jansz and Grietjen Jans. After the fall of Dutch Brazil he relocated as a child to New Netherland with his mother. He married Aeltje Jans, baptized his son Jan Jansz Blaauw Sr. on December 9, 1677 at the Brooklyn Dutch Reformed Church, and later became an early settler of Blawenburg in Somerset County, New Jersey.",
+      "sources": [
+        {
+          "title": "Doopregister der Hollanders in Brasilie, 1633 to 1654, p. 30 (Recife Baptism 1 Aug 1649, Scan A28455000077)",
+          "type": "church_record",
+          "url": "https://www.wikitree.com/wiki/Frederickse-5",
+          "proves": "Cited for Jan Frederickse Blauw in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "Brooklyn Dutch Reformed Church Baptismal Register (9 Dec 1677)",
+          "type": "church_record",
+          "url": "https://www.wikitree.com/wiki/Blaauw-126",
+          "proves": "Cited for Jan Frederickse Blauw in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Jan (Frederickse) Blauw (Frederickse-5)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Frederickse-5",
+          "proves": "Cited for Jan Frederickse Blauw in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [
+        "frederick-jansz-1620",
+        "grietjen-jans-1625"
+      ],
+      "spouses": [
+        "aeltje-jans-1652"
+      ],
+      "children": [
+        "jan-jansz-blaauw-1677"
+      ]
+    },
+    {
+      "id": "aeltje-jans-1652",
+      "name": "Aeltje Jans",
+      "lifespan": "abt. 1652 to aft. 1703",
+      "birth": "abt. 1652, New Amsterdam, New Netherland",
+      "death": "aft. 1703, Gowanus, Kings County, New York",
+      "places": "New Amsterdam, New Netherland / Brooklyn, Kings County, New York / Jamaica, Queens County, New York",
+      "generation": 13,
+      "relation": "10th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Aeltje Jans joined the Old First Dutch Reformed Church of Brooklyn on June 11, 1677 as the wife of Jan Frederickse Blauw (Holland Society Book 72). Six months later, on December 9, 1677, she and Jan baptized their son Jan Jansz Blaauw Sr. at the same church. She is believed by Blue family researchers to be a daughter of Jan Jansen de Jong.",
+      "sources": [
+        {
+          "title": "Brooklyn Dutch Reformed Church Membership (11 Jun 1677) & Baptismal Register (9 Dec 1677)",
+          "type": "church_record",
+          "url": "https://www.wikitree.com/wiki/Janss-19",
+          "proves": "Cited for Aeltje Jans in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Aeltje Janss (Janss-19)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Janss-19",
+          "proves": "Cited for Aeltje Jans in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "jan-frederickse-blauw-1649"
+      ],
+      "children": [
+        "jan-jansz-blaauw-1677"
+      ]
+    },
+    {
+      "id": "frederick-jansz-1620",
+      "name": "Frederick Jansz",
+      "lifespan": "abt. 1620 to aft. 1649",
+      "birth": "abt. 1620, Netherlands",
+      "death": "aft. 1649, Dutch Brazil or Netherlands",
+      "places": "Recife, Pernambuco, Dutch Brazil",
+      "generation": 14,
+      "relation": "11th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Frederick Jansz is documented in the Dutch Reformed Church baptismal register of Recife, Pernambuco, Dutch Brazil on August 1, 1649 (Doopregister der Hollanders in Brasilie, p. 30) as the father of twins Jan and Aeltge with his wife Grietjen Jans.",
+      "sources": [
+        {
+          "title": "Doopregister der Hollanders in Brasilie, 1633 to 1654, p. 30 (1 Aug 1649)",
+          "type": "church_record",
+          "url": "https://www.wikitree.com/wiki/Frederickse-5",
+          "proves": "Cited for Frederick Jansz in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "grietjen-jans-1625"
+      ],
+      "children": [
+        "jan-frederickse-blauw-1649"
+      ]
+    },
+    {
+      "id": "grietjen-jans-1625",
+      "name": "Grietjen Jans",
+      "lifespan": "abt. 1625 to aft. 1654",
+      "birth": "abt. 1625, Netherlands",
+      "death": "aft. 1654, New Netherland",
+      "places": "Recife, Pernambuco, Dutch Brazil / New Netherland",
+      "generation": 14,
+      "relation": "11th Great Grandparent",
+      "branch": "gulick",
+      "status": "confirmed",
+      "bio": "Grietjen Jans is named with her husband Frederick Jansz in the August 1, 1649 Recife, Dutch Brazil baptismal register as the mother of twins Jan and Aeltge. Following the Portuguese reconquest of Dutch Brazil in 1654, she relocated to New Netherland with her young son Jan Frederickse Blauw.",
+      "sources": [
+        {
+          "title": "Doopregister der Hollanders in Brasilie, 1633 to 1654, p. 30 (1 Aug 1649)",
+          "type": "church_record",
+          "url": "https://www.wikitree.com/wiki/Frederickse-5",
+          "proves": "Cited for Grietjen Jans in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "frederick-jansz-1620"
+      ],
+      "children": [
+        "jan-frederickse-blauw-1649"
+      ]
+    },
+    {
+      "id": "dutton-lane-1672",
+      "name": "Dutton Lane",
+      "lifespan": "abt. 1672 to aft. 1716",
+      "birth": "abt. 1672, Anne Arundel County, Province of Maryland",
+      "death": "bet. 31 May 1716 and 8 Oct 1726, Baltimore County, Province of Maryland",
+      "places": "Anne Arundel County, Maryland / Baltimore County, Maryland",
+      "generation": 12,
+      "relation": "9th Great Grandparent",
+      "branch": "jones",
+      "status": "confirmed",
+      "bio": "Dutton Lane was born in the 1670s in Anne Arundel County, Maryland, the son of Major Samuel Lane, who left him 300 acres of Browsley Hall in his January 1682 will. Dutton became a Quaker in the West River Meeting, married Pretiosa (Pretitia) Tydings in the 1690s, and served as deputy surveyor and deputy sheriff of Baltimore County, where he received the 300-acre grant Lane's Triangle in 1699. His will was written May 31, 1716 and exhibited by his son Richard Lane in October 1726.",
+      "sources": [
+        {
+          "title": "A. Russell Slagle, Major Samuel Lane (1628 to 81), Maryland Historical Magazine Vol. 71 No. 4 (1976), pp. 548 to 561",
+          "type": "published_genealogy",
+          "url": "http://msa.maryland.gov/megafile/msa/speccol/sc5800/sc5881/000001/000000/000284/pdf/msa_sc_5881_1_284.pdf",
+          "proves": "Cited for Dutton Lane in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Dutton Lane (Lane-1334)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Lane-1334",
+          "proves": "Cited for Dutton Lane in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [
+        "samuel-lane-1628",
+        "margaret-maulden-burrage-1630"
+      ],
+      "spouses": [
+        "pretiosa-tydings-1680"
+      ],
+      "children": [
+        "richard-lane-1702"
+      ]
+    },
+    {
+      "id": "pretiosa-tydings-1680",
+      "name": "Pretiosa (Pretitia) Tydings",
+      "lifespan": "1680 to abt. 1734",
+      "birth": "1680, Anne Arundel County, Province of Maryland",
+      "death": "abt. 2 Feb 1734, Baltimore County, Province of Maryland",
+      "places": "Anne Arundel County, Maryland / Baltimore County, Maryland",
+      "generation": 12,
+      "relation": "9th Great Grandparent",
+      "branch": "jones",
+      "status": "confirmed",
+      "bio": "Pretiosa (also spelled Pretitia) Tydings was born around 1680 in Anne Arundel County, Maryland, the daughter of planter Richard Tydings and Charity. Her father's 1687 will left her and her sister Mary the 500-acre tract New Years Purchase on the Gunpowder River in Baltimore County. She married Dutton Lane in the 1690s and was the mother of Richard Lane (born July 15, 1702).",
+      "sources": [
+        {
+          "title": "WikiTree: Pretiosa Tydings (Tydings-9)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Tydings-9",
+          "proves": "Cited for Pretiosa (Pretitia) Tydings in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Dutton Lane (Lane-1334) citing 1687 Will of Richard Tydings",
+          "type": "probate_abstract",
+          "url": "https://www.wikitree.com/wiki/Lane-1334",
+          "proves": "Cited for Pretiosa (Pretitia) Tydings in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [
+        "richard-tydings-1640",
+        "charity-tydings-1645"
+      ],
+      "spouses": [
+        "dutton-lane-1672"
+      ],
+      "children": [
+        "richard-lane-1702"
+      ]
+    },
+    {
+      "id": "samuel-lane-1628",
+      "name": "Major Samuel Lane",
+      "lifespan": "1628 to 1682",
+      "birth": "16 Oct 1628, London, England",
+      "death": "14 Apr 1682, Anne Arundel County, Province of Maryland",
+      "places": "London, England / Providence Island (Providencia, Colombia) / Long Houghton, Northumberland, England / Anne Arundel County, Maryland",
+      "generation": 13,
+      "relation": "10th Great Grandparent",
+      "branch": "jones",
+      "status": "confirmed",
+      "bio": "Major Samuel Lane was born in London on October 16, 1628, the son of Merchant Tailor Richard Lane and Alice Carter. At age seven he sailed with his family aboard the Expectation on April 16, 1635 to Providence Island in the Caribbean. Returning to England, he served as Vicar of Long Houghton, Northumberland until ejected under the 1662 Act of Uniformity, then emigrated to Maryland in 1664. In Anne Arundel County he served as physician, commissioner, justice of the peace, and military major in Lord Baltimore's War against the Seneca, leaving his January 18, 1681/82 will naming son Dutton Lane.",
+      "sources": [
+        {
+          "title": "A. Russell Slagle, Major Samuel Lane (1628 to 81): His Ancestry and Some American Descendants, Maryland Historical Magazine Vol. 71 No. 4 (Winter 1976), pp. 548 to 561",
+          "type": "published_genealogy",
+          "url": "http://msa.maryland.gov/megafile/msa/speccol/sc5800/sc5881/000001/000000/000284/pdf/msa_sc_5881_1_284.pdf",
+          "proves": "Cited for Major Samuel Lane in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Samuel Lane (Lane-1152)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Lane-1152",
+          "proves": "Cited for Major Samuel Lane in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [
+        "richard-lane-1596",
+        "alice-carter-1603"
+      ],
+      "spouses": [
+        "margaret-maulden-burrage-1630"
+      ],
+      "children": [
+        "dutton-lane-1672"
+      ]
+    },
+    {
+      "id": "margaret-maulden-burrage-1630",
+      "name": "Margaret (Maulden) Burrage Lane",
+      "lifespan": "abt. 1628 or 1630, died 1687",
+      "birth": "abt. 1628 to 1630, Middlesex, England",
+      "death": "4 Sep 1687, Anne Arundel County, Province of Maryland",
+      "places": "Middlesex, England / Calvert County, Maryland / Anne Arundel County, Maryland",
+      "generation": 13,
+      "relation": "10th Great Grandparent",
+      "branch": "jones",
+      "status": "probable",
+      "bio": "Margaret Maulden, daughter of Francis Maulden of England and Virginia, married first John Burrage (who died May 3, 1676 in Anne Arundel County) and married second Major Samuel Lane before June 14, 1679, when both administered Burrage's estate (Maryland State Archives Accts L6 F136). She is marked probable as Dutton Lane's biological mother because Dutton's estimated 1672 birth predates her 1676 widowhood unless Dutton was born slightly later around 1679.",
+      "sources": [
+        {
+          "title": "Maryland State Archives, Accts L6 F136 (14 June 1679, Samuel & Margaret Lane adm. of John Burrage)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Lane-1152",
+          "proves": "Cited for Margaret (Maulden) Burrage Lane in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Margaret (Maulden) Evans (Maulden-1)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Maulden-1",
+          "proves": "Cited for Margaret (Maulden) Burrage Lane in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "samuel-lane-1628"
+      ],
+      "children": [
+        "dutton-lane-1672"
+      ]
+    },
+    {
+      "id": "richard-tydings-1640",
+      "name": "Richard Tydings",
+      "lifespan": "abt. 1640 to abt. 1689",
+      "birth": "abt. 1640, England",
+      "death": "abt. 1689, Anne Arundel County, Province of Maryland",
+      "places": "Anne Arundel County, Maryland",
+      "generation": 13,
+      "relation": "10th Great Grandparent",
+      "branch": "jones",
+      "status": "confirmed",
+      "bio": "Richard Tydings was an early Anne Arundel County, Maryland planter who appeared in Maryland patent records on August 3, 1659 demanding 50 acres after completing his service with William Blay. His 1687 will names son John and daughters Charity, Elizabeth, Pretitia (who married Dutton Lane), and Mary, leaving New Years Purchase in Baltimore County to Pretitia and Mary. His exact English origins remain unproven.",
+      "sources": [
+        {
+          "title": "Maryland Patent Records (3 Aug 1659) & 1687 Anne Arundel County Will",
+          "type": "probate_abstract",
+          "url": "https://www.wikitree.com/wiki/Tydings-4",
+          "proves": "Cited for Richard Tydings in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Richard Tydings (Tydings-4)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Tydings-4",
+          "proves": "Cited for Richard Tydings in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "charity-tydings-1645"
+      ],
+      "children": [
+        "pretiosa-tydings-1680"
+      ]
+    },
+    {
+      "id": "charity-tydings-1645",
+      "name": "Charity (Unknown) Tydings",
+      "lifespan": "abt. 1645 to aft. 1680",
+      "birth": "abt. 1645, England or Maryland",
+      "death": "aft. 1680, Anne Arundel County, Province of Maryland",
+      "places": "Anne Arundel County, Maryland",
+      "generation": 13,
+      "relation": "10th Great Grandparent",
+      "branch": "jones",
+      "status": "probable",
+      "bio": "Charity was the wife of Anne Arundel County planter Richard Tydings and mother of Pretiosa (Pretitia) Tydings. Her maiden surname is unknown in primary Maryland records.",
+      "sources": [
+        {
+          "title": "WikiTree: Pretiosa Tydings (Tydings-9)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Tydings-9",
+          "proves": "Cited for Charity (Unknown) Tydings in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "richard-tydings-1640"
+      ],
+      "children": [
+        "pretiosa-tydings-1680"
+      ]
+    },
+    {
+      "id": "richard-lane-1596",
+      "name": "Richard Lane",
+      "lifespan": "1596 to bef. 1657",
+      "birth": "bp. 27 Aug 1596, St. Peter's Church, Hereford, Herefordshire, England",
+      "death": "bef. 7 Aug 1657, drowned off Eleuthera Island, Bahamas",
+      "places": "Hereford, Herefordshire, England / London, England / Providence Island (Providencia, Colombia) / Eleuthera, Bahamas",
+      "generation": 14,
+      "relation": "11th Great Grandparent",
+      "branch": "jones",
+      "status": "confirmed",
+      "bio": "Richard Lane was baptized on August 27, 1596 at St. Peter's Church in Hereford, England, the son of apothecary Roger Lane and Beatrix. After a seven-year apprenticeship he was admitted to the Merchant Tailors Company of London on February 26, 1620, and married Alice Carter in London on October 7, 1623. A protege of Lord Brooke and the Providence Island Company, he sailed aboard the Expectation on April 16, 1635 with his wife Alice and sons Samuel (age 7), John, and Oziell to cultivate madder dye on Providence Island. He and son Oziell drowned at sea off Eleuthera in the Bahamas before August 7, 1657.",
+      "sources": [
+        {
+          "title": "St. Peter's Church, Hereford Baptism (27 Aug 1596), FamilySearch FHL 1,041,601",
+          "type": "church_record",
+          "url": "https://familysearch.org/ark:/61903/1:1:NBJV-NQZ",
+          "proves": "Cited for Richard Lane in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "A. Russell Slagle, Maryland Historical Magazine Vol. 71 No. 4 (1976), pp. 548 to 561",
+          "type": "published_genealogy",
+          "url": "http://msa.maryland.gov/megafile/msa/speccol/sc5800/sc5881/000001/000000/000284/pdf/msa_sc_5881_1_284.pdf",
+          "proves": "Cited for Richard Lane in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Richard Lane (Lane-495)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Lane-495",
+          "proves": "Cited for Richard Lane in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [
+        "roger-lane-1569",
+        "beatrix-lane-1572"
+      ],
+      "spouses": [
+        "alice-carter-1603"
+      ],
+      "children": [
+        "samuel-lane-1628"
+      ]
+    },
+    {
+      "id": "alice-carter-1603",
+      "name": "Alice Carter",
+      "lifespan": "1603 to 1678",
+      "birth": "bp. 24 Aug 1603, London, England",
+      "death": "bur. 4 Sep 1678, London, England",
+      "places": "London, England / Providence Island (Providencia, Colombia) / Bahamas",
+      "generation": 14,
+      "relation": "11th Great Grandparent",
+      "branch": "jones",
+      "status": "confirmed",
+      "bio": "Alice Carter was baptized on August 24, 1603 in London, daughter of Humphrey Carter and Anne Bliss, and married Merchant Tailor Richard Lane on October 7, 1623 in London (Marriage Bond MS 10091/9). She sailed with him and their children aboard the Expectation in 1635 to Providence Island. After Richard drowned off Eleuthera, she petitioned Lord Protector Oliver Cromwell on August 7, 1657 for arrears owed to her husband and was granted a pension of ten shillings a week. Her will was dated August 22, 1678 and proved October 22, 1678.",
+      "sources": [
+        {
+          "title": "London Marriage Bond (7 Oct 1623, MS 10091/9) & Slagle, Maryland Historical Magazine Vol. 71 No. 4 (1976)",
+          "type": "marriage_index",
+          "url": "https://www.wikitree.com/wiki/Carter-1292",
+          "proves": "Cited for Alice Carter in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Alice (Carter) Lane (Carter-1292)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Carter-1292",
+          "proves": "Cited for Alice Carter in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "richard-lane-1596"
+      ],
+      "children": [
+        "samuel-lane-1628"
+      ]
+    },
+    {
+      "id": "roger-lane-1569",
+      "name": "Roger Lane",
+      "lifespan": "abt. 1569 to 1603",
+      "birth": "abt. 1569, Hereford, Herefordshire, England",
+      "death": "bef. 30 Apr 1603, Hereford, Herefordshire, England",
+      "places": "Hereford, Herefordshire, England",
+      "generation": 15,
+      "relation": "12th Great Grandparent",
+      "branch": "jones",
+      "status": "confirmed",
+      "bio": "Roger Lane was an apothecary of Hereford, Herefordshire, England, and the father of Richard Lane (baptized August 27, 1596 at St. Peter's Church, Hereford). He died before April 30, 1603, when administration of his estate was granted in the Prerogative Court of Canterbury (Acts of Administration 1596 to 1608, p. 154) to his widow Beatrice. He is currently the earliest confirmed ancestor in the maternal tree.",
+      "sources": [
+        {
+          "title": "Prerogative Court of Canterbury Acts of Administration (1603, p. 154) & Slagle, Maryland Historical Magazine Vol. 71 No. 4 (1976)",
+          "type": "court_record",
+          "url": "https://www.wikitree.com/wiki/Lane-496",
+          "proves": "Cited for Roger Lane in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Roger Lane (Lane-496)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Lane-496",
+          "proves": "Cited for Roger Lane in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "beatrix-lane-1572"
+      ],
+      "children": [
+        "richard-lane-1596"
+      ]
+    },
+    {
+      "id": "beatrix-lane-1572",
+      "name": "Beatrix (Beatrice) Lane",
+      "lifespan": "abt. 1572 to aft. 1603",
+      "birth": "abt. 1572, Herefordshire, England",
+      "death": "aft. 30 Apr 1603, Hereford, Herefordshire, England",
+      "places": "Hereford, Herefordshire, England",
+      "generation": 15,
+      "relation": "12th Great Grandparent",
+      "branch": "jones",
+      "status": "confirmed",
+      "bio": "Beatrix (Beatrice) was the wife of Hereford apothecary Roger Lane and mother of Richard Lane (baptized August 27, 1596 at St. Peter's, Hereford). She was granted administration of Roger Lane's estate in the Prerogative Court of Canterbury in 1603.",
+      "sources": [
+        {
+          "title": "Prerogative Court of Canterbury Acts of Administration (1603, p. 154)",
+          "type": "court_record",
+          "url": "https://www.wikitree.com/wiki/Lane-496",
+          "proves": "Cited for Beatrix (Beatrice) Lane in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "roger-lane-1569"
+      ],
+      "children": [
+        "richard-lane-1596"
+      ]
+    },
+    {
+      "id": "elijah-chapman-1756",
+      "name": "Elijah Chapman",
+      "lifespan": "1756 to 1828",
+      "birth": "1756, Monmouth County, New Jersey",
+      "death": "20 Sep 1828, Daviess County, Indiana",
+      "places": "Monmouth County, New Jersey / Burlington County, New Jersey / Daviess County, Indiana",
+      "generation": 8,
+      "relation": "5th Great Grandparent",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "Elijah Chapman was born in 1756 in Monmouth County, New Jersey, and married Achsah Borden on March 27, 1783 in New Jersey (New Jersey State Archives County Marriages, FHL 802,937). He and Achsah were the parents of Mary Polly Chapman (wife of Aaron Goodwin) and migrated west to Daviess County, Indiana, where he died on September 20, 1828.",
+      "sources": [
+        {
+          "title": "New Jersey County Marriages, 1682 to 1956 (27 Mar 1783, Monmouth/Burlington NJ, NJ State Archives, FHL 802,937)",
+          "type": "marriage_index",
+          "url": "https://www.wikitree.com/wiki/Chapman-4901",
+          "proves": "Cited for Elijah Chapman in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Elijah Chapman (Chapman-4901)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Chapman-4901",
+          "proves": "Cited for Elijah Chapman in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "William and Mary College Quarterly, Appendix B: The Goodwins of Washington County, Indiana, pp. 68 to 69",
+          "type": "published_genealogy",
+          "url": "https://archive.org/download/jstor-1914646/1914646.pdf#page=2",
+          "proves": "Names Elijah and Achsah (Burden/Borden) Chapman as parents of Mary Chapman, who married Aaron Goodwin in Champaign County, Ohio in 1803."
+        },
+        {
+          "title": "WikiTree Chapman-4901: Elijah Chapman (1756 to 1828)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Chapman-4901",
+          "proves": "Documents birth 1756 Monmouth Co., NJ, death 20 Sep 1828 Daviess Co., IN, marriage 27 Mar 1783 to Achsah Borden, and children including Mary Polly Chapman."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "achsah-borden-1755"
+      ],
+      "children": [
+        "mary-chapman-goodwin-1785"
+      ]
+    },
+    {
+      "id": "achsah-borden-1755",
+      "name": "Achsah Borden",
+      "lifespan": "1755 to 1847",
+      "birth": "1755, Monmouth County, New Jersey",
+      "death": "1847, Daviess County, Indiana",
+      "places": "Monmouth County, New Jersey / Daviess County, Indiana",
+      "generation": 8,
+      "relation": "5th Great Grandparent",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "Achsah Borden was born in 1755 in Monmouth County, New Jersey, and married Elijah Chapman on March 27, 1783 in New Jersey. She was noted in early Methodist accounts (Memorials of Methodism in New Jersey and Rev. Francis Asbury's journal) and later moved with her family to Daviess County, Indiana, where she died in 1847. No primary New Jersey will or Quaker record has yet proven her parents, so a connection to colonial founder Richard Borden (1595 to 1671) remains unverified.",
+      "sources": [
+        {
+          "title": "New Jersey County Marriages, 1682 to 1956 (27 Mar 1783, NJ State Archives, FHL 802,937)",
+          "type": "marriage_index",
+          "url": "https://www.wikitree.com/wiki/Chapman-4901",
+          "proves": "Cited for Achsah Borden in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Achsah (Borden) Chapman (Borden-611)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Borden-611",
+          "proves": "Cited for Achsah Borden in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "William and Mary College Quarterly, Appendix B: The Goodwins of Washington County, Indiana, pp. 68 to 69",
+          "type": "published_genealogy",
+          "url": "https://archive.org/download/jstor-1914646/1914646.pdf#page=2",
+          "proves": "Identifies Achsah (Burden/Borden) Chapman as mother of Mary Chapman Goodwin."
+        },
+        {
+          "title": "WikiTree Borden-611: Achsah (Borden) Chapman (1755 to 1847)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Borden-611",
+          "proves": "Documents birth 1755 NJ, marriage 27 Mar 1783 to Elijah Chapman, death 1847 Daviess Co., IN, and daughter Mary Polly Chapman."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "elijah-chapman-1756"
+      ],
+      "children": [
+        "mary-chapman-goodwin-1785"
+      ]
+    },
+    {
+      "id": "joseph-leigh-1726",
+      "name": "Joseph Leigh",
+      "lifespan": "1726 to 1806",
+      "birth": "23 May 1726, Perth Amboy, Middlesex County, New Jersey",
+      "death": "7 Apr 1806, Argyle, Washington County, New York",
+      "places": "Perth Amboy, New Jersey / Hunterdon County, New Jersey / Argyle, Washington County, New York",
+      "generation": 9,
+      "relation": "6th Great Grandparent (Candidate)",
+      "branch": "gulick",
+      "status": "candidate",
+      "bio": "Joseph Leigh (1726 to 1806, brother of Ichabod Smith Leigh of Hunterdon County, NJ) is listed on WikiTree (Leigh-90 and Leigh-92) as the father of Hannah Bell Leigh (wife of Ferdinand Gulick), but those profiles cite Ancestry member trees rather than a primary will or baptism linking Hannah to Joseph. Kept strictly as candidate pending primary Hunterdon County or Loudoun County proof.",
+      "sources": [
+        {
+          "title": "WikiTree: Joseph Leigh (Leigh-92)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Leigh-92",
+          "proves": "Cited for Joseph Leigh in the deep pre 1650 research sweep."
+        },
+        {
+          "title": "WikiTree: Hannah Bell (Leigh) Gulick (Leigh-90)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Leigh-90",
+          "proves": "Cited for Joseph Leigh in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "syche-hogeland-1734"
+      ],
+      "children": [
+        "hannah-bell-leigh"
+      ]
+    },
+    {
+      "id": "syche-hogeland-1734",
+      "name": "Syche Hogeland",
+      "lifespan": "1734 to 1766",
+      "birth": "abt. 1734, Hunterdon County, New Jersey",
+      "death": "1766, Hunterdon County, New Jersey",
+      "places": "Hunterdon County, New Jersey",
+      "generation": 9,
+      "relation": "6th Great Grandparent (Candidate)",
+      "branch": "gulick",
+      "status": "candidate",
+      "bio": "Syche (Siche) Hogeland is listed on WikiTree (Leigh-90 and Hogeland-6) as the wife of Joseph Leigh and mother of Hannah Bell Leigh, based on Ancestry member trees without primary church or probate proof. Kept strictly as candidate.",
+      "sources": [
+        {
+          "title": "WikiTree: Syche (Hogeland) Leigh (Hogeland-6)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Hogeland-6",
+          "proves": "Cited for Syche Hogeland in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "joseph-leigh-1726"
+      ],
+      "children": [
+        "hannah-bell-leigh"
+      ]
+    },
+    {
+      "id": "william-john-daily-1725",
+      "name": "William John Daily",
+      "lifespan": "abt. 1725 to unknown",
+      "birth": "abt. 1725, New England (unverified)",
+      "death": "unknown",
+      "places": "Rhode Island or Vermont (unverified)",
+      "generation": 9,
+      "relation": "6th Great Grandparent (Candidate)",
+      "branch": "hancock",
+      "status": "candidate",
+      "bio": "Listed on WikiTree (Dailey-1799) as the father of Revolutionary War soldier David Dailey (1752 to 1826), but no primary Rhode Island, Connecticut, or Vermont birth or probate record is cited on the profile. Kept strictly as candidate.",
+      "sources": [
+        {
+          "title": "WikiTree: David Dailey (Dailey-1799)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Dailey-1799",
+          "proves": "Cited for William John Daily in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "fair-matteson-1730"
+      ],
+      "children": [
+        "david-dailey"
+      ]
+    },
+    {
+      "id": "fair-matteson-1730",
+      "name": "Fair Matteson",
+      "lifespan": "abt. 1730 to unknown",
+      "birth": "abt. 1730, New England (unverified)",
+      "death": "unknown",
+      "places": "Rhode Island or Vermont (unverified)",
+      "generation": 9,
+      "relation": "6th Great Grandparent (Candidate)",
+      "branch": "hancock",
+      "status": "candidate",
+      "bio": "Listed on WikiTree (Dailey-1799) as the mother of David Dailey (1752 to 1826) without primary vital or probate documentation. Kept strictly as candidate.",
+      "sources": [
+        {
+          "title": "WikiTree: David Dailey (Dailey-1799)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Dailey-1799",
+          "proves": "Cited for Fair Matteson in the deep pre 1650 research sweep."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "william-john-daily-1725"
+      ],
+      "children": [
+        "david-dailey"
+      ]
+    },
+    {
+      "id": "william-glenn-horrall-1757",
+      "name": "William Glenn Horrall Jr.",
+      "lifespan": "1757 to 1842",
+      "birth": "1757, Albemarle County, Virginia",
+      "death": "1842, Washington, Daviess County, Indiana",
+      "places": "Albemarle County, Virginia / Washington, Daviess County, Indiana",
+      "generation": 8,
+      "relation": "6th Great Grandparent",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "William Glenn Horrall Jr. was born on December 20, 1757 in Albemarle County, Virginia, and served as a Private in Virginia units throughout the Revolutionary War from 1776 to 1781, receiving federal pension S17472 and signing the 1779 Amherst County religious freedom petition. Around 1780 he married Priscilla Calvert Houghton, moved to Union District, South Carolina in 1784, and migrated in 1809 to present day Daviess County, Indiana, where he helped found Bethel Methodist Church in 1815. He died on February 15, 1842 and is buried at Old Bethel Cemetery in Washington, Indiana with a dedicated SAR marker.",
+      "sources": [
+        {
+          "title": "SAR Patriot Record P-185027: William HARRELL/HORRALL Jr.",
+          "type": "lineage_society_record",
+          "url": "https://sarpatriots.sar.org/patriot/display/185027",
+          "proves": "Confirms Revolutionary War Private service in VA (1776 to 1781), Pension S17472, 1779 Amherst Co. petition, spouse Priscilla Calvert Houghton, and Old Bethel Cemetery burial in Daviess Co., IN."
+        },
+        {
+          "title": "Find a Grave #33593225: William Horrall Jr. (1757 to 1842)",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/33593225/william_glenn-horrall",
+          "proves": "Confirms birth 20 Dec 1757, death 15 Feb 1842, Old Bethel Cemetery burial, marriage to Priscilla Calvert Houghton, and son William B. Horrall (b. 14 Nov 1793 Union District, SC)."
+        },
+        {
+          "title": "WikiTree Horrall-15: William Glenn Horrall Sr (1757 to 1842)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Horrall-15",
+          "proves": "Links William Glenn Horrall (1757 to 1842) as father of William Buckey Horrall Jr. (1793 to 1866)."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "priscilla-calvert-houghton-1757"
+      ],
+      "children": [
+        "william-buckey-horrall-jr-1793"
+      ],
+      "isPatriot": true,
+      "patriotNote": "Rev War Patriot (Virginia Private 1776 to 1781, Pension S17472, SAR P-185027)",
+      "highlightTag": "Rev War Patriot"
+    },
+    {
+      "id": "priscilla-calvert-houghton-1757",
+      "name": "Priscilla Calvert Houghton",
+      "lifespan": "1757 to 1823",
+      "birth": "1757, Maryland or Albemarle County, Virginia",
+      "death": "1823, Daviess County, Indiana",
+      "places": "Maryland or Albemarle County, Virginia / Daviess County, Indiana",
+      "generation": 8,
+      "relation": "6th Great Grandparent",
+      "branch": "hancock",
+      "status": "confirmed",
+      "bio": "Priscilla Calvert Houghton was born on December 20, 1757, the daughter of William Houghton and Cecelia Calvert. Around 1780 she married Revolutionary War soldier William Glenn Horrall Jr. in Amherst County, Virginia, and raised ten children with him across Virginia, Union District, South Carolina, and Daviess County, Indiana. She died on October 19, 1823 and is buried in Old Bethel Cemetery in Washington, Indiana.",
+      "sources": [
+        {
+          "title": "Find a Grave #33766270: Priscilla Calvert Houghton Horrall (1757 to 1823)",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/33766270/priscilla_calvert-horrall",
+          "proves": "Confirms birth 20 Dec 1757, death 19 Oct 1823, Old Bethel Cemetery burial, parents William Houghton and Cecelia Calvert, husband William Horrall Jr., and son William Horrall (b. 14 Nov 1793)."
+        },
+        {
+          "title": "WikiTree Houghton-577: Priscilla Calvert (Houghton) Horrall",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Houghton-577",
+          "proves": "Traces Priscilla through William Houghton and Cecelia Calvert to Thomas Harlan Calvert (1705 to 1760) and Sarah Williamson (1717 to 1789)."
+        }
+      ],
+      "parents": [
+        "william-houghton-1731",
+        "cecelia-calvert-1735"
+      ],
+      "spouses": [
+        "william-glenn-horrall-1757"
+      ],
+      "children": [
+        "william-buckey-horrall-jr-1793"
+      ]
+    },
+    {
+      "id": "elias-stone-1768",
+      "name": "Elias Stone",
+      "lifespan": "abt. 1768 to 1824",
+      "birth": "abt. 1768, Fauquier County, Virginia",
+      "death": "1824, Indiana or South Carolina",
+      "places": "Fauquier County, Virginia / Indiana or South Carolina",
+      "generation": 8,
+      "relation": "6th Great Grandparent",
+      "branch": "hancock",
+      "status": "probable",
+      "bio": "Elias Stone was born about 1768 in Fauquier County, Virginia, the son of John Stone and Mildredge Corder. He married Elizabeth Fowler and lived in Laurens County, South Carolina, where his daughter Margaret Peggy Stone was born in November 1795.",
+      "sources": [
+        {
+          "title": "WikiTree Stone-12375: Margaret (Stone) Horrall (1795 to 1881)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Stone-12375",
+          "proves": "Lists Elias Stone and Elizabeth Fowler as parents of Margaret Peggy Stone (b. 5 Nov 1795 Laurens, SC, d. 30 Sep 1881 Daviess Co., IN, m. William Buckey Horrall Jr. 11 May 1815 Knox Co., IN)."
+        }
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "margaret-stone-horrall-1793"
+      ]
+    },
+    {
+      "id": "elizabeth-fowler-1772",
+      "name": "Elizabeth Fowler",
+      "lifespan": "abt. 1772 to bef. 1840",
+      "birth": "abt. 1772, Laurens County, South Carolina",
+      "death": "bef. 1840",
+      "places": "Laurens County, South Carolina",
+      "generation": 8,
+      "relation": "6th Great Grandparent",
+      "branch": "hancock",
+      "status": "probable",
+      "bio": "Elizabeth Fowler was born about 1772 in Laurens County, South Carolina, and married Elias Stone. She was the mother of Margaret Peggy Stone, who married William Buckey Horrall Jr. in Knox County, Indiana in May 1815.",
+      "sources": [
+        {
+          "title": "WikiTree Stone-12375: Margaret (Stone) Horrall (1795 to 1881)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Stone-12375",
+          "proves": "Identifies Elizabeth Fowler as mother of Margaret Stone Horrall."
+        }
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "margaret-stone-horrall-1793"
+      ]
+    },
+    {
+      "id": "lemuel-barber-1763",
+      "name": "Lemuel Barber",
+      "lifespan": "abt. 1763 to 1816",
+      "birth": "abt. 1763, New York Colony",
+      "death": "1816, Mason County, Kentucky",
+      "places": "New York Colony / Mason County, Kentucky",
+      "generation": 8,
+      "relation": "6th Great Grandparent",
+      "branch": "hancock",
+      "status": "probable",
+      "bio": "Lemuel Barber was born about 1763 in New York Colony and married Judith Barnes about 1786 in Granville, Washington County, New York. After Judith died in Ticonderoga, New York in 1808, he moved west to Mason County, Kentucky, where he died in 1816. His sons Allen Barber and Adin Barber became the progenitors of the Daviess County, Indiana Barber family.",
+      "sources": [
+        {
+          "title": "WikiTree Barber-14321: Lemuel Barber (abt. 1763 to 1816)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Barber-14321",
+          "proves": "Documents Lemuel Barber of Granville and Ticonderoga, NY and Mason Co., KY, wife Judith Barnes (FG #132029269), and son Allen Barber."
+        },
+        {
+          "title": "WikiTree Barber-5189: Allen Barber (1790 to 1865) citing Daviess County Will Book 1 p. 88",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Barber-5189",
+          "proves": "Identifies Allen Barber (b. 11 Nov 1790 NY, d. 10 Jan 1865 Daviess Co., IN, m. Rachel Hughbanks 3 Jan 1822 Fleming Co., KY) as son of Lemuel Barber and Judith Barnes and father of Samuel Barber."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "judith-barnes-1763"
+      ],
+      "children": [
+        "allan-barber-1790"
+      ]
+    },
+    {
+      "id": "judith-barnes-1763",
+      "name": "Judith Barnes",
+      "lifespan": "1763 to 1808",
+      "birth": "1763, New York or New England",
+      "death": "1808, Ticonderoga, Essex County, New York",
+      "places": "New York or New England / Ticonderoga, Essex County, New York",
+      "generation": 8,
+      "relation": "6th Great Grandparent",
+      "branch": "hancock",
+      "status": "probable",
+      "bio": "Judith Barnes was born in 1763 and married Lemuel Barber about 1786 in Granville, Washington County, New York. She was the mother of Allen Barber and died on March 1, 1808 in Ticonderoga, Essex County, New York, where she is buried at Streetroad Cemetery.",
+      "sources": [
+        {
+          "title": "Find a Grave #132029269: Judith Barber (1763 to 1 Mar 1808, Streetroad Cemetery, Ticonderoga, NY)",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/132029269/judith-barber",
+          "proves": "Confirms death 1 Mar 1808 in Ticonderoga, NY as wife of Lemuel Barber."
+        },
+        {
+          "title": "WikiTree Barber-5189: Allen Barber (1790 to 1865)",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Barber-5189",
+          "proves": "Names Judith Barnes as mother of Allen Barber."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "lemuel-barber-1763"
+      ],
+      "children": [
+        "allan-barber-1790"
+      ]
+    },
+    {
+      "id": "william-houghton-1731",
+      "name": "William Houghton",
+      "lifespan": "1731 to abt. 1757",
+      "birth": "1731, Maryland",
+      "death": "abt. 1757, Maryland",
+      "places": "Maryland",
+      "generation": 9,
+      "relation": "7th Great Grandparent",
+      "branch": "hancock",
+      "status": "probable",
+      "bio": "William Houghton was born in 1731 in Maryland and married Cecelia Calvert. He was the father of Priscilla Calvert Houghton, who married Revolutionary War veteran William Glenn Horrall Jr.",
+      "sources": [
+        {
+          "title": "Find a Grave #33766270: Priscilla Calvert Houghton Horrall",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/33766270/priscilla_calvert-horrall",
+          "proves": "Names William Houghton and Cecelia Calvert as parents of Priscilla Calvert Houghton."
+        }
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "priscilla-calvert-houghton-1757"
+      ]
+    },
+    {
+      "id": "cecelia-calvert-1735",
+      "name": "Cecelia Calvert",
+      "lifespan": "1735 to 1823",
+      "birth": "1735, Baltimore, Maryland",
+      "death": "1823, Maryland or Virginia",
+      "places": "Baltimore, Maryland / Maryland or Virginia",
+      "generation": 9,
+      "relation": "7th Great Grandparent",
+      "branch": "hancock",
+      "status": "probable",
+      "bio": "Cecelia Calvert was born in 1735 in Baltimore, Maryland, the daughter of Thomas Harlan Calvert and Sarah Williamson. She married William Houghton and was the mother of Priscilla Calvert Houghton.",
+      "sources": [
+        {
+          "title": "WikiTree Houghton-577: Priscilla Calvert (Houghton) Horrall",
+          "type": "compiled_tree",
+          "url": "https://www.wikitree.com/wiki/Houghton-577",
+          "proves": "Links Cecelia Calvert to parents Thomas Harlan Calvert (1705 to 1760) and Sarah Williamson (1717 to 1789), and daughter Priscilla Calvert Houghton."
+        }
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "priscilla-calvert-houghton-1757"
+      ]
+    },
+    {
+      "id": "levi-p-davis-1776",
+      "name": "Levi P. Davis",
+      "lifespan": "Born abt. 1776",
+      "birth": "abt. 1776",
+      "death": "Kentucky or Indiana",
+      "places": "Kentucky or Indiana",
+      "generation": 7,
+      "relation": "5th Great Grandparent",
+      "branch": "hancock",
+      "status": "probable",
+      "bio": "Levi P. Davis married Ellender Ellen Miller and lived in Maysville, Mason County, Kentucky, where their daughter Drucilla Davis was born on November 25, 1804 before marrying Benjamin Goodwin in Daviess County, Indiana in 1824.",
+      "sources": [
+        {
+          "title": "FamilySearch Ancestors 97TX-X4G: Drucilla Davis (1804 to 1875)",
+          "type": "compiled_tree",
+          "url": "https://ancestors.familysearch.org/en/97TX-X4G/drucilla-davis-1804-1875",
+          "proves": "Names Levi P. Davis and Ellender Ellen Miller as parents of Drucilla Davis (b. 25 Nov 1804 Maysville, Mason Co., KY)."
+        }
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "drucilla-davis-1804"
+      ]
+    },
+    {
+      "id": "ellender-miller-davis-1776",
+      "name": "Ellender Ellen Miller",
+      "lifespan": "Born abt. 1776",
+      "birth": "abt. 1776",
+      "death": "Kentucky or Indiana",
+      "places": "Kentucky or Indiana",
+      "generation": 7,
+      "relation": "5th Great Grandparent",
+      "branch": "hancock",
+      "status": "probable",
+      "bio": "Ellender Ellen Miller married Levi P. Davis and was the mother of Drucilla Davis, born in Maysville, Mason County, Kentucky on November 25, 1804.",
+      "sources": [
+        {
+          "title": "FamilySearch Ancestors 97TX-X4G: Drucilla Davis (1804 to 1875)",
+          "type": "compiled_tree",
+          "url": "https://ancestors.familysearch.org/en/97TX-X4G/drucilla-davis-1804-1875",
+          "proves": "Identifies Ellender Ellen Miller as mother of Drucilla Davis."
+        }
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "drucilla-davis-1804"
+      ]
     }
   ],
   "notes": [
-    "Nellie Belle Miller to Samuel E. Miller and Martha J. Miller is probable. The 1880 Kansas census page n330 lists Anna L. (7), Francis E. (5), and Mary J. (3) and does not visibly show Nellie."
+    "Nellie Belle Miller's parents, Samuel E. Miller and Martha Jane Walker, are now confirmed by Nellie Belle Gulick's 1959 Washington death certificate and the 1880 Kansas census continuation of dwelling 161.",
+    "Grandma Myrna's maiden surname is Varela. The September 2022 West Side Newspaper profile misprinted it as Vega.",
+    "Open slots: the parents of CWO Hector Miguel Varela (generation 4) and the parents of Juan B. Castro and Providencia Mercado de Castro (generation 5).",
+    "Deep research stop points: Primary trail stops at the 19 Dec 1643 Amsterdam marriage register (No. 460, fol. 158) recording Heyndrick Heyndrix of Nes, Ameland (widower of Jude Lubben) marrying Geertie Jochems of Meldorf (widow of Pieter Janszoon). Patronymics indicate fathers named Hendrick (Ameland) and Jochem Willekens (Meldorf), with no further primary European records confirmed. Primary trail stops at his 20 Oct 1758 birth in Heidelberg, Germany, 1776 enlistment in the 9th NC Regiment (1832 pension), and 1838 burial in Skaggs Cemetery, Union County, TN. The 1767 Philadelphia naturalization (PA Archives ser. 2 vol. 2 p. 468) belongs to an adult Martin Miller rather than a 9-year-old boy and cannot be assigned as his father without a Heidelberg baptismal or passenger link. Primary 27 Mar 1783 NJ marriage record confirms Elijah Chapman and Achsah Borden, but no primary Monmouth/Burlington County will or Quaker record yet proves her father; connection to Richard Borden (1595 to 1671) is NOT claimed."
   ]
 }

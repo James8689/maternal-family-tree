@@ -6,7 +6,7 @@ export type FamilyBranch =
   | 'hancock'
   | 'jones'
   | 'miller'
-  | 'vega'
+  | 'varela'
 
 export interface SourceLink {
   title: string

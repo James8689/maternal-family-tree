@@ -7,7 +7,7 @@ export function NotesPanel() {
       <section>
         <h3>Dinner questions</h3>
         <p className="panel-lead">
-          These are the fastest ways to unlock Grandma Myrna Vega&apos;s Puerto Rico side and round
+          These are the fastest ways to unlock Grandma Myrna Varela&apos;s Puerto Rico side and round
           out the living family story.
         </p>
         {familyData.dinner_questions.map((item) => (

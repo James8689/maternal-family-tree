@@ -2,14 +2,19 @@ import { familyGraph } from './family'
 import { generationHeader } from './text'
 import type { LayoutEdge, LayoutNode, TreeLayout, TreePerson } from '../types'
 
-export const CARD_W = 172
-export const CARD_H = 82
+export const CARD_W = 196
+export const CARD_H = 88
 export const COL_GAP = 96
 export const ROW_GAP = 20
 export const COL_STEP = CARD_W + COL_GAP
 export const ROW_STEP = CARD_H + ROW_GAP
 export const PAD_X = 48
 export const PAD_Y = 72
+
+export const MAX_TREE_DEPTH = Math.max(
+  0,
+  ...[...familyGraph.people.values()].map((person) => person.depth),
+)
 
 function personOf(id: string): TreePerson {
   const person = familyGraph.people.get(id)
@@ -19,13 +24,36 @@ function personOf(id: string): TreePerson {
   return person
 }
 
-function collateralIds(id: string): string[] {
-  if (id === 'myrna-vega') {
-    return ['hector-vega', 'victor-vega', 'ramon-vega'].filter((cid) =>
-      familyGraph.people.has(cid),
-    )
+function siblingIds(id: string): string[] {
+  const person = familyGraph.people.get(id)
+  if (!person) return []
+
+  const ordered: string[] = []
+  const seen = new Set<string>([id])
+  const parentIds = [person.fatherId, person.motherId].filter(
+    (value): value is string => Boolean(value),
+  )
+
+  for (const parentId of parentIds) {
+    const parent = familyGraph.people.get(parentId)
+    for (const childId of parent?.children ?? []) {
+      if (seen.has(childId) || !familyGraph.people.has(childId)) continue
+      seen.add(childId)
+      ordered.push(childId)
+    }
   }
-  return []
+
+  for (const other of familyGraph.people.values()) {
+    if (seen.has(other.id)) continue
+    const sharesParent = parentIds.some(
+      (parentId) => other.fatherId === parentId || other.motherId === parentId,
+    )
+    if (!sharesParent) continue
+    seen.add(other.id)
+    ordered.push(other.id)
+  }
+
+  return ordered
 }
 
 function extraSpouseIds(id: string): string[] {
@@ -41,20 +69,112 @@ function extraSpouseIds(id: string): string[] {
   })
 }
 
-export function buildTreeLayout(maxDepth = 12): TreeLayout {
+function columnX(depth: number): number {
+  return PAD_X + depth * COL_STEP
+}
+
+export function buildTreeLayout(maxDepth = MAX_TREE_DEPTH): TreeLayout {
   const nodes: LayoutNode[] = []
   const edges: LayoutEdge[] = []
   const placed = new Set<string>()
+  const nodeById = new Map<string, LayoutNode>()
+
+  const addNode = (id: string, depth: number, y: number): LayoutNode => {
+    const node: LayoutNode = {
+      id,
+      x: columnX(depth),
+      y,
+      width: CARD_W,
+      height: CARD_H,
+      depth,
+    }
+    nodes.push(node)
+    nodeById.set(id, node)
+    placed.add(id)
+    return node
+  }
+
+  const overlapsColumn = (depth: number, y: number, ignoreId?: string): boolean => {
+    const candidate: LayoutNode = {
+      id: ignoreId ?? '',
+      x: columnX(depth),
+      y,
+      width: CARD_W,
+      height: CARD_H,
+      depth,
+    }
+    return nodes.some(
+      (node) => node.id !== ignoreId && node.depth === depth && boxesOverlap(candidate, node, 8),
+    )
+  }
+
+  const nextFreeY = (depth: number, desiredY: number): number => {
+    let y = desiredY
+    let guard = 0
+    while (overlapsColumn(depth, y) && guard < 400) {
+      const blockers = nodes.filter(
+        (node) =>
+          node.depth === depth &&
+          boxesOverlap(
+            {
+              id: '',
+              x: columnX(depth),
+              y,
+              width: CARD_W,
+              height: CARD_H,
+              depth,
+            },
+            node,
+            8,
+          ),
+      )
+      const lowest = blockers.reduce(
+        (max, node) => Math.max(max, node.y + node.height + ROW_GAP),
+        y + ROW_STEP,
+      )
+      y = lowest
+      guard += 1
+    }
+    return y
+  }
+
+  const addParentEdges = (childId: string, depth: number, kind: LayoutEdge['kind']) => {
+    if (depth >= maxDepth) return
+    const person = personOf(childId)
+    if (person.fatherId && placed.has(person.fatherId)) {
+      edges.push({
+        id: `parent:${childId}:${person.fatherId}`,
+        fromId: childId,
+        toId: person.fatherId,
+        kind,
+        branch: personOf(person.fatherId).branch,
+      })
+    }
+    if (person.motherId && placed.has(person.motherId)) {
+      edges.push({
+        id: `parent:${childId}:${person.motherId}`,
+        fromId: childId,
+        toId: person.motherId,
+        kind,
+        branch: personOf(person.motherId).branch,
+      })
+    }
+  }
 
   const place = (
     id: string,
     depth: number,
     top: number,
-    maxDepth: number,
+    depthLimit: number,
   ): { center: number; height: number } => {
+    const existing = nodeById.get(id)
+    if (existing) {
+      return { center: existing.y + existing.height / 2, height: 0 }
+    }
+
     const person = personOf(id)
     const parentIds =
-      depth >= maxDepth
+      depth >= depthLimit
         ? []
         : [person.fatherId, person.motherId].filter(
             (value): value is string => Boolean(value),
@@ -65,22 +185,15 @@ export function buildTreeLayout(maxDepth = 12): TreeLayout {
 
     if (parentIds.length) {
       for (const parentId of parentIds) {
-        const subtree = place(parentId, depth + 1, cursor, maxDepth)
+        const subtree = place(parentId, depth + 1, cursor, depthLimit)
         parentCenters.push(subtree.center)
-        cursor += subtree.height
+        cursor += Math.max(subtree.height, ROW_STEP)
 
         for (const spouseId of extraSpouseIds(parentId)) {
           if (placed.has(spouseId)) continue
           const spouse = personOf(spouseId)
-          nodes.push({
-            id: spouseId,
-            x: PAD_X + (depth + 1) * COL_STEP,
-            y: PAD_Y + cursor,
-            width: CARD_W,
-            height: CARD_H,
-            depth: depth + 1,
-          })
-          placed.add(spouseId)
+          const spouseY = nextFreeY(depth + 1, PAD_Y + cursor)
+          addNode(spouseId, depth + 1, spouseY)
           edges.push({
             id: `spouse:${parentId}:${spouseId}`,
             fromId: parentId,
@@ -88,95 +201,69 @@ export function buildTreeLayout(maxDepth = 12): TreeLayout {
             kind: 'spouse',
             branch: spouse.branch,
           })
-          cursor += ROW_STEP
+          cursor = spouseY - PAD_Y + ROW_STEP
         }
       }
     }
 
-    const height = Math.max(cursor - top, ROW_STEP)
-    const center =
+    const parentHeight = Math.max(cursor - top, ROW_STEP)
+    const desiredCenter =
       parentCenters.length === 2
         ? (parentCenters[0] + parentCenters[1]) / 2
         : parentCenters.length === 1
           ? parentCenters[0]
           : top + CARD_H / 2
 
-    if (!placed.has(id)) {
-      nodes.push({
-        id,
-        x: PAD_X + depth * COL_STEP,
-        y: PAD_Y + center - CARD_H / 2,
-        width: CARD_W,
-        height: CARD_H,
-        depth,
-      })
-      placed.add(id)
-    }
+    const selfY = nextFreeY(depth, PAD_Y + desiredCenter - CARD_H / 2)
+    const self = addNode(id, depth, selfY)
+    const center = self.y + self.height / 2
+    addParentEdges(id, depth, 'parent')
 
-    if (person.fatherId && depth < maxDepth) {
-      edges.push({
-        id: `parent:${id}:${person.fatherId}`,
-        fromId: id,
-        toId: person.fatherId,
-        kind: 'parent',
-        branch: personOf(person.fatherId).branch,
-      })
-    }
-    if (person.motherId && depth < maxDepth) {
-      edges.push({
-        id: `parent:${id}:${person.motherId}`,
-        fromId: id,
-        toId: person.motherId,
-        kind: 'parent',
-        branch: personOf(person.motherId).branch,
-      })
-    }
-
-    const collaterals = collateralIds(id)
-    let extra = 0
+    let blockBottom = Math.max(top + parentHeight, self.y + self.height - PAD_Y)
+    const collaterals = siblingIds(id)
     if (collaterals.length) {
-      let siblingTop = PAD_Y + center + CARD_H / 2 + ROW_GAP
+      let siblingTop = self.y + self.height + ROW_GAP
       for (const siblingId of collaterals) {
         if (placed.has(siblingId)) continue
-        const sibling = personOf(siblingId)
-        nodes.push({
-          id: siblingId,
-          x: PAD_X + depth * COL_STEP,
-          y: siblingTop,
-          width: CARD_W,
-          height: CARD_H,
-          depth,
-        })
-        placed.add(siblingId)
-        if (sibling.fatherId && depth < maxDepth) {
-          edges.push({
-            id: `parent:${siblingId}:${sibling.fatherId}`,
-            fromId: siblingId,
-            toId: sibling.fatherId,
-            kind: 'sibling',
-            branch: sibling.branch,
-          })
-        }
-        if (sibling.motherId && depth < maxDepth) {
-          edges.push({
-            id: `parent:${siblingId}:${sibling.motherId}`,
-            fromId: siblingId,
-            toId: sibling.motherId,
-            kind: 'sibling',
-            branch: sibling.branch,
-          })
-        }
-        siblingTop += ROW_STEP
-        extra += ROW_STEP
+        const siblingDepth = depth
+        const siblingY = nextFreeY(siblingDepth, siblingTop)
+        addNode(siblingId, siblingDepth, siblingY)
+        addParentEdges(siblingId, siblingDepth, 'sibling')
+        siblingTop = siblingY + ROW_STEP
+        blockBottom = Math.max(blockBottom, siblingY + CARD_H - PAD_Y)
       }
     }
 
-    return { center, height: height + extra }
+    return { center, height: Math.max(blockBottom - top, ROW_STEP) }
   }
 
   place('james', 0, 0, maxDepth)
   if (!placed.has('jenny')) {
     place('jenny', 1, 0, maxDepth)
+  }
+
+  const leftovers = [...familyGraph.people.values()]
+    .filter((person) => !placed.has(person.id) && person.depth <= maxDepth)
+    .sort((a, b) => a.depth - b.depth || a.name.localeCompare(b.name))
+
+  for (const person of leftovers) {
+    const depth = person.depth
+    const columnNodes = nodes.filter((node) => node.depth === depth)
+    const desiredY = columnNodes.length
+      ? Math.max(...columnNodes.map((node) => node.y + node.height)) + ROW_GAP
+      : PAD_Y
+    addNode(person.id, depth, nextFreeY(depth, desiredY))
+    addParentEdges(person.id, depth, person.depth === 0 ? 'parent' : 'sibling')
+    for (const spouseId of person.spouses) {
+      if (!placed.has(spouseId)) continue
+      edges.push({
+        id: `spouse:${person.id}:${spouseId}`,
+        fromId: person.id,
+        toId: spouseId,
+        kind: 'spouse',
+        branch: person.branch,
+      })
+    }
   }
 
   const maxX = nodes.reduce((max, node) => Math.max(max, node.x + node.width), 0)
@@ -185,7 +272,7 @@ export function buildTreeLayout(maxDepth = 12): TreeLayout {
 
   const columns = Array.from({ length: deepest + 1 }, (_, depth) => ({
     depth,
-    x: PAD_X + depth * COL_STEP,
+    x: columnX(depth),
     label: generationHeader(depth),
   }))
 
@@ -198,7 +285,7 @@ export function buildTreeLayout(maxDepth = 12): TreeLayout {
   }
 }
 
-export const treeLayout = buildTreeLayout(12)
+export const treeLayout = buildTreeLayout(MAX_TREE_DEPTH)
 export const nearTreeLayout = buildTreeLayout(4)
 
 export function nodeMap(layout: TreeLayout = treeLayout): Map<string, LayoutNode> {

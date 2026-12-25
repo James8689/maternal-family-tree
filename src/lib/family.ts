@@ -340,7 +340,11 @@ export interface AhnentafelSlot {
   child: TreePerson | null
 }
 
-export function buildAhnentafel(maxGeneration = 12): AhnentafelSlot[] {
+export function maxFamilyDepth(): number {
+  return Math.max(0, ...[...familyGraph.people.values()].map((person) => person.depth))
+}
+
+export function buildAhnentafel(maxGeneration = 15): AhnentafelSlot[] {
   const slots: AhnentafelSlot[] = []
   const byNumber = new Map<number, TreePerson>()
   const jenny = familyGraph.people.get('jenny')
@@ -369,7 +373,7 @@ export function buildAhnentafel(maxGeneration = 12): AhnentafelSlot[] {
   return slots
 }
 
-export const ahnentafel = buildAhnentafel(12)
+export const ahnentafel = buildAhnentafel(6)
 
 export function documentedPeople(): TreePerson[] {
   return peopleRecords

@@ -11,6 +11,7 @@ import { ZoomControls } from './components/ZoomControls'
 import { usePanZoom } from './hooks/usePanZoom'
 import {
   boundsForDepths,
+  MAX_TREE_DEPTH,
   nearTreeLayout,
   nodeMap,
   treeLayout,
@@ -19,6 +20,7 @@ import {
   cameraForNode,
   fitBox,
   homeCamera,
+  MIN_SCALE,
   zoomAt,
 } from './lib/camera'
 import { familyGraph } from './lib/family'
@@ -61,6 +63,7 @@ export default function App() {
         size.h,
         Math.min(scale, 1.15),
         mobile ? -size.h * 0.28 : 0,
+        mobile ? 0 : -220,
       )
       animateRef.current?.(target)
     },
@@ -127,6 +130,7 @@ export default function App() {
         size.h,
         mobile ? 0.92 : 0.9,
         mobile && selectedId ? -size.h * 0.28 : 0,
+        mobile ? 0 : selectedId ? -220 : 0,
       ),
     )
   }, [expanded, selectedId, size.h, size.w])
@@ -140,14 +144,14 @@ export default function App() {
 
   const goFit = () => {
     setExpanded(true)
-    const box = boundsForDepths(0, 12, treeLayout)
+    const box = boundsForDepths(0, MAX_TREE_DEPTH, treeLayout)
     pan.animateTo(
       fitBox(
         box,
         size.w,
         size.h,
         { top: headerH + 36, right: 24, bottom: 88, left: 24 },
-        0.22,
+        MIN_SCALE,
         1,
       ),
     )

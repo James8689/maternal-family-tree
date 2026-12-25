@@ -18,7 +18,7 @@
   --branch-hancock: #3f6b5a;
   --branch-jones: #4a5f8a;
   --branch-miller: #7a4e6d;
-  --branch-vega: #c46b3a;
+  --branch-varela: #c46b3a;
   color: var(--ink);
   font-family: Outfit, "Avenir Next", sans-serif;
   background: var(--bg);
@@ -107,7 +107,7 @@ button {
 .tree-edge.branch-hancock { stroke: var(--branch-hancock); }
 .tree-edge.branch-jones { stroke: var(--branch-jones); }
 .tree-edge.branch-miller { stroke: var(--branch-miller); }
-.tree-edge.branch-vega { stroke: var(--branch-vega); }
+.tree-edge.branch-varela { stroke: var(--branch-varela); }
 
 .generation-rail {
   position: absolute;
@@ -164,7 +164,7 @@ button {
 .person-card.branch-hancock .person-card-accent { background: var(--branch-hancock); }
 .person-card.branch-jones .person-card-accent { background: var(--branch-jones); }
 .person-card.branch-miller .person-card-accent { background: var(--branch-miller); }
-.person-card.branch-vega .person-card-accent { background: var(--branch-vega); }
+.person-card.branch-varela .person-card-accent { background: var(--branch-varela); }
 .person-card.branch-core .person-card-accent { background: var(--branch-core); }
 
 .person-card-body {
@@ -178,13 +178,15 @@ button {
 
 .person-card-name {
   font-family: Fraunces, "Iowan Old Style", serif;
-  font-size: 14.5px;
+  font-size: 13.5px;
   font-weight: 600;
   line-height: 1.15;
   display: -webkit-box;
   -webkit-line-clamp: 2;
+  line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .person-card-meta {

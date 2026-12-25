@@ -1,5 +1,5 @@
-import { ahnentafel, familyGraph } from '../lib/family'
-import { generationTitle } from '../lib/text'
+import { ahnentafel, familyData, familyGraph, maxFamilyDepth } from '../lib/family'
+import { branchLabel, generationTitle } from '../lib/text'
 
 interface ScopePanelProps {
   onJump: (id: string) => void
@@ -12,7 +12,12 @@ export function ScopePanel({ onJump }: ScopePanelProps) {
     return { generation, slots, filled: filled.length, total: slots.length }
   })
 
-  const deeper = [7, 8, 9, 10, 11, 12].map((generation) => {
+  const maxGeneration = Math.max(
+    maxFamilyDepth(),
+    familyData.summary.generations ? familyData.summary.generations - 1 : 0,
+  )
+  const deeper = Array.from({ length: Math.max(0, maxGeneration - 6) }, (_, index) => {
+    const generation = index + 7
     const people = [...familyGraph.people.values()].filter(
       (person) => !person.isPlaceholder && person.depth === generation,
     )
@@ -63,7 +68,7 @@ export function ScopePanel({ onJump }: ScopePanelProps) {
         )
       })}
       <section className="deeper-chains">
-        <h3>Deeper proven chains, generations 7 to 12</h3>
+        <h3>Deeper proven chains, generations 7 to {maxGeneration}</h3>
         {deeper.map((row) => (
           <div key={row.generation} className="deeper-row">
             <header>
@@ -80,7 +85,7 @@ export function ScopePanel({ onJump }: ScopePanelProps) {
                   className="slot-chip"
                   onClick={() => onJump(person.id)}
                 >
-                  <span>{person.branch}</span>
+                  <span>{branchLabel(person.branch)}</span>
                   <strong>{person.name}</strong>
                 </button>
               ))}

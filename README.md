@@ -1,6 +1,6 @@
 # Friedman & Solberg family tree
 
-Mobile-first interactive pedigree centered on James Friedman, with Dad's side expanding left for 6 confirmed generations and Mom's side expanding right through Jenny Solberg's documented maternal line.
+Mobile-first interactive pedigree centered on James Friedman, with Dad's side expanding left for 7 confirmed generations and Mom's side expanding right through Jenny Solberg's documented maternal line.
 
 The tree opens full screen, pans and zooms with touch or mouse, and reads every relative from a single JSON file.
 

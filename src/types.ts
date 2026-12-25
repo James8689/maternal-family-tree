@@ -11,6 +11,8 @@ export type FamilyBranch =
   | 'walden'
   | 'grieco'
   | 'sidgmor'
+  | 'bowman'
+  | 'regan'
 
 export type FamilySide = 'center' | 'maternal' | 'paternal'
 

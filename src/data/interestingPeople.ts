@@ -36,6 +36,16 @@ export const interestingPeople: InterestingPerson[] = [
     hook: 'Annie Regan Sidgmor was the matriarch of the Suffern, New York Sidgmor family. Born about 1844, she lived to age 96 and died in Suffern in 1941.',
   },
   {
+    id: 'martin-regan',
+    category: 'paternal',
+    hook: 'Martin Regan and Bridget Fogarty were Irish Famine era immigrants from County Galway, Ireland, to Suffern, New York. Their daughter Bessie Regan left Suffern at age 16 in 1863 and sailed via the Isthmus of Panama to San Francisco.',
+  },
+  {
+    id: 'william-wesley-bowman-jr',
+    category: 'paternal',
+    hook: 'William Wesley Bowman Jr. and Ella S. Scales were a Suffern Erie Railroad machinist and bookkeeper family at 16 Antrim Ave. After the 1918 flu pandemic took their daughter Mildred, they helped raise her orphaned infant son.',
+  },
+  {
     id: 'anthonis-jansen-van-salee-1607',
     category: 'founders',
     hook: 'Known in early New Amsterdam records as Anthony the Turk, he arrived in 1630 and became one of the earliest and wealthiest landholders in Gravesend and Brooklyn, with a 200 acre patent across from Coney Island.',

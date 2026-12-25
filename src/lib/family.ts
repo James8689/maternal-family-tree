@@ -30,6 +30,9 @@ const FEMALE_HINTS = [
   'helen',
   'gladys',
   'annie',
+  'elizabeth',
+  'ella',
+  'bridget',
   'carley',
   'ellen',
   'eleanor',
@@ -210,7 +213,7 @@ function makePlaceholder(
   }
 }
 
-const PATERNAL_BRANCHES = new Set(['friedman', 'walden', 'grieco', 'sidgmor'])
+const PATERNAL_BRANCHES = new Set(['friedman', 'walden', 'grieco', 'sidgmor', 'bowman', 'regan'])
 
 export function sideForPerson(person: Pick<PersonRecord, 'id' | 'branch'>): FamilySide {
   if (person.id === 'james' || person.id === 'clayton-friedman') return 'center'

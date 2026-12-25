@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { InterestingPanel } from './components/InterestingPanel'
 import { NotesPanel } from './components/NotesPanel'
 import { OverlaySheet } from './components/OverlaySheet'
 import { PatriotsPanel } from './components/PatriotsPanel'
@@ -7,27 +8,30 @@ import { ScopePanel } from './components/ScopePanel'
 import { SearchPanel } from './components/SearchPanel'
 import { TopBar } from './components/TopBar'
 import { TreeCanvas } from './components/TreeCanvas'
+import { ViewToggle } from './components/ViewToggle'
 import { ZoomControls } from './components/ZoomControls'
 import { usePanZoom } from './hooks/usePanZoom'
 import { boundsForDepths, MAX_TREE_DEPTH, nodeMap, treeLayout } from './lib/layout'
 import { cameraForNode, fitBox, homeCamera, MIN_SCALE, zoomAt } from './lib/camera'
 import { familyGraph } from './lib/family'
-import type { Camera, OverlayKind } from './types'
+import type { AppView, Camera, OverlayKind } from './types'
 
 export default function App() {
   const viewportRef = useRef<HTMLDivElement>(null)
   const [size, setSize] = useState({ w: window.innerWidth, h: window.innerHeight })
   const [camera, setCamera] = useState<Camera>(() =>
-    homeCamera(treeLayout.nodes, window.innerWidth, window.innerHeight, 72),
+    homeCamera(treeLayout.nodes, window.innerWidth, window.innerHeight, 108),
   )
   const [selectedId, setSelectedId] = useState<string | null>(null)
   const [overlay, setOverlay] = useState<OverlayKind>(null)
+  const [view, setView] = useState<AppView>('tree')
   const nodes = useMemo(() => nodeMap(treeLayout), [])
 
-  const headerH = 64
+  const headerH = 108
 
   const selectPerson = useCallback(
     (id: string) => {
+      setView('tree')
       setOverlay(null)
       setSelectedId(id)
       const node = nodes.get(id)
@@ -69,6 +73,7 @@ export default function App() {
       if (event.key === 'Escape') {
         setOverlay(null)
         setSelectedId(null)
+        setView('tree')
       }
     }
     window.addEventListener('keydown', onKey)
@@ -115,11 +120,18 @@ export default function App() {
     selectPerson(id)
   }
 
+  const changeView = (next: AppView) => {
+    setView(next)
+    setOverlay(null)
+    if (next === 'interesting') setSelectedId(null)
+  }
+
   const selected = selectedId ? familyGraph.people.get(selectedId) ?? null : null
   const sheetOpen = Boolean(selected || overlay)
+  const interestingOpen = view === 'interesting'
 
   return (
-    <div className="app-shell" ref={viewportRef}>
+    <div className={interestingOpen ? 'app-shell is-interesting' : 'app-shell'} ref={viewportRef}>
       <TreeCanvas
         layout={treeLayout}
         camera={camera}
@@ -129,10 +141,20 @@ export default function App() {
       />
       <TopBar
         overlay={overlay}
-        onSearch={() => setOverlay(overlay === 'search' ? null : 'search')}
-        onOverlay={setOverlay}
+        onSearch={() => {
+          setView('tree')
+          setOverlay(overlay === 'search' ? null : 'search')
+        }}
+        onOverlay={(kind) => {
+          setView('tree')
+          setOverlay(kind)
+        }}
       />
-      {sheetOpen ? null : (
+      <ViewToggle view={view} onChange={changeView} />
+      {interestingOpen ? (
+        <InterestingPanel onViewOnTree={jump} />
+      ) : null}
+      {sheetOpen || interestingOpen ? null : (
         <ZoomControls
           onZoomIn={() => zoomBy(1.18)}
           onZoomOut={() => zoomBy(0.84)}

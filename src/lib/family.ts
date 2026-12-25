@@ -1,5 +1,6 @@
 import raw from '../data/familyTree.json'
 import type {
+  FamilySide,
   FamilyTreeData,
   PersonRecord,
   TreePerson,
@@ -24,6 +25,12 @@ const FEMALE_HINTS = [
   'nellie',
   'myrna',
   'jenny',
+  'claudia',
+  'dorothy',
+  'helen',
+  'gladys',
+  'annie',
+  'carley',
   'ellen',
   'eleanor',
   'margaret',
@@ -52,6 +59,13 @@ const MALE_HINTS = [
   'mr.',
   'mr ',
   'james',
+  'clayton',
+  'scott',
+  'roger',
+  'joseph',
+  'emanuel',
+  'pasquale',
+  'ronald',
   'jim',
   'john',
   'william',
@@ -192,7 +206,16 @@ function makePlaceholder(
     depth,
     fatherId: null,
     motherId: null,
+    side: sideForPerson(child),
   }
+}
+
+const PATERNAL_BRANCHES = new Set(['friedman', 'walden', 'grieco', 'sidgmor'])
+
+export function sideForPerson(person: Pick<PersonRecord, 'id' | 'branch'>): FamilySide {
+  if (person.id === 'james' || person.id === 'clayton-friedman') return 'center'
+  if (PATERNAL_BRANCHES.has(person.branch)) return 'paternal'
+  return 'maternal'
 }
 
 function isUnknownNamed(person: PersonRecord): boolean {
@@ -232,6 +255,21 @@ export function buildFamilyGraph(): FamilyGraph {
   }
 
   depthById.set(rootId, 0)
+  depthById.set('clayton-friedman', 0)
+
+  const paternalQueue: string[] = ['scott-alan-friedman']
+  depthById.set('scott-alan-friedman', 1)
+  while (paternalQueue.length) {
+    const id = paternalQueue.shift()!
+    const person = peopleById.get(id)
+    if (!person) continue
+    const depth = depthById.get(id) ?? 1
+    for (const parentId of person.parents) {
+      if (!peopleById.has(parentId) || depthById.has(parentId)) continue
+      depthById.set(parentId, depth + 1)
+      paternalQueue.push(parentId)
+    }
+  }
 
   for (const record of peopleRecords) {
     const split = splitParents(record)
@@ -243,6 +281,7 @@ export function buildFamilyGraph(): FamilyGraph {
       isPlaceholder: false,
       isUnknownNamed: isUnknownNamed(record),
       depth,
+      side: sideForPerson(record),
       fatherId: split.fatherId,
       motherId: split.motherId,
     })
@@ -316,10 +355,11 @@ export function relativesOf(id: string): {
   mother: TreePerson | null
   spouses: TreePerson[]
   children: TreePerson[]
+  siblings: TreePerson[]
 } {
   const person = familyGraph.people.get(id)
   if (!person) {
-    return { father: null, mother: null, spouses: [], children: [] }
+    return { father: null, mother: null, spouses: [], children: [], siblings: [] }
   }
   const father = person.fatherId ? familyGraph.people.get(person.fatherId) ?? null : null
   const mother = person.motherId ? familyGraph.people.get(person.motherId) ?? null : null
@@ -329,7 +369,17 @@ export function relativesOf(id: string): {
   const children = person.children
     .map((childId) => familyGraph.people.get(childId))
     .filter((item): item is TreePerson => Boolean(item))
-  return { father, mother, spouses, children }
+  const siblingIds = new Set<string>()
+  for (const parentId of [person.fatherId, person.motherId]) {
+    const parent = parentId ? familyGraph.people.get(parentId) : null
+    for (const childId of parent?.children ?? []) {
+      if (childId !== id) siblingIds.add(childId)
+    }
+  }
+  const siblings = [...siblingIds]
+    .map((siblingId) => familyGraph.people.get(siblingId))
+    .filter((item): item is TreePerson => Boolean(item && !item.isPlaceholder))
+  return { father, mother, spouses, children, siblings }
 }
 
 export interface AhnentafelSlot {

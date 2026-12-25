@@ -1,4 +1,4 @@
-export type InterestingCategory = 'patriots' | 'founders' | 'builders'
+export type InterestingCategory = 'patriots' | 'founders' | 'builders' | 'paternal'
 
 export interface InterestingPerson {
   id: string
@@ -11,9 +11,30 @@ export const interestingCategories: { id: 'all' | InterestingCategory; label: st
   { id: 'patriots', label: 'Patriots' },
   { id: 'founders', label: 'Adventurers' },
   { id: 'builders', label: 'Builders' },
+  { id: 'paternal', label: "Dad's Side" },
 ]
 
 export const interestingPeople: InterestingPerson[] = [
+  {
+    id: 'scott-alan-friedman',
+    category: 'paternal',
+    hook: 'Scott Alan Friedman founded GT Landscape Solutions in 1999 while still attending Linfield College, and grew it into a major commercial and residential landscape firm in the Willamette Valley.',
+  },
+  {
+    id: 'roger-alan-friedman',
+    category: 'paternal',
+    hook: 'Roger Alan Friedman spent 15 years in hospitality management across Iowa, Florida, Ohio, and Oregon, then served 21 years at Northwest Senior and Disability Services and retired as Deputy Director.',
+  },
+  {
+    id: 'joseph-emanuel-friedman',
+    category: 'paternal',
+    hook: 'Joseph Emanuel Friedman was named for his father Emanuel D. Friedman and his grandfather Joseph Emanuel Sidgmor. He lost his mother at age 12 and worked 54 hour weeks as a licensed Suffern pharmacist.',
+  },
+  {
+    id: 'annie-regan',
+    category: 'paternal',
+    hook: 'Annie Regan Sidgmor was the matriarch of the Suffern, New York Sidgmor family. Born about 1844, she lived to age 96 and died in Suffern in 1941.',
+  },
   {
     id: 'anthonis-jansen-van-salee-1607',
     category: 'founders',

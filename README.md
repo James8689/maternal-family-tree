@@ -1,6 +1,6 @@
-# Solberg maternal family tree
+# Friedman & Solberg family tree
 
-Mobile-first interactive pedigree for Jenny Solberg's maternal lineage, from James Friedman back through the documented generations in `src/data/familyTree.json`.
+Mobile-first interactive pedigree centered on James Friedman, with Dad's side expanding left for 6 confirmed generations and Mom's side expanding right through Jenny Solberg's documented maternal line.
 
 The tree opens full screen, pans and zooms with touch or mouse, and reads every relative from a single JSON file.
 
@@ -35,7 +35,7 @@ Open ancestor slots through generation 6 are generated at runtime for missing pa
 
 ## What the app shows
 
-- Left to right pedigree with curved connectors colored by family branch
+- Bidirectional pedigree with Dad's side to the left and Mom's side to the right, plus curved connectors colored by family branch
 - Search by name, year, or place
 - Scope, Patriots, and Notes sheets
 - A person sheet with biography, relatives, and source links

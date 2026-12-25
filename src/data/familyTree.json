@@ -1,14 +1,16 @@
 {
   "generated_at_pt": "2026-12-24T19:01:46-08:00",
   "summary": {
-    "total_people": 152,
+    "total_people": 167,
     "generations": 16,
     "earliest_year": 1569,
-    "confirmed": 111,
+    "confirmed": 126,
     "probable": 27,
     "candidate": 14,
     "revolutionary_war_patriots": 7,
-    "total_source_links": 341
+    "total_source_links": 370,
+    "paternal_generations": 6,
+    "maternal_generations": 15
   },
   "corrections": [
     {
@@ -70,9 +72,10 @@
       "relation": "Self",
       "branch": "core",
       "status": "confirmed",
-      "bio": "Starting point for this maternal family tree, tracing Jenny Solberg's ancestry across 13 documented generations back to 1625 New Amsterdam, 1677 New York, and 1702 Maryland.",
+      "bio": "Starting point for this family tree, with brother Clayton Friedman. Dad's side runs left through Scott Alan Friedman for 6 confirmed generations to Samuel Sidgmor and Annie Regan Sidgmor. Mom's side runs right through Jenny Solberg across the documented maternal generations back to 1625 New Amsterdam, 1677 New York, and 1702 Maryland.",
       "sources": [],
       "parents": [
+        "scott-alan-friedman",
         "jenny"
       ],
       "spouses": [],
@@ -89,7 +92,7 @@
       "relation": "Mother",
       "branch": "core",
       "status": "confirmed",
-      "bio": "Mother of James Friedman, based in the Salem, Oregon area. Active with Keystone Granite, West Hills Vineyards, and Horses Adaptive Riding and Therapy (HART). Daughter of Jim and Myrna Gulick, alongside sisters Lisa and Michelle.",
+      "bio": "Mother of James Friedman and Clayton Friedman, based in the Salem, Oregon area. Active with Keystone Granite, West Hills Vineyards, and Horses Adaptive Riding and Therapy (HART). Daughter of Jim and Myrna Gulick, alongside sisters Lisa and Michelle.",
       "sources": [
         {
           "title": "West Hills Vineyards About Page",
@@ -104,8 +107,529 @@
       ],
       "spouses": [],
       "children": [
-        "james"
+        "james",
+        "clayton-friedman"
       ]
+    },
+    {
+      "id": "clayton-friedman",
+      "name": "Clayton Friedman",
+      "lifespan": "Living",
+      "birth": "Living",
+      "death": "",
+      "places": "Oregon",
+      "generation": 0,
+      "relation": "Brother",
+      "branch": "core",
+      "status": "confirmed",
+      "bio": "Brother of James Friedman and son of Scott Alan Friedman and Jenny Solberg.",
+      "sources": [],
+      "parents": [
+        "scott-alan-friedman",
+        "jenny"
+      ],
+      "spouses": [],
+      "children": []
+    },
+    {
+      "id": "scott-alan-friedman",
+      "name": "Scott Alan Friedman",
+      "lifespan": "Born May 3, 1977 (Living)",
+      "birth": "May 3, 1977",
+      "death": "",
+      "places": "Salem, Oregon / McMinnville, Oregon",
+      "generation": 1,
+      "relation": "Father",
+      "branch": "friedman",
+      "status": "confirmed",
+      "bio": "Father of James and Clayton Friedman. Grew up in Salem, Oregon after the family settled there in 1982. Attended Linfield College in McMinnville, Oregon, and founded GT Landscape Solutions in 1999 while still in college, growing it into a major commercial and residential landscape firm in the Willamette Valley.",
+      "sources": [
+        {
+          "title": "Find a Grave #41750102 (Roger Alan Friedman obituary, Statesman Journal, Sep 9, 2009)",
+          "type": "obituary",
+          "url": "https://www.findagrave.com/memorial/41750102/roger-alan-friedman",
+          "proves": "Roger Alan Friedman's published obituary names his surviving family and documents the Friedman family of Salem, Oregon."
+        },
+        {
+          "title": "GT Landscape Solutions",
+          "type": "organization_profile",
+          "url": "https://gtlandscapesolutions.com/about/",
+          "proves": "Documents GT Landscape Solutions, the Willamette Valley landscape firm founded by Scott Alan Friedman."
+        },
+        {
+          "title": "WA L&I Contractor Registry (GTLANLS766BR)",
+          "type": "business_registry",
+          "url": "https://opengovwa.com/labor-industries-contractor/GTLANLS766BR",
+          "proves": "Lists GT Landscape Solutions contractor registration GTLANLS766BR."
+        }
+      ],
+      "parents": [
+        "roger-alan-friedman",
+        "claudia-jeanne-walden"
+      ],
+      "spouses": [],
+      "children": [
+        "james",
+        "clayton-friedman"
+      ],
+      "highlightTag": "Founded GT Landscape Solutions"
+    },
+    {
+      "id": "carley-starr-friedman-lowe",
+      "name": "Carley Starr Friedman Lowe",
+      "lifespan": "Born August 31, 1980 (Living)",
+      "birth": "August 31, 1980",
+      "death": "",
+      "places": "Salem, Oregon / Corvallis, Oregon / Eagle, Idaho",
+      "generation": 1,
+      "relation": "Paternal Aunt",
+      "branch": "friedman",
+      "status": "confirmed",
+      "bio": "Sister of Scott Alan Friedman and paternal aunt of James and Clayton Friedman. Born August 31, 1980. She grew up in Salem, Oregon, attended college in Corvallis, married Bobby Lowe, and lives in Eagle, Idaho.",
+      "sources": [
+        {
+          "title": "Find a Grave #41750102 (Roger Alan Friedman obituary, Statesman Journal, Sep 9, 2009)",
+          "type": "obituary",
+          "url": "https://www.findagrave.com/memorial/41750102/roger-alan-friedman",
+          "proves": "Roger Alan Friedman's published obituary documents his children and the Salem Friedman family."
+        }
+      ],
+      "parents": [
+        "roger-alan-friedman",
+        "claudia-jeanne-walden"
+      ],
+      "spouses": [],
+      "children": []
+    },
+    {
+      "id": "roger-alan-friedman",
+      "name": "Roger Alan Friedman",
+      "lifespan": "1950 to 2009",
+      "birth": "April 3, 1950, Suffern, Rockland County, New York",
+      "death": "September 6, 2009, Salem, Marion County, Oregon",
+      "places": "Suffern, New York / New Jersey / Iowa / Florida / Ohio / Salem, Oregon",
+      "generation": 2,
+      "relation": "Paternal Grandfather",
+      "branch": "friedman",
+      "status": "confirmed",
+      "bio": "Paternal grandfather of James and Clayton Friedman. Born April 3, 1950 in Suffern, Rockland County, New York, second of four children of Joseph Emanuel Friedman and Dorothy June Grieco. Raised in New Jersey, earned a B.S. in Hotel Administration from the University of Denver (where he met Claudia Jeanne Walden), and married her in Manhattan in 1973. Spent 15 years in hospitality management across Iowa, Florida, Ohio, and Oregon before settling in Salem in 1982. Served 21 years with Northwest Senior and Disability Services, retiring as Deputy Director.",
+      "sources": [
+        {
+          "title": "Find a Grave #41750102 (Statesman Journal obituary, Sep 9, 2009)",
+          "type": "obituary",
+          "url": "https://www.findagrave.com/memorial/41750102/roger-alan-friedman",
+          "proves": "Confirms Roger Alan Friedman, born April 3, 1950, died September 6, 2009 in Salem, Oregon, and records his hospitality career and Northwest Senior and Disability Services service."
+        },
+        {
+          "title": "1950 U.S. Federal Census, Suffern, NY, ED 44-68, Sheet 12, Line 9",
+          "type": "census",
+          "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-042205%2F43290879-New_York-042205-0013.jpg/full/full/0/default.jpg",
+          "proves": "Places newborn Roger Alan Friedman in the Suffern household of Joseph Emanuel Friedman and Dorothy June Friedman in April 1950."
+        },
+        {
+          "title": "NYC Marriage License Index 1950 to 1995 (Manhattan 1973, #19502)",
+          "type": "marriage_index",
+          "url": "https://archive.org/details/nycmarriageindex_1950-1995_data_xls",
+          "proves": "Records the 1973 Manhattan marriage of Roger Alan Friedman and Claudia Jeanne Walden, license 19502."
+        }
+      ],
+      "parents": [
+        "joseph-emanuel-friedman",
+        "dorothy-june-grieco"
+      ],
+      "spouses": [
+        "claudia-jeanne-walden"
+      ],
+      "children": [
+        "scott-alan-friedman",
+        "carley-starr-friedman-lowe"
+      ]
+    },
+    {
+      "id": "claudia-jeanne-walden",
+      "name": "Claudia Jeanne Walden Friedman",
+      "lifespan": "Born August 24, 1952 (Living)",
+      "birth": "August 24, 1952",
+      "death": "",
+      "places": "West Salem, Oregon / Meridian, Idaho",
+      "generation": 2,
+      "relation": "Paternal Grandmother",
+      "branch": "walden",
+      "status": "confirmed",
+      "bio": "Paternal grandmother of James and Clayton Friedman. Maiden name Walden confirmed by 1973 Manhattan NYC Marriage License #19502. Met Roger Alan Friedman while attending the University of Denver, lived in West Salem, Oregon from 1982 to 2017, and later relocated to Meridian, Idaho.",
+      "sources": [
+        {
+          "title": "NYC Marriage License Index 1950 to 1995 (Manhattan 1973, #19502)",
+          "type": "marriage_index",
+          "url": "https://archive.org/details/nycmarriageindex_1950-1995_data_xls",
+          "proves": "Confirms Claudia Jeanne Walden married Roger Alan Friedman in Manhattan in 1973, license 19502."
+        },
+        {
+          "title": "Find a Grave #41750102 (Roger Alan Friedman obituary)",
+          "type": "obituary",
+          "url": "https://www.findagrave.com/memorial/41750102/roger-alan-friedman",
+          "proves": "Names Claudia as Roger Alan Friedman's wife in the published family obituary."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "roger-alan-friedman"
+      ],
+      "children": [
+        "scott-alan-friedman",
+        "carley-starr-friedman-lowe"
+      ]
+    },
+    {
+      "id": "ronald-j-friedman",
+      "name": "Ronald J. Friedman",
+      "lifespan": "Born about 1947 to 1948",
+      "birth": "about 1947 to 1948, New York",
+      "death": "",
+      "places": "New York / Suffern, Rockland County, New York",
+      "generation": 2,
+      "relation": "Brother of Roger Alan Friedman",
+      "branch": "friedman",
+      "status": "confirmed",
+      "bio": "Ronald J. Ron Friedman is the older brother of Roger Alan Friedman and a son of Joseph Emanuel Friedman and Dorothy June Grieco Friedman. He was born about 1947 to 1948 in New York and was living with the family at 18 Boulevard in Suffern in April 1950.",
+      "sources": [
+        {
+          "title": "1950 U.S. Federal Census, Suffern, NY, ED 44-68, Sheet 12",
+          "type": "census",
+          "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-042205%2F43290879-New_York-042205-0013.jpg/full/full/0/default.jpg",
+          "proves": "Lists the Friedman household at 18 Boulevard in Suffern in April 1950, including sons Ronald and newborn Roger Alan."
+        },
+        {
+          "title": "Find a Grave #41750102 (Roger Alan Friedman obituary, Statesman Journal, Sep 9, 2009)",
+          "type": "obituary",
+          "url": "https://www.findagrave.com/memorial/41750102/roger-alan-friedman",
+          "proves": "Roger Alan Friedman's published obituary documents his siblings."
+        }
+      ],
+      "parents": [
+        "joseph-emanuel-friedman",
+        "dorothy-june-grieco"
+      ],
+      "spouses": [],
+      "children": []
+    },
+    {
+      "id": "joseph-emanuel-friedman",
+      "name": "Joseph Emanuel Friedman",
+      "lifespan": "1928 to 1998",
+      "birth": "March 25, 1928, Hillcrest, Rockland County, New York",
+      "death": "February 22, 1998, Tucson, Pima County, Arizona",
+      "places": "Hillcrest, Rockland County, New York / Suffern, New York / New Jersey / Tucson, Arizona",
+      "generation": 3,
+      "relation": "Paternal Great Grandfather",
+      "branch": "friedman",
+      "status": "confirmed",
+      "bio": "Paternal great grandfather of James and Clayton Friedman. Born March 25, 1928 in Hillcrest, Rockland County, New York, named after his maternal grandfather Joseph Emanuel Sidgmor and his father Emanuel D. Friedman. Lost his mother Helen in a Route 59 automobile crash at age 12 in 1940. Worked 54 hours a week as a licensed retail pharmacist in Suffern, New York in April 1950 (18 Boulevard, Apt 2) before raising his four children in New Jersey. Died February 22, 1998 in Tucson, Arizona at age 69.",
+      "sources": [
+        {
+          "title": "NARA AAD NUMIDENT SS-5 (Joseph Emanuel Friedman)",
+          "type": "social_security_application",
+          "url": "https://aad.archives.gov/aad/record-detail.jsp?dt=3428&mtch=19&tf=F&q=FRIEDMAN+JOSEPH+1928&bc=&rpp=100&pg=1&rid=3594930",
+          "proves": "NUMIDENT record for Joseph Emanuel Friedman, born March 25, 1928, naming parents Emanuel D. Friedman and Helen Sidgmor."
+        },
+        {
+          "title": "1950 U.S. Federal Census, Suffern, NY, ED 44-68, Sheet 12, Line 6",
+          "type": "census",
+          "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-042205%2F43290879-New_York-042205-0013.jpg/full/full/0/default.jpg",
+          "proves": "Lists Joseph Friedman, pharmacist, at 18 Boulevard, Apt 2, Suffern, in April 1950."
+        }
+      ],
+      "parents": [
+        "emanuel-d-friedman",
+        "helen-v-sidgmore"
+      ],
+      "spouses": [
+        "dorothy-june-grieco"
+      ],
+      "children": [
+        "ronald-j-friedman",
+        "roger-alan-friedman"
+      ]
+    },
+    {
+      "id": "dorothy-june-grieco",
+      "name": "Dorothy June Grieco Friedman",
+      "lifespan": "1930 to 2000",
+      "birth": "June 25, 1930, Suffern, Rockland County, New York",
+      "death": "December 12, 2000",
+      "places": "Suffern, Rockland County, New York / New Jersey",
+      "generation": 3,
+      "relation": "Paternal Great Grandmother",
+      "branch": "grieco",
+      "status": "confirmed",
+      "bio": "Paternal great grandmother of James and Clayton Friedman. Born June 25, 1930 in Suffern, Rockland County, New York to Pasquale J. Grieco and Gladys A. Bowman. Completed high school, married Joseph Emanuel Friedman by January 1948, and lived at 18 Boulevard in Suffern in April 1950 with sons Ronald and newborn Roger Alan.",
+      "sources": [
+        {
+          "title": "NARA AAD NUMIDENT SS-5 (Dorothy June Friedman)",
+          "type": "social_security_application",
+          "url": "https://aad.archives.gov/aad/record-detail.jsp?dt=3428&mtch=3&tf=F&q=FRIEDMAN+SUFFERN&bc=&rpp=100&pg=1&rid=3587566",
+          "proves": "NUMIDENT record for Dorothy June Friedman, born June 25, 1930 in Suffern, naming parents Pasquale J. Grieco and Gladys A. Bowman."
+        },
+        {
+          "title": "1950 U.S. Federal Census, Suffern, NY, ED 44-68, Sheet 12, Sample Line 7",
+          "type": "census",
+          "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_York%2F43290879-New_York-042205%2F43290879-New_York-042205-0013.jpg/full/full/0/default.jpg",
+          "proves": "Lists Dorothy Friedman in the Suffern household with Joseph, Ronald, and newborn Roger Alan in April 1950."
+        }
+      ],
+      "parents": [
+        "pasquale-j-grieco",
+        "gladys-a-bowman"
+      ],
+      "spouses": [
+        "joseph-emanuel-friedman"
+      ],
+      "children": [
+        "ronald-j-friedman",
+        "roger-alan-friedman"
+      ]
+    },
+    {
+      "id": "emanuel-d-friedman",
+      "name": "Emanuel D. Friedman",
+      "lifespan": "Dates not fully recorded",
+      "birth": "",
+      "death": "",
+      "places": "Suffern and Spring Valley, Rockland County, New York",
+      "generation": 4,
+      "relation": "Paternal 2nd Great Grandfather",
+      "branch": "friedman",
+      "status": "confirmed",
+      "bio": "Paternal 2x great grandfather of James and Clayton Friedman. Businessman in Suffern and Spring Valley, Rockland County, New York, residing at 36 State Street in Suffern in 1940. Married Helen V. Sidgmor(e) and raised five children. Survived the August 31, 1940 Route 59 head on collision in Airmont with three broken ribs and chest injuries.",
+      "sources": [
+        {
+          "title": "NARA AAD NUMIDENT SS-5 of son Joseph Emanuel Friedman",
+          "type": "social_security_application",
+          "url": "https://aad.archives.gov/aad/record-detail.jsp?dt=3428&mtch=19&tf=F&q=FRIEDMAN+JOSEPH+1928&bc=&rpp=100&pg=1&rid=3594930",
+          "proves": "Names Emanuel D. Friedman as father of Joseph Emanuel Friedman."
+        },
+        {
+          "title": "Rockland County Leader, Sept 5, 1940, p. 1",
+          "type": "newspaper_article",
+          "url": "https://news.hrvh.org/veridian/cgi-bin/senylrc-larc?a=d&d=ifadgbdf19400905",
+          "proves": "Reports the August 31, 1940 Route 59 collision, Emanuel D. Friedman's injuries, and the Friedman household in Suffern."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "helen-v-sidgmore"
+      ],
+      "children": [
+        "joseph-emanuel-friedman"
+      ]
+    },
+    {
+      "id": "helen-v-sidgmore",
+      "name": "Helen V. Sidgmor(e) Friedman",
+      "lifespan": "about 1900 to 1940",
+      "birth": "ca. 1900 to 1901, Suffern / Ramapo, Rockland County, New York",
+      "death": "September 1, 1940, Suffern, Rockland County, New York",
+      "places": "Suffern / Ramapo, Rockland County, New York",
+      "generation": 4,
+      "relation": "Paternal 2nd Great Grandmother",
+      "branch": "sidgmor",
+      "status": "confirmed",
+      "bio": "Paternal 2x great grandmother of James and Clayton Friedman. Born circa 1900 to 1901 into the rare Sidgmor/Sidgmore family of Suffern, Rockland County, New York, daughter of Joseph Emanuel Sidgmor. Married Suffern businessman Emanuel D. Friedman and had five children (ages 7 to 20 in 1940). Died September 1, 1940 at Good Samaritan Hospital in Suffern at age 39 from injuries sustained in a head on collision on Route 59 in Airmont.",
+      "sources": [
+        {
+          "title": "Rockland County Leader, Sept 5, 1940, p. 1",
+          "type": "newspaper_article",
+          "url": "https://news.hrvh.org/veridian/cgi-bin/senylrc-larc?a=d&d=ifadgbdf19400905",
+          "proves": "Obituary coverage of Helen V. Friedman, identifying her as daughter of Joseph Emanuel Sidgmor and reporting her death on September 1, 1940."
+        },
+        {
+          "title": "Ramapo Valley Independent, Sept 5, 1940, p. 5",
+          "type": "newspaper_article",
+          "url": "https://news.hrvh.org/veridian/cgi-bin/senylrc-larc?a=d&d=larcindependent19400905",
+          "proves": "Card of Thanks and local report naming Helen Friedman and the Sidgmor family after the Route 59 crash."
+        },
+        {
+          "title": "NYS Death Index (1940, Cert #54913)",
+          "type": "death_index",
+          "url": "https://archive.org/details/New_York_State_Death_Index_-_collected_data_files_-_1880-2017",
+          "proves": "New York State death index entry for Helen Friedman in 1940, certificate 54913."
+        }
+      ],
+      "parents": [
+        "joseph-emanuel-sidgmor"
+      ],
+      "spouses": [
+        "emanuel-d-friedman"
+      ],
+      "children": [
+        "joseph-emanuel-friedman"
+      ]
+    },
+    {
+      "id": "pasquale-j-grieco",
+      "name": "Pasquale J. Grieco",
+      "lifespan": "Dates not fully recorded",
+      "birth": "",
+      "death": "",
+      "places": "Suffern, Rockland County, New York",
+      "generation": 4,
+      "relation": "Paternal 2nd Great Grandfather",
+      "branch": "grieco",
+      "status": "confirmed",
+      "bio": "Paternal 2x great grandfather of James and Clayton Friedman and father of Dorothy June Grieco Friedman (born June 25, 1930 in Suffern, Rockland County, New York). Confirmed through his daughter's NARA NUMIDENT record.",
+      "sources": [
+        {
+          "title": "NARA AAD NUMIDENT SS-5 of daughter Dorothy June Friedman",
+          "type": "social_security_application",
+          "url": "https://aad.archives.gov/aad/record-detail.jsp?dt=3428&mtch=3&tf=F&q=FRIEDMAN+SUFFERN&bc=&rpp=100&pg=1&rid=3587566",
+          "proves": "Names Pasquale J. Grieco as father of Dorothy June Friedman."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "gladys-a-bowman"
+      ],
+      "children": [
+        "dorothy-june-grieco"
+      ]
+    },
+    {
+      "id": "gladys-a-bowman",
+      "name": "Gladys A. Bowman Grieco",
+      "lifespan": "Dates not fully recorded",
+      "birth": "",
+      "death": "",
+      "places": "Suffern, Rockland County, New York",
+      "generation": 4,
+      "relation": "Paternal 2nd Great Grandmother",
+      "branch": "grieco",
+      "status": "confirmed",
+      "bio": "Paternal 2x great grandmother of James and Clayton Friedman and mother of Dorothy June Grieco Friedman (born June 25, 1930 in Suffern, Rockland County, New York). Confirmed through her daughter's NARA NUMIDENT record.",
+      "sources": [
+        {
+          "title": "NARA AAD NUMIDENT SS-5 of daughter Dorothy June Friedman",
+          "type": "social_security_application",
+          "url": "https://aad.archives.gov/aad/record-detail.jsp?dt=3428&mtch=3&tf=F&q=FRIEDMAN+SUFFERN&bc=&rpp=100&pg=1&rid=3587566",
+          "proves": "Names Gladys A. Bowman as mother of Dorothy June Friedman."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "pasquale-j-grieco"
+      ],
+      "children": [
+        "dorothy-june-grieco"
+      ]
+    },
+    {
+      "id": "joseph-emanuel-sidgmor",
+      "name": "Joseph Emanuel Sidgmor",
+      "lifespan": "1874 to 1953",
+      "birth": "May 24, 1874, Suffern, Rockland County, New York",
+      "death": "February 2, 1953, Suffern, Rockland County, New York",
+      "places": "Suffern, Rockland County, New York",
+      "generation": 5,
+      "relation": "Paternal 3rd Great Grandfather",
+      "branch": "sidgmor",
+      "status": "confirmed",
+      "bio": "Paternal 3x great grandfather of James and Clayton Friedman and namesake of his grandson Joseph Emanuel Friedman. Born May 24, 1874 in Suffern, Rockland County, New York to Samuel Sidgmor and Annie Regan. Identified as father of Helen V. Sidgmor(e) Friedman in the September 5, 1940 Rockland County Leader obituary and Ramapo Valley Independent Card of Thanks. Died February 2, 1953 in Suffern at age 78.",
+      "sources": [
+        {
+          "title": "NARA AAD NUMIDENT Claim (Joseph Emanuel Sidgmor)",
+          "type": "social_security_claim",
+          "url": "https://aad.archives.gov/aad/record-detail.jsp?dt=3444&mtch=2&tf=F&q=SIDGMOR&bc=&rpp=100&pg=1&rid=2367979",
+          "proves": "NUMIDENT claim for Joseph Emanuel Sidgmor, born May 24, 1874, naming parents Samuel Sidgmor and Annie Regan."
+        },
+        {
+          "title": "Rockland County Leader, Sept 5, 1940, p. 1",
+          "type": "newspaper_article",
+          "url": "https://news.hrvh.org/veridian/cgi-bin/senylrc-larc?a=d&d=ifadgbdf19400905",
+          "proves": "Identifies Joseph Emanuel Sidgmor as father of Helen V. Sidgmor(e) Friedman."
+        },
+        {
+          "title": "NYS Death Index (1953, Cert #12014)",
+          "type": "death_index",
+          "url": "https://archive.org/details/New_York_State_Death_Index_-_collected_data_files_-_1880-2017",
+          "proves": "New York State death index entry for Joseph Sidgmor in 1953, certificate 12014."
+        }
+      ],
+      "parents": [
+        "samuel-sidgmor",
+        "annie-regan"
+      ],
+      "spouses": [],
+      "children": [
+        "helen-v-sidgmore"
+      ]
+    },
+    {
+      "id": "samuel-sidgmor",
+      "name": "Samuel Sidgmor",
+      "lifespan": "Died May 18, 1909",
+      "birth": "",
+      "death": "May 18, 1909, Suffern, Rockland County, New York",
+      "places": "Suffern, Rockland County, New York",
+      "generation": 6,
+      "relation": "Paternal 4th Great Grandfather",
+      "branch": "sidgmor",
+      "status": "confirmed",
+      "bio": "Paternal 4x great grandfather of James and Clayton Friedman and patriarch of the Suffern, New York Sidgmor/Sidgmore family (an English surname variant of Sedgmore/Sedgemore). Married Annie Regan; children included Joseph Emanuel (b. 1874), Samuel Jr. (b. 1880), Mary (b. 1889), and Alice. Died May 18, 1909 in Suffern.",
+      "sources": [
+        {
+          "title": "NARA AAD NUMIDENT Claim of son Joseph Emanuel Sidgmor",
+          "type": "social_security_claim",
+          "url": "https://aad.archives.gov/aad/record-detail.jsp?dt=3444&mtch=2&tf=F&q=SIDGMOR&bc=&rpp=100&pg=1&rid=2367979",
+          "proves": "Names Samuel Sidgmor as father of Joseph Emanuel Sidgmor."
+        },
+        {
+          "title": "NYS Death Index (1909, Cert #22449)",
+          "type": "death_index",
+          "url": "https://archive.org/details/New_York_State_Death_Index_-_collected_data_files_-_1880-2017",
+          "proves": "New York State death index entry for Samuel Sidgmor in 1909, certificate 22449."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "annie-regan"
+      ],
+      "children": [
+        "joseph-emanuel-sidgmor"
+      ]
+    },
+    {
+      "id": "annie-regan",
+      "name": "Annie Regan Sidgmor",
+      "lifespan": "about 1844 to 1941",
+      "birth": "ca. 1844 to 1845",
+      "death": "January 28, 1941, Suffern, Rockland County, New York",
+      "places": "Suffern, Rockland County, New York",
+      "generation": 6,
+      "relation": "Paternal 4th Great Grandmother",
+      "branch": "sidgmor",
+      "status": "confirmed",
+      "bio": "Paternal 4x great grandmother of James and Clayton Friedman. Born circa 1844 to 1845 and married Samuel Sidgmor, founding the Suffern, Rockland County, New York Sidgmor/Sidgmore family. Outlived her husband by more than three decades and lived to age 96, dying January 28, 1941 in Suffern.",
+      "sources": [
+        {
+          "title": "NARA AAD NUMIDENT Claim of son Joseph Emanuel Sidgmor",
+          "type": "social_security_claim",
+          "url": "https://aad.archives.gov/aad/record-detail.jsp?dt=3444&mtch=2&tf=F&q=SIDGMOR&bc=&rpp=100&pg=1&rid=2367979",
+          "proves": "Names Annie Regan as mother of Joseph Emanuel Sidgmor."
+        },
+        {
+          "title": "NYS Death Index (1941, Cert #5825, age 96)",
+          "type": "death_index",
+          "url": "https://archive.org/details/New_York_State_Death_Index_-_collected_data_files_-_1880-2017",
+          "proves": "New York State death index entry for Annie Sidgmor in 1941, certificate 5825, age 96."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "samuel-sidgmor"
+      ],
+      "children": [
+        "joseph-emanuel-sidgmor"
+      ],
+      "highlightTag": "Lived to age 96"
     },
     {
       "id": "hector-varela",

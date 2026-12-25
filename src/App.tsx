@@ -9,49 +9,26 @@ import { TopBar } from './components/TopBar'
 import { TreeCanvas } from './components/TreeCanvas'
 import { ZoomControls } from './components/ZoomControls'
 import { usePanZoom } from './hooks/usePanZoom'
-import {
-  boundsForDepths,
-  MAX_TREE_DEPTH,
-  nearTreeLayout,
-  nodeMap,
-  treeLayout,
-} from './lib/layout'
-import {
-  cameraForNode,
-  fitBox,
-  homeCamera,
-  MIN_SCALE,
-  zoomAt,
-} from './lib/camera'
+import { boundsForDepths, MAX_TREE_DEPTH, nodeMap, treeLayout } from './lib/layout'
+import { cameraForNode, fitBox, homeCamera, MIN_SCALE, zoomAt } from './lib/camera'
 import { familyGraph } from './lib/family'
-import type { Camera, OverlayKind, TreeLayout } from './types'
+import type { Camera, OverlayKind } from './types'
 
 export default function App() {
   const viewportRef = useRef<HTMLDivElement>(null)
   const [size, setSize] = useState({ w: window.innerWidth, h: window.innerHeight })
-  const [expanded, setExpanded] = useState(false)
-  const [interacted, setInteracted] = useState(false)
-  const layout: TreeLayout = expanded ? treeLayout : nearTreeLayout
   const [camera, setCamera] = useState<Camera>(() =>
-    homeCamera(nearTreeLayout.nodes, window.innerWidth, window.innerHeight, 72),
+    homeCamera(treeLayout.nodes, window.innerWidth, window.innerHeight, 72),
   )
   const [selectedId, setSelectedId] = useState<string | null>(null)
   const [overlay, setOverlay] = useState<OverlayKind>(null)
-  const nodes = useMemo(() => nodeMap(layout), [layout])
-  const pendingFocus = useRef<string | null>(null)
+  const nodes = useMemo(() => nodeMap(treeLayout), [])
 
   const headerH = 64
 
   const selectPerson = useCallback(
     (id: string) => {
       setOverlay(null)
-      const needsFull = !nearTreeLayout.nodes.some((node) => node.id === id)
-      if (needsFull && !expanded) {
-        pendingFocus.current = id
-        setExpanded(true)
-        setSelectedId(id)
-        return
-      }
       setSelectedId(id)
       const node = nodes.get(id)
       if (!node) return
@@ -67,7 +44,7 @@ export default function App() {
       )
       animateRef.current?.(target)
     },
-    [camera.scale, expanded, nodes, size.h, size.w],
+    [camera.scale, nodes, size.h, size.w],
   )
 
   const animateRef = useRef<((camera: Camera, duration?: number) => void) | null>(null)
@@ -78,7 +55,6 @@ export default function App() {
     onTapEmpty: () => {
       setSelectedId(null)
     },
-    onInteract: () => setInteracted(true),
   })
   animateRef.current = pan.animateTo
 
@@ -100,50 +76,23 @@ export default function App() {
   }, [])
 
   useEffect(() => {
-    const el = viewportRef.current
-    if (!el) return
-    const prevent = (event: WheelEvent) => event.preventDefault()
-    el.addEventListener('wheel', prevent, { passive: false })
-    return () => el.removeEventListener('wheel', prevent)
+    const blockGesture = (event: Event) => event.preventDefault()
+    document.addEventListener('gesturestart', blockGesture)
+    document.addEventListener('gesturechange', blockGesture)
+    document.addEventListener('gestureend', blockGesture)
+    return () => {
+      document.removeEventListener('gesturestart', blockGesture)
+      document.removeEventListener('gesturechange', blockGesture)
+      document.removeEventListener('gestureend', blockGesture)
+    }
   }, [])
 
-  useEffect(() => {
-    if (expanded || !interacted) return
-    const visibleRight = (size.w - camera.x) / camera.scale
-    if (visibleRight > nearTreeLayout.width - 36) {
-      pendingFocus.current = selectedId ?? 'jenny'
-      setExpanded(true)
-    }
-  }, [camera, expanded, interacted, selectedId, size.w])
-
-  useEffect(() => {
-    if (!expanded || !pendingFocus.current) return
-    const id = pendingFocus.current
-    pendingFocus.current = null
-    const node = nodeMap(treeLayout).get(id)
-    if (!node) return
-    const mobile = size.w < 900
-    setCamera(
-      cameraForNode(
-        node,
-        size.w,
-        size.h,
-        mobile ? 0.92 : 0.9,
-        mobile && selectedId ? -size.h * 0.28 : 0,
-        mobile ? 0 : selectedId ? -220 : 0,
-      ),
-    )
-  }, [expanded, selectedId, size.h, size.w])
-
   const goHome = () => {
-    setExpanded(false)
-    setInteracted(false)
     setSelectedId(null)
-    pan.animateTo(homeCamera(nearTreeLayout.nodes, size.w, size.h, headerH))
+    pan.animateTo(homeCamera(treeLayout.nodes, size.w, size.h, headerH))
   }
 
   const goFit = () => {
-    setExpanded(true)
     const box = boundsForDepths(0, MAX_TREE_DEPTH, treeLayout)
     pan.animateTo(
       fitBox(
@@ -172,7 +121,7 @@ export default function App() {
   return (
     <div className="app-shell" ref={viewportRef}>
       <TreeCanvas
-        layout={layout}
+        layout={treeLayout}
         camera={camera}
         selectedId={selectedId}
         onSelect={selectPerson}

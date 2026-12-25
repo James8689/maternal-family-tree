@@ -1,4 +1,4 @@
-import { useMemo } from 'react'
+import { useEffect, useMemo, useRef } from 'react'
 import type { PointerEvent as ReactPointerEvent, WheelEvent as ReactWheelEvent } from 'react'
 import type { Camera, TreeLayout } from '../types'
 import { familyGraph, lineageIds } from '../lib/family'
@@ -31,9 +31,18 @@ export function TreeCanvas({
     [layout.nodes],
   )
   const highlight = selectedId ? lineageIds(selectedId) : null
+  const viewportRef = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    const el = viewportRef.current
+    if (!el) return
+    const prevent = (event: WheelEvent) => event.preventDefault()
+    el.addEventListener('wheel', prevent, { passive: false })
+    return () => el.removeEventListener('wheel', prevent)
+  }, [])
 
   return (
-    <div className="tree-viewport" {...bind}>
+    <div className="tree-viewport" ref={viewportRef} {...bind}>
       <div className="generation-rail" aria-hidden="true">
         {(() => {
           let lastRight = -Infinity

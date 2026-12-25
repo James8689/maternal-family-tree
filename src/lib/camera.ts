@@ -1,7 +1,7 @@
 import type { Camera, LayoutNode } from '../types'
 
-export const MIN_SCALE = 0.05
-export const MAX_SCALE = 2.2
+export const MIN_SCALE = 0.22
+export const MAX_SCALE = 1.8
 
 export function clamp(value: number, min: number, max: number): number {
   return Math.min(max, Math.max(min, value))
@@ -20,6 +20,13 @@ export function screenToWorld(
     x: (screenX - camera.x) / camera.scale,
     y: (screenY - camera.y) / camera.scale,
   }
+}
+
+export function wheelZoomFactor(deltaY: number, deltaMode = 0): number {
+  const pixels = deltaMode === 1 ? deltaY * 16 : deltaMode === 2 ? deltaY * 800 : deltaY
+  const clamped = Math.max(-80, Math.min(80, pixels))
+  const factor = Math.exp(-clamped * 0.0015)
+  return Math.max(0.9, Math.min(1.1, factor))
 }
 
 export function zoomAt(
@@ -91,21 +98,23 @@ export function homeCamera(
   const boxH = maxY - minY
   const mobile = viewW < 760
   const usableTop = headerH + 64
-  const usableH = viewH - usableTop - (mobile ? 132 : 48)
+  const usableH = viewH - usableTop - (mobile ? 168 : 56)
 
   if (!mobile) {
-    return fitBox(
+    const fitted = fitBox(
       { x: minX, y: minY, width: maxX - minX, height: boxH },
       viewW,
       viewH,
-      { top: usableTop, right: 88, bottom: 48, left: 28 },
+      { top: usableTop, right: 168, bottom: 56, left: 36 },
       0.62,
       0.86,
     )
+    fitted.x += 112
+    return fitted
   }
 
-  const scale = clamp(Math.min(0.68, usableH / boxH), 0.58, 0.72)
-  const x = 16 - (jenny.x - 6) * scale
+  const scale = clamp(Math.min(0.64, usableH / boxH), 0.56, 0.68)
+  const x = 14 - (jenny.x - 6) * scale
   const y =
     boxH * scale <= usableH
       ? usableTop + (usableH - boxH * scale) / 2 - minY * scale

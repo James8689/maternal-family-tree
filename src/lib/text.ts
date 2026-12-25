@@ -22,6 +22,13 @@ export function lifespanLabel(lifespan: string, birth: string, death: string): s
   return 'Dates unknown'
 }
 
+export function cardLifespan(lifespan: string, birth: string, death: string): string {
+  const label = lifespanLabel(lifespan, birth, death)
+  const born = label.match(/^Born ([A-Za-z]+ \d{1,2}, \d{4}|\d{4})/)
+  if (born && /living/i.test(label)) return `Born ${born[1]}`
+  return label
+}
+
 export function statusLabel(status: string): string {
   if (status === 'confirmed') return 'Confirmed'
   if (status === 'probable') return 'Probable'

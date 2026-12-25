@@ -37,7 +37,15 @@ export function PersonSheet({ person, onClose, onJump }: PersonSheetProps) {
   }
 
   return (
-    <div className="sheet-layer" role="dialog" aria-modal="true" aria-labelledby="person-sheet-title">
+    <div
+      className="sheet-layer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="person-sheet-title"
+      onPointerDown={(event) => event.stopPropagation()}
+      onWheel={(event) => event.stopPropagation()}
+      onTouchMove={(event) => event.stopPropagation()}
+    >
       <button type="button" className="sheet-backdrop" aria-label="Close details" onClick={onClose} />
       <div
         ref={sheetRef}

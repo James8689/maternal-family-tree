@@ -1,6 +1,6 @@
 import type { CSSProperties } from 'react'
 import type { LayoutNode, TreePerson } from '../types'
-import { cardName, lifespanLabel } from '../lib/text'
+import { cardLifespan, cardName } from '../lib/text'
 
 interface PersonCardProps {
   person: TreePerson
@@ -20,7 +20,7 @@ export function PersonCard({
   const unknown = person.isPlaceholder || person.isUnknownNamed
   const years = person.isPlaceholder
     ? 'Open slot'
-    : lifespanLabel(person.lifespan, person.birth, person.death)
+    : cardLifespan(person.lifespan, person.birth, person.death)
 
   return (
     <button

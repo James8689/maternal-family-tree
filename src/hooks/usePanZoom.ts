@@ -5,6 +5,7 @@ import {
   clampScale,
   easeOutCubic,
   lerpCamera,
+  wheelZoomFactor,
   zoomAt,
 } from '../lib/camera'
 
@@ -21,12 +22,11 @@ interface PointerSample {
   y: number
 }
 
-const TAP_SLOP = 9
+const TAP_SLOP = 10
 const DOUBLE_TAP_MS = 280
 
 export function usePanZoom({ camera, setCamera, onTapEmpty, onInteract }: Options) {
   const cameraRef = useRef(camera)
-  cameraRef.current = camera
   const pointers = useRef(new Map<number, PointerSample>())
   const gesture = useRef({
     mode: 'none' as 'none' | 'pan' | 'pinch' | 'pending',
@@ -41,13 +41,27 @@ export function usePanZoom({ camera, setCamera, onTapEmpty, onInteract }: Option
     moved: false,
     pinchDist: 0,
     pinchScale: 1,
-    pinchMidX: 0,
-    pinchMidY: 0,
+    pinchWorldX: 0,
+    pinchWorldY: 0,
   })
   const lastTap = useRef({ t: 0, x: 0, y: 0 })
   const anim = useRef<number | null>(null)
   const inertia = useRef<number | null>(null)
   const [isGesturing, setIsGesturing] = useState(false)
+
+  const commit = useCallback(
+    (next: Camera) => {
+      cameraRef.current = next
+      setCamera(next)
+    },
+    [setCamera],
+  )
+
+  useEffect(() => {
+    if (gesture.current.mode === 'none' && !inertia.current && !anim.current) {
+      cameraRef.current = camera
+    }
+  }, [camera])
 
   const stopMotion = useCallback(() => {
     if (anim.current) cancelAnimationFrame(anim.current)
@@ -63,13 +77,13 @@ export function usePanZoom({ camera, setCamera, onTapEmpty, onInteract }: Option
       const start = performance.now()
       const tick = (now: number) => {
         const t = Math.min(1, (now - start) / duration)
-        setCamera(lerpCamera(from, target, easeOutCubic(t)))
+        commit(lerpCamera(from, target, easeOutCubic(t)))
         if (t < 1) anim.current = requestAnimationFrame(tick)
         else anim.current = null
       }
       anim.current = requestAnimationFrame(tick)
     },
-    [setCamera, stopMotion],
+    [commit, stopMotion],
   )
 
   useEffect(() => () => stopMotion(), [stopMotion])
@@ -84,6 +98,18 @@ export function usePanZoom({ camera, setCamera, onTapEmpty, onInteract }: Option
     }
   }
 
+  const beginPinch = () => {
+    const mid = midpoint()
+    if (!mid || mid.dist < 8) return
+    const current = cameraRef.current
+    gesture.current.mode = 'pinch'
+    gesture.current.pinchDist = mid.dist
+    gesture.current.pinchScale = current.scale
+    gesture.current.pinchWorldX = (mid.x - current.x) / current.scale
+    gesture.current.pinchWorldY = (mid.y - current.y) / current.scale
+    gesture.current.moved = true
+  }
+
   const onPointerDown = (event: ReactPointerEvent<HTMLDivElement>) => {
     if (event.button !== 0 && event.pointerType === 'mouse') return
     stopMotion()
@@ -94,15 +120,9 @@ export function usePanZoom({ camera, setCamera, onTapEmpty, onInteract }: Option
     })
     setIsGesturing(true)
 
-    if (pointers.current.size === 2) {
-      const mid = midpoint()
-      if (!mid) return
-      gesture.current.mode = 'pinch'
-      gesture.current.pinchDist = mid.dist
-      gesture.current.pinchScale = cameraRef.current.scale
-      gesture.current.pinchMidX = mid.x
-      gesture.current.pinchMidY = mid.y
-      gesture.current.moved = true
+    if (pointers.current.size >= 2) {
+      event.currentTarget.setPointerCapture(event.pointerId)
+      beginPinch()
       return
     }
 
@@ -127,25 +147,22 @@ export function usePanZoom({ camera, setCamera, onTapEmpty, onInteract }: Option
     })
 
     if (pointers.current.size >= 2) {
+      if (gesture.current.mode !== 'pinch') beginPinch()
       const mid = midpoint()
       if (!mid || gesture.current.pinchDist <= 0) return
-      gesture.current.mode = 'pinch'
       onInteract?.()
       const nextScale = clampScale(
         gesture.current.pinchScale * (mid.dist / gesture.current.pinchDist),
       )
-      const zoomed = zoomAt(cameraRef.current, mid.x, mid.y, nextScale)
-      const dx = mid.x - gesture.current.pinchMidX
-      const dy = mid.y - gesture.current.pinchMidY
-      gesture.current.pinchMidX = mid.x
-      gesture.current.pinchMidY = mid.y
-      setCamera({
-        scale: zoomed.scale,
-        x: zoomed.x + dx,
-        y: zoomed.y + dy,
+      commit({
+        scale: nextScale,
+        x: mid.x - gesture.current.pinchWorldX * nextScale,
+        y: mid.y - gesture.current.pinchWorldY * nextScale,
       })
       return
     }
+
+    if (gesture.current.mode === 'pinch') return
 
     const dx = event.clientX - gesture.current.startX
     const dy = event.clientY - gesture.current.startY
@@ -165,7 +182,7 @@ export function usePanZoom({ camera, setCamera, onTapEmpty, onInteract }: Option
     gesture.current.lastY = event.clientY
     gesture.current.lastT = now
 
-    setCamera({
+    commit({
       ...gesture.current.origin,
       x: gesture.current.origin.x + dx,
       y: gesture.current.origin.y + dy,
@@ -174,6 +191,15 @@ export function usePanZoom({ camera, setCamera, onTapEmpty, onInteract }: Option
 
   const endPointer = (event: ReactPointerEvent<HTMLDivElement>) => {
     pointers.current.delete(event.pointerId)
+    if (event.currentTarget.hasPointerCapture?.(event.pointerId)) {
+      event.currentTarget.releasePointerCapture(event.pointerId)
+    }
+
+    if (pointers.current.size >= 2) {
+      beginPinch()
+      return
+    }
+
     if (pointers.current.size === 1) {
       const remaining = [...pointers.current.values()][0]
       gesture.current.mode = 'pan'
@@ -181,13 +207,15 @@ export function usePanZoom({ camera, setCamera, onTapEmpty, onInteract }: Option
       gesture.current.startY = remaining.y
       gesture.current.origin = { ...cameraRef.current }
       gesture.current.moved = true
+      gesture.current.vx = 0
+      gesture.current.vy = 0
       return
     }
-    if (pointers.current.size > 0) return
 
     setIsGesturing(false)
     const wasTap = gesture.current.mode === 'pending' && !gesture.current.moved
     const wasPan = gesture.current.mode === 'pan'
+    const pointerType = event.pointerType
     gesture.current.mode = 'none'
 
     if (wasTap) {
@@ -197,14 +225,16 @@ export function usePanZoom({ camera, setCamera, onTapEmpty, onInteract }: Option
         event.clientX - lastTap.current.x,
         event.clientY - lastTap.current.y,
       )
-      if (dt < DOUBLE_TAP_MS && dist < 28) {
-        const next = zoomAt(
-          cameraRef.current,
-          event.clientX,
-          event.clientY,
-          cameraRef.current.scale * 1.45,
+      if (pointerType === 'mouse' && dt < DOUBLE_TAP_MS && dist < 28) {
+        animateTo(
+          zoomAt(
+            cameraRef.current,
+            event.clientX,
+            event.clientY,
+            cameraRef.current.scale * 1.28,
+          ),
+          240,
         )
-        animateTo(next, 280)
         lastTap.current = { t: 0, x: 0, y: 0 }
         return
       }
@@ -215,16 +245,16 @@ export function usePanZoom({ camera, setCamera, onTapEmpty, onInteract }: Option
     }
 
     if (wasPan) {
-      let vx = gesture.current.vx * 16
-      let vy = gesture.current.vy * 16
+      let vx = Math.max(-28, Math.min(28, gesture.current.vx * 14))
+      let vy = Math.max(-28, Math.min(28, gesture.current.vy * 14))
       const step = () => {
-        vx *= 0.92
-        vy *= 0.92
-        if (Math.hypot(vx, vy) < 0.15) {
+        vx *= 0.9
+        vy *= 0.9
+        if (Math.hypot(vx, vy) < 0.2) {
           inertia.current = null
           return
         }
-        setCamera({
+        commit({
           ...cameraRef.current,
           x: cameraRef.current.x + vx,
           y: cameraRef.current.y + vy,
@@ -236,10 +266,12 @@ export function usePanZoom({ camera, setCamera, onTapEmpty, onInteract }: Option
   }
 
   const onWheel = (event: ReactWheelEvent<HTMLDivElement>) => {
+    event.preventDefault()
+    event.stopPropagation()
     stopMotion()
     onInteract?.()
-    const factor = event.deltaY > 0 ? 0.92 : 1.08
-    setCamera(
+    const factor = wheelZoomFactor(event.deltaY, event.deltaMode)
+    commit(
       zoomAt(
         cameraRef.current,
         event.clientX,

@@ -39,7 +39,9 @@ body,
   height: 100%;
   height: 100dvh;
   overflow: hidden;
+  overscroll-behavior: none;
   background: var(--bg);
+  touch-action: manipulation;
 }
 
 button,
@@ -57,6 +59,7 @@ button {
   height: 100%;
   height: 100dvh;
   overflow: hidden;
+  overscroll-behavior: none;
   background:
     radial-gradient(circle at 1px 1px, rgba(92, 74, 52, 0.11) 1px, transparent 0) 0 0 / 22px 22px,
     linear-gradient(180deg, #fbf9f5 0%, var(--bg) 42%, #f6f1e8 100%);
@@ -66,6 +69,7 @@ button {
   position: absolute;
   inset: 0;
   touch-action: none;
+  overscroll-behavior: none;
   user-select: none;
   overflow: hidden;
 }
@@ -87,9 +91,9 @@ button {
 
 .tree-edge {
   fill: none;
-  stroke-width: 2.1;
+  stroke-width: 1.7;
   stroke-linecap: round;
-  opacity: 0.78;
+  opacity: 0.62;
 }
 
 .tree-edge.is-sibling,
@@ -143,9 +147,9 @@ button {
   align-items: stretch;
   padding: 0;
   border: 1px solid rgba(62, 48, 32, 0.1);
-  border-radius: 16px;
+  border-radius: 18px;
   background: var(--card);
-  box-shadow: var(--shadow);
+  box-shadow: 0 8px 22px rgba(62, 48, 32, 0.07);
   text-align: left;
   color: inherit;
   overflow: hidden;
@@ -326,11 +330,16 @@ button {
 .zoom-controls {
   position: absolute;
   right: calc(12px + var(--safe-right));
-  bottom: calc(16px + var(--safe-bottom));
+  bottom: calc(18px + var(--safe-bottom));
   z-index: 7;
   display: flex;
   flex-direction: column;
   gap: 8px;
+  padding: 6px;
+  border-radius: 22px;
+  background: rgba(250, 248, 244, 0.82);
+  border: 1px solid rgba(62, 48, 32, 0.08);
+  backdrop-filter: blur(14px);
 }
 
 
@@ -388,7 +397,9 @@ button {
 .person-sheet-scroll,
 .overlay-sheet-body {
   overflow: auto;
-  padding: 4px 18px 28px;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  padding: 4px 20px 28px;
   -webkit-overflow-scrolling: touch;
 }
 
@@ -548,6 +559,7 @@ button {
   padding: 0 14px;
   background: #fff;
   margin-bottom: 12px;
+  font-size: 16px;
 }
 
 .scope-gen,
@@ -638,7 +650,8 @@ button {
   }
 
   .zoom-controls {
-    right: 20px;
+    right: auto;
+    left: 20px;
     bottom: 20px;
   }
 
@@ -648,6 +661,19 @@ button {
 }
 
 @media (max-width: 430px) {
+  .zoom-controls {
+    right: calc(8px + var(--safe-right));
+    bottom: calc(12px + var(--safe-bottom));
+    gap: 6px;
+    padding: 4px;
+  }
+
+  .zoom-controls button {
+    min-width: 42px;
+    min-height: 42px;
+    padding: 0 10px;
+  }
+
   .top-bar-brand span {
     display: none;
   }

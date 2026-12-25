@@ -10,9 +10,11 @@ interface TopBarProps {
 export function TopBar({ overlay, onSearch, onOverlay }: TopBarProps) {
   const peopleCount = familyData.summary.total_people || familyData.people.length
   const patriotCount = familyGraph.patriotIds.length
-  const maxGeneration = familyData.summary.generations
-    ? familyData.summary.generations - 1
-    : Math.max(...familyData.people.map((person) => person.generation ?? 0))
+  const maxGeneration = familyData.summary.maternal_generations
+    ?? (familyData.summary.generations
+      ? familyData.summary.generations - 1
+      : Math.max(...familyData.people.map((person) => person.generation ?? 0)))
+  const paternalGenerations = familyData.summary.paternal_generations ?? 7
 
   return (
     <header className="top-bar">
@@ -21,7 +23,7 @@ export function TopBar({ overlay, onSearch, onOverlay }: TopBarProps) {
         <div>
           <strong>Friedman & Solberg</strong>
           <span>
-            {peopleCount} relatives · 6 paternal + {maxGeneration} maternal · {patriotCount} Patriots
+            {peopleCount} relatives · {paternalGenerations} paternal + {maxGeneration} maternal · {patriotCount} Patriots
           </span>
         </div>
       </div>

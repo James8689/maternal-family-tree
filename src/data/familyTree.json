@@ -1,15 +1,15 @@
 {
   "generated_at_pt": "2026-12-24T19:01:46-08:00",
   "summary": {
-    "total_people": 167,
+    "total_people": 172,
     "generations": 16,
     "earliest_year": 1569,
-    "confirmed": 126,
+    "confirmed": 131,
     "probable": 27,
     "candidate": 14,
     "revolutionary_war_patriots": 7,
-    "total_source_links": 370,
-    "paternal_generations": 6,
+    "total_source_links": 392,
+    "paternal_generations": 7,
     "maternal_generations": 15
   },
   "corrections": [
@@ -72,7 +72,7 @@
       "relation": "Self",
       "branch": "core",
       "status": "confirmed",
-      "bio": "Starting point for this family tree, with brother Clayton Friedman. Dad's side runs left through Scott Alan Friedman for 6 confirmed generations to Samuel Sidgmor and Annie Regan Sidgmor. Mom's side runs right through Jenny Solberg across the documented maternal generations back to 1625 New Amsterdam, 1677 New York, and 1702 Maryland.",
+      "bio": "Starting point for this family tree, with brother Clayton Friedman. Dad's side runs left through Scott Alan Friedman for 7 confirmed generations to Martin Regan and Bridget Fogarty Regan. Mom's side runs right through Jenny Solberg across the documented maternal generations back to 1625 New Amsterdam, 1677 New York, and 1702 Maryland.",
       "sources": [],
       "parents": [
         "scott-alan-friedman",
@@ -400,7 +400,7 @@
       "relation": "Paternal 2nd Great Grandfather",
       "branch": "friedman",
       "status": "confirmed",
-      "bio": "Paternal 2x great grandfather of James and Clayton Friedman. Businessman in Suffern and Spring Valley, Rockland County, New York, residing at 36 State Street in Suffern in 1940. Married Helen V. Sidgmor(e) and raised five children. Survived the August 31, 1940 Route 59 head on collision in Airmont with three broken ribs and chest injuries.",
+      "bio": "Paternal 2x great grandfather of James and Clayton Friedman. Businessman in Suffern and Spring Valley, Rockland County, New York, residing at 36 State Street in Suffern in 1940. Married Helen V. Sidgmore on March 16, 1920 in Suffern, Rockland County, New York, recorded as New York State Marriage Certificate 7612 under both Friedman, Emanuel D. and Sidgmore, Helen V. They raised five children. He survived the August 31, 1940 Route 59 head on collision in Airmont with three broken ribs and chest injuries.",
       "sources": [
         {
           "title": "NARA AAD NUMIDENT SS-5 of son Joseph Emanuel Friedman",
@@ -413,6 +413,12 @@
           "type": "newspaper_article",
           "url": "https://news.hrvh.org/veridian/cgi-bin/senylrc-larc?a=d&d=ifadgbdf19400905",
           "proves": "Reports the August 31, 1940 Route 59 collision, Emanuel D. Friedman's injuries, and the Friedman household in Suffern."
+        },
+        {
+          "title": "1920 New York State Marriage Index, Certificate 7612",
+          "type": "marriage_index",
+          "url": "https://archive.org/details/New_York_State_Marriage_Index_1920",
+          "proves": "Cross verified under Friedman, Emanuel D. and Sidgmore, Helen V. for the March 16, 1920 marriage in Suffern, Rockland County, New York."
         }
       ],
       "parents": [],
@@ -425,7 +431,7 @@
     },
     {
       "id": "helen-v-sidgmore",
-      "name": "Helen V. Sidgmor(e) Friedman",
+      "name": "Helen V. Sidgmore Friedman",
       "lifespan": "about 1900 to 1940",
       "birth": "ca. 1900 to 1901, Suffern / Ramapo, Rockland County, New York",
       "death": "September 1, 1940, Suffern, Rockland County, New York",
@@ -434,7 +440,7 @@
       "relation": "Paternal 2nd Great Grandmother",
       "branch": "sidgmor",
       "status": "confirmed",
-      "bio": "Paternal 2x great grandmother of James and Clayton Friedman. Born circa 1900 to 1901 into the rare Sidgmor/Sidgmore family of Suffern, Rockland County, New York, daughter of Joseph Emanuel Sidgmor. Married Suffern businessman Emanuel D. Friedman and had five children (ages 7 to 20 in 1940). Died September 1, 1940 at Good Samaritan Hospital in Suffern at age 39 from injuries sustained in a head on collision on Route 59 in Airmont.",
+      "bio": "Paternal 2x great grandmother of James and Clayton Friedman. Born circa 1900 to 1901 into the Sidgmor/Sidgmore family of Suffern, Rockland County, New York, daughter of Joseph Emanuel Sidgmor and Elizabeth Sidgemore. Married Suffern businessman Emanuel D. Friedman on March 16, 1920 in Suffern, New York State Marriage Certificate 7612, and had five children (ages 7 to 20 in 1940). Died September 1, 1940 at Good Samaritan Hospital in Suffern at age 39 from injuries sustained in a head on collision on Route 59 in Airmont. The New York State Death Index records HELEN V FRIEDMAN, age 39, died September 1, 1940, Suffern, New York, certificate 54913.",
       "sources": [
         {
           "title": "Rockland County Leader, Sept 5, 1940, p. 1",
@@ -449,14 +455,21 @@
           "proves": "Card of Thanks and local report naming Helen Friedman and the Sidgmor family after the Route 59 crash."
         },
         {
-          "title": "NYS Death Index (1940, Cert #54913)",
+          "title": "NYS Death Index 1940, Cert #54913 (HELEN V FRIEDMAN, age 39, d. Sept 1, 1940, Suffern, NY)",
           "type": "death_index",
-          "url": "https://archive.org/details/New_York_State_Death_Index_-_collected_data_files_-_1880-2017",
-          "proves": "New York State death index entry for Helen Friedman in 1940, certificate 54913."
+          "url": "https://archive.org/details/reclaim-the-records-new-york-state-death-index-1880-1971",
+          "proves": "Records HELEN V FRIEDMAN, age 39, died September 1, 1940, in Suffern, New York, certificate 54913."
+        },
+        {
+          "title": "1920 New York State Marriage Index, Certificate 7612",
+          "type": "marriage_index",
+          "url": "https://archive.org/details/New_York_State_Marriage_Index_1920",
+          "proves": "Cross verified under Sidgmore, Helen V. and Friedman, Emanuel D. for the March 16, 1920 marriage in Suffern, Rockland County, New York."
         }
       ],
       "parents": [
-        "joseph-emanuel-sidgmor"
+        "joseph-emanuel-sidgmor",
+        "elizabeth-sidgemore"
       ],
       "spouses": [
         "emanuel-d-friedman"
@@ -467,22 +480,40 @@
     },
     {
       "id": "pasquale-j-grieco",
-      "name": "Pasquale J. Grieco",
-      "lifespan": "Dates not fully recorded",
-      "birth": "",
-      "death": "",
-      "places": "Suffern, Rockland County, New York",
+      "name": "Pasquale J. \"Patsy\" Grieco",
+      "lifespan": "about 1894 to 1952",
+      "birth": "ca. 1894 to 1898, New York",
+      "death": "August 2, 1952, Suffern, Rockland County, New York",
+      "places": "New York / 16 Antrim Ave, Suffern, Rockland County, New York",
       "generation": 4,
       "relation": "Paternal 2nd Great Grandfather",
       "branch": "grieco",
       "status": "confirmed",
-      "bio": "Paternal 2x great grandfather of James and Clayton Friedman and father of Dorothy June Grieco Friedman (born June 25, 1930 in Suffern, Rockland County, New York). Confirmed through his daughter's NARA NUMIDENT record.",
+      "bio": "Paternal 2x great grandfather of James and Clayton Friedman. Pasquale J. \"Patsy\" Grieco, also recorded as Joseph P. Grieco, was born about 1894 to 1898 in New York to parents both born in Italy. He was a World War I veteran and a garment cutter in a children's clothes manufactory. In the 1920 census he lived at 16 Antrim Ave in Suffern as son in law in William W. Bowman's household, and the 1950 census lists him at the same Suffern address. He married Gladys Annabell Bowman and was the father of Dorothy June Grieco Friedman. He died August 2, 1952 in Suffern, New York, age 54, New York State Death Index certificate 51552.",
       "sources": [
         {
           "title": "NARA AAD NUMIDENT SS-5 of daughter Dorothy June Friedman",
           "type": "social_security_application",
           "url": "https://aad.archives.gov/aad/record-detail.jsp?dt=3428&mtch=3&tf=F&q=FRIEDMAN+SUFFERN&bc=&rpp=100&pg=1&rid=3587566",
           "proves": "Names Pasquale J. Grieco as father of Dorothy June Friedman."
+        },
+        {
+          "title": "1920 U.S. Federal Census, Suffern, NY, ED 237, Sheet 6B",
+          "type": "census",
+          "url": "https://archive.org/details/14thcensusofpopu1259unit/page/n406/mode/1up",
+          "proves": "Places Patsy Grieco at 16 Antrim Ave, Suffern, as son in law in William W. Bowman's household."
+        },
+        {
+          "title": "1950 U.S. Federal Census, Suffern, NY, ED 44-68, Sheet 3, Line 20",
+          "type": "census",
+          "url": "https://1950census.archives.gov/",
+          "proves": "1950 census enumeration of Pasquale Grieco in Suffern, ED 44-68, Sheet 3, Line 20."
+        },
+        {
+          "title": "NYS Death Index, Cert #51552",
+          "type": "death_index",
+          "url": "https://archive.org/details/reclaim-the-records-new-york-state-death-index-1880-1971",
+          "proves": "Records the August 2, 1952 death of Pasquale Grieco in Suffern, New York, age 54, certificate 51552."
         }
       ],
       "parents": [],
@@ -495,25 +526,40 @@
     },
     {
       "id": "gladys-a-bowman",
-      "name": "Gladys A. Bowman Grieco",
-      "lifespan": "Dates not fully recorded",
-      "birth": "",
+      "name": "Gladys Annabell (\"Annabelle\") Bowman Grieco",
+      "lifespan": "about 1902",
+      "birth": "ca. 1902 to 1903, New York",
       "death": "",
-      "places": "Suffern, Rockland County, New York",
+      "places": "New York / 16 Antrim Ave, Suffern, Rockland County, New York",
       "generation": 4,
       "relation": "Paternal 2nd Great Grandmother",
       "branch": "grieco",
       "status": "confirmed",
-      "bio": "Paternal 2x great grandmother of James and Clayton Friedman and mother of Dorothy June Grieco Friedman (born June 25, 1930 in Suffern, Rockland County, New York). Confirmed through her daughter's NARA NUMIDENT record.",
+      "bio": "Paternal 2x great grandmother of James and Clayton Friedman. Gladys Annabell \"Annabelle\" Bowman was born about 1902 to 1903 in New York, daughter of William Wesley Bowman Jr. and Ella S. Scales. She married Patsy Grieco about 1918 to 1919. Their children include Annabell Gladys Grieco Barnes (born October 18, 1922), Dorothy June Grieco Friedman (born June 25, 1930), and Patricia Grieco (born about 1939 to 1940).",
       "sources": [
         {
           "title": "NARA AAD NUMIDENT SS-5 of daughter Dorothy June Friedman",
           "type": "social_security_application",
           "url": "https://aad.archives.gov/aad/record-detail.jsp?dt=3428&mtch=3&tf=F&q=FRIEDMAN+SUFFERN&bc=&rpp=100&pg=1&rid=3587566",
           "proves": "Names Gladys A. Bowman as mother of Dorothy June Friedman."
+        },
+        {
+          "title": "1920 U.S. Federal Census, Suffern, NY, ED 237, Sheet 6B",
+          "type": "census",
+          "url": "https://archive.org/details/14thcensusofpopu1259unit/page/n406/mode/1up",
+          "proves": "Places the Bowman household at 16 Antrim Ave, Suffern, including daughter Gladys and son in law Patsy Grieco."
+        },
+        {
+          "title": "Find a Grave #8344016, Mildred H. Bowman Straut",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/8344016/mildred_h-straut",
+          "proves": "Documents the Bowman family of Suffern, including parents William Wesley Bowman Jr. and Ella S. Scales and sister Gladys."
         }
       ],
-      "parents": [],
+      "parents": [
+        "william-wesley-bowman-jr",
+        "ella-s-scales"
+      ],
       "spouses": [
         "pasquale-j-grieco"
       ],
@@ -532,7 +578,7 @@
       "relation": "Paternal 3rd Great Grandfather",
       "branch": "sidgmor",
       "status": "confirmed",
-      "bio": "Paternal 3x great grandfather of James and Clayton Friedman and namesake of his grandson Joseph Emanuel Friedman. Born May 24, 1874 in Suffern, Rockland County, New York to Samuel Sidgmor and Annie Regan. Identified as father of Helen V. Sidgmor(e) Friedman in the September 5, 1940 Rockland County Leader obituary and Ramapo Valley Independent Card of Thanks. Died February 2, 1953 in Suffern at age 78.",
+      "bio": "Paternal 3x great grandfather of James and Clayton Friedman and namesake of his grandson Joseph Emanuel Friedman. Born May 24, 1874 in Suffern, Rockland County, New York to Samuel Sidgmor and Annie Regan. In the 1900 census he was an insurance clerk in Suffern, married to Elizabeth Sidgemore. Identified as father of Helen V. Sidgmore Friedman in the September 5, 1940 Rockland County Leader obituary and Ramapo Valley Independent Card of Thanks. He later married German born Gertrude A., born September 14, 1885, who survived him as widow in 1953. Died February 2, 1953 in Suffern at age 78.",
       "sources": [
         {
           "title": "NARA AAD NUMIDENT Claim (Joseph Emanuel Sidgmor)",
@@ -551,30 +597,44 @@
           "type": "death_index",
           "url": "https://archive.org/details/New_York_State_Death_Index_-_collected_data_files_-_1880-2017",
           "proves": "New York State death index entry for Joseph Sidgmor in 1953, certificate 12014."
+        },
+        {
+          "title": "1900 U.S. Federal Census, Suffern Village, Ramapo, Rockland County, NY, ED 76, Sheet 16B, lines 78 to 79",
+          "type": "census",
+          "url": "https://archive.org/details/12thcensusofpopu1155unit/page/n728/mode/1up",
+          "proves": "Lists Joseph Emanuel Sidgemore, insurance clerk, married to Elizabeth, age 20, in Suffern in 1900."
         }
       ],
       "parents": [
         "samuel-sidgmor",
         "annie-regan"
       ],
-      "spouses": [],
+      "spouses": [
+        "elizabeth-sidgemore"
+      ],
       "children": [
         "helen-v-sidgmore"
       ]
     },
     {
       "id": "samuel-sidgmor",
-      "name": "Samuel Sidgmor",
-      "lifespan": "Died May 18, 1909",
-      "birth": "",
+      "name": "Samuel Sidgmor / Sidgemore",
+      "lifespan": "1849 to 1909",
+      "birth": "July 1849, England",
       "death": "May 18, 1909, Suffern, Rockland County, New York",
-      "places": "Suffern, Rockland County, New York",
+      "places": "England / Suffern, Rockland County, New York",
       "generation": 6,
       "relation": "Paternal 4th Great Grandfather",
       "branch": "sidgmor",
       "status": "confirmed",
-      "bio": "Paternal 4x great grandfather of James and Clayton Friedman and patriarch of the Suffern, New York Sidgmor/Sidgmore family (an English surname variant of Sedgmore/Sedgemore). Married Annie Regan; children included Joseph Emanuel (b. 1874), Samuel Jr. (b. 1880), Mary (b. 1889), and Alice. Died May 18, 1909 in Suffern.",
+      "bio": "Paternal 4x great grandfather of James and Clayton Friedman and patriarch of the Suffern, New York Sidgmor/Sidgmore family. Born July 1849 in England, he immigrated in 1871, was a naturalized U.S. citizen before 1900, and worked as a carpenter in Suffern. He married Annie Regan about 1873. Their 6 children were Alice Thompson, Joseph Emanuel, Lizzie A., Samuel Jr., Mary, and Katie, who died in 1893. He died May 18, 1909 in Suffern, New York, New York State Death Index certificate 22449.",
       "sources": [
+        {
+          "title": "1900 U.S. Federal Census, Suffern, NY, ED 76, Sheet 16B",
+          "type": "census",
+          "url": "https://archive.org/details/12thcensusofpopu1155unit/page/n728/mode/1up",
+          "proves": "Lists Samuel Sidgemore, born July 1849 in England, immigrated 1871, naturalized, carpenter in Suffern, married to Annie."
+        },
         {
           "title": "NARA AAD NUMIDENT Claim of son Joseph Emanuel Sidgmor",
           "type": "social_security_claim",
@@ -584,7 +644,7 @@
         {
           "title": "NYS Death Index (1909, Cert #22449)",
           "type": "death_index",
-          "url": "https://archive.org/details/New_York_State_Death_Index_-_collected_data_files_-_1880-2017",
+          "url": "https://archive.org/details/reclaim-the-records-new-york-state-death-index-1880-1971",
           "proves": "New York State death index entry for Samuel Sidgmor in 1909, certificate 22449."
         }
       ],
@@ -598,17 +658,23 @@
     },
     {
       "id": "annie-regan",
-      "name": "Annie Regan Sidgmor",
+      "name": "Annie (\"Nancy\") Regan Sidgemore",
       "lifespan": "about 1844 to 1941",
-      "birth": "ca. 1844 to 1845",
+      "birth": "ca. 1844 to 1846, Ireland",
       "death": "January 28, 1941, Suffern, Rockland County, New York",
-      "places": "Suffern, Rockland County, New York",
+      "places": "Ireland / Suffern, Rockland County, New York",
       "generation": 6,
       "relation": "Paternal 4th Great Grandmother",
       "branch": "sidgmor",
       "status": "confirmed",
-      "bio": "Paternal 4x great grandmother of James and Clayton Friedman. Born circa 1844 to 1845 and married Samuel Sidgmor, founding the Suffern, Rockland County, New York Sidgmor/Sidgmore family. Outlived her husband by more than three decades and lived to age 96, dying January 28, 1941 in Suffern.",
+      "bio": "Paternal 4x great grandmother of James and Clayton Friedman. Annie \"Nancy\" Regan was born about 1844 to 1846 in Ireland, daughter of Martin Regan and Bridget Fogarty. She married Samuel Sidgemore about 1873 and had 6 children: Alice Thompson, Joseph Emanuel, Lizzie A., Samuel Jr., Mary, and Katie, who died in 1893. She outlived her husband by more than three decades and lived to age 96, dying January 28, 1941 in Suffern, New York, New York State Death Index certificate 5825.",
       "sources": [
+        {
+          "title": "1900 U.S. Federal Census, Suffern, NY, ED 76, Sheet 16B",
+          "type": "census",
+          "url": "https://archive.org/details/12thcensusofpopu1155unit/page/n728/mode/1up",
+          "proves": "Lists Annie Sidgemore in the Suffern household of Samuel Sidgemore."
+        },
         {
           "title": "NARA AAD NUMIDENT Claim of son Joseph Emanuel Sidgmor",
           "type": "social_security_claim",
@@ -618,11 +684,14 @@
         {
           "title": "NYS Death Index (1941, Cert #5825, age 96)",
           "type": "death_index",
-          "url": "https://archive.org/details/New_York_State_Death_Index_-_collected_data_files_-_1880-2017",
+          "url": "https://archive.org/details/reclaim-the-records-new-york-state-death-index-1880-1971",
           "proves": "New York State death index entry for Annie Sidgmor in 1941, certificate 5825, age 96."
         }
       ],
-      "parents": [],
+      "parents": [
+        "martin-regan",
+        "bridget-fogarty"
+      ],
       "spouses": [
         "samuel-sidgmor"
       ],
@@ -630,6 +699,191 @@
         "joseph-emanuel-sidgmor"
       ],
       "highlightTag": "Lived to age 96"
+    },
+    {
+      "id": "elizabeth-sidgemore",
+      "name": "Elizabeth (___) Sidgemore",
+      "lifespan": "Born October 1879",
+      "birth": "October 1879, New York",
+      "death": "",
+      "places": "New York / Suffern, Rockland County, New York",
+      "generation": 5,
+      "relation": "Paternal 3rd Great Grandmother",
+      "branch": "sidgmor",
+      "status": "confirmed",
+      "bio": "Paternal 3x great grandmother of James and Clayton Friedman and mother of Helen V. Sidgmore. Born October 1879 in New York, with both parents born in New York. The 1900 census lists her as age 20, married 0 years to Joseph Emanuel Sidgemore, an insurance clerk in Suffern.",
+      "sources": [
+        {
+          "title": "1900 U.S. Federal Census, Suffern Village, Ramapo, Rockland County, NY, ED 76, Sheet 16B, lines 78 to 79",
+          "type": "census",
+          "url": "https://archive.org/details/12thcensusofpopu1155unit/page/n728/mode/1up",
+          "proves": "Enumerates Elizabeth Sidgemore, age 20, born October 1879 in New York, married 0 years to Joseph Emanuel Sidgemore."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "joseph-emanuel-sidgmor"
+      ],
+      "children": [
+        "helen-v-sidgmore"
+      ]
+    },
+    {
+      "id": "william-wesley-bowman-jr",
+      "name": "William Wesley Bowman Jr.",
+      "lifespan": "about 1873 to 1928",
+      "birth": "ca. 1873 to 1874, New York",
+      "death": "April 1, 1928, Suffern, Rockland County, New York",
+      "places": "New York / 16 Antrim Ave, Suffern, Rockland County, New York",
+      "generation": 5,
+      "relation": "Paternal 3rd Great Grandfather",
+      "branch": "bowman",
+      "status": "confirmed",
+      "bio": "Paternal 3x great grandfather of James and Clayton Friedman and father of Gladys Annabell Bowman Grieco. Born about 1873 to 1874 in New York. He worked as an Erie Railroad shop machinist in the 1910 census and as a bookkeeper in the 1920 census at 16 Antrim Ave, Suffern. He and Ella S. Scales helped raise their orphaned grandson William C. Straut after their daughter Mildred died in 1918. He died April 1, 1928 in Suffern, New York, New York State Death Index certificate 26581.",
+      "sources": [
+        {
+          "title": "1910 U.S. Federal Census, Suffern Village, ED 122, Sheet 12B, Lines 84 to 89",
+          "type": "census",
+          "url": "https://archive.org/details/13thcensus1910po953unit",
+          "proves": "1910 census of Suffern Village, ED 122, Sheet 12B, lines 84 to 89, listing William Wesley Bowman as an Erie Railroad shop machinist."
+        },
+        {
+          "title": "1920 U.S. Federal Census, Suffern, NY, ED 237, Sheet 6B",
+          "type": "census",
+          "url": "https://archive.org/details/14thcensusofpopu1259unit/page/n406/mode/1up",
+          "proves": "Lists William W. Bowman, bookkeeper, at 16 Antrim Ave, Suffern, with wife Ella and household."
+        },
+        {
+          "title": "Find a Grave #8344016, Mildred H. Bowman Straut",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/8344016/mildred_h-straut",
+          "proves": "Documents William Wesley Bowman Jr. as father of Mildred H. Bowman Straut and the Suffern Bowman family."
+        },
+        {
+          "title": "NYS Death Index, Cert #26581",
+          "type": "death_index",
+          "url": "https://archive.org/details/reclaim-the-records-new-york-state-death-index-1880-1971",
+          "proves": "Records the April 1, 1928 death of William Wesley Bowman in Suffern, New York, certificate 26581."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "ella-s-scales"
+      ],
+      "children": [
+        "gladys-a-bowman"
+      ],
+      "highlightTag": "Erie Railroad shop machinist"
+    },
+    {
+      "id": "ella-s-scales",
+      "name": "Ella S. Scales Bowman",
+      "lifespan": "about 1877 to 1963",
+      "birth": "ca. 1877 to 1878, New York",
+      "death": "February 26, 1963, Suffern, Rockland County, New York",
+      "places": "New York / Suffern, Rockland County, New York / Airmont Coptic Cemetery, Airmont, New York",
+      "generation": 5,
+      "relation": "Paternal 3rd Great Grandmother",
+      "branch": "bowman",
+      "status": "confirmed",
+      "bio": "Paternal 3x great grandmother of James and Clayton Friedman and mother of Gladys Annabell Bowman Grieco. Born about 1877 to 1878 in New York, maiden surname Scales. She married William Wesley Bowman Jr. Their children included George T., Mildred H. Bowman Straut (1899 to December 28, 1918), Gladys Annabell, and William Russell Bowman (1906 to 1968). Mildred died at 19 during the 1918 flu pandemic, and William and Ella helped raise her infant son William C. Straut. Ella died February 26, 1963 in Suffern, New York, age 85, New York State Death Index certificate 14453, and was buried at Airmont Coptic Cemetery in Airmont, New York.",
+      "sources": [
+        {
+          "title": "Find a Grave #8344016, Mildred H. Bowman Straut",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/8344016/mildred_h-straut",
+          "proves": "Documents Ella S. Scales Bowman as mother of Mildred H. Bowman Straut and records the Bowman family of Suffern."
+        },
+        {
+          "title": "1910 and 1920 U.S. Federal Censuses, Suffern, New York",
+          "type": "census",
+          "url": "https://archive.org/details/14thcensusofpopu1259unit/page/n406/mode/1up",
+          "proves": "Places Ella Bowman in the Suffern Bowman household, including the 1920 residence at 16 Antrim Ave. The 1910 Suffern enumeration is on NARA reel 953."
+        },
+        {
+          "title": "NYS Death Index, Cert #14453",
+          "type": "death_index",
+          "url": "https://archive.org/details/reclaim-the-records-new-york-state-death-index-1880-1971",
+          "proves": "Records the February 26, 1963 death of Ella Bowman in Suffern, New York, age 85, certificate 14453."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "william-wesley-bowman-jr"
+      ],
+      "children": [
+        "gladys-a-bowman"
+      ]
+    },
+    {
+      "id": "martin-regan",
+      "name": "Martin Regan",
+      "lifespan": "about 1812 to 1896",
+      "birth": "ca. 1812 to 1815, Newtown Regan, Kilmacduagh/Gort, County Galway, Ireland",
+      "death": "May 18, 1896, Suffern, Rockland County, New York",
+      "places": "County Galway, Ireland / Suffern and Ramapo, Rockland County, New York",
+      "generation": 7,
+      "relation": "Paternal 5th Great Grandfather",
+      "branch": "regan",
+      "status": "confirmed",
+      "bio": "Paternal 5x great grandfather of James and Clayton Friedman and father of Annie Regan Sidgemore. Born about 1812 to 1815 in Newtown Regan, Kilmacduagh and Gort, County Galway, Ireland. He was an Irish Famine era immigrant to Rockland County, New York, and a railroad laborer in Suffern and Ramapo. He married Bridget Fogarty. He died May 18, 1896 in Suffern, New York, New York State Death Index certificate 20665. The 1870 census lists the Regan household in Ramapo and Suffern.",
+      "sources": [
+        {
+          "title": "1870 U.S. Federal Census, Ramapo/Suffern, Reel M593-1087, p. 683b, HH 810",
+          "type": "census",
+          "url": "https://archive.org/details/populationschedu1087unit",
+          "proves": "1870 census of Ramapo, Rockland County, New York, reel M593-1087, page 683b, household 810, listing Martin Ragan, age 58, railroad laborer, born in Ireland, with Bridget and Annie."
+        },
+        {
+          "title": "NYS Death Index, Cert #20665",
+          "type": "death_index",
+          "url": "https://archive.org/details/reclaim-the-records-new-york-state-death-index-1880-1971",
+          "proves": "Records the May 18, 1896 death of Martin Regan in Suffern, New York, certificate 20665."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "bridget-fogarty"
+      ],
+      "children": [
+        "annie-regan"
+      ],
+      "highlightTag": "Irish Famine era immigrant"
+    },
+    {
+      "id": "bridget-fogarty",
+      "name": "Bridget (Fogarty) Regan",
+      "lifespan": "about 1810 to 1895",
+      "birth": "ca. 1810 to 1815, Ireland",
+      "death": "November 30, 1895, Suffern, Rockland County, New York",
+      "places": "Ireland / Suffern, Rockland County, New York",
+      "generation": 7,
+      "relation": "Paternal 5th Great Grandmother",
+      "branch": "regan",
+      "status": "confirmed",
+      "bio": "Paternal 5x great grandmother of James and Clayton Friedman and mother of Annie Regan Sidgemore. Born about 1810 to 1815 in Ireland, maiden name Fogarty. She was an Irish Famine era immigrant to Suffern, New York, and married Martin Regan. She died November 30, 1895 in Suffern, New York, New York State Death Index certificate 12110. Their daughter Bridget \"Bessie\" Regan Locke, Annie's sister, left Suffern at age 16 in 1863 and traveled via the Isthmus of Panama to San Francisco.",
+      "sources": [
+        {
+          "title": "1870 U.S. Federal Census, Ramapo/Suffern, Reel M593-1087, p. 683b, HH 810",
+          "type": "census",
+          "url": "https://archive.org/details/populationschedu1087unit",
+          "proves": "1870 census of Ramapo, Rockland County, New York, reel M593-1087, page 683b, household 810, listing Bridget Ragan, age 60, born in Ireland, in Martin Ragan's household."
+        },
+        {
+          "title": "NYS Death Index, Cert #12110",
+          "type": "death_index",
+          "url": "https://archive.org/details/reclaim-the-records-new-york-state-death-index-1880-1971",
+          "proves": "Records the November 30, 1895 death of Bridget Regan in Suffern, New York, certificate 12110."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "martin-regan"
+      ],
+      "children": [
+        "annie-regan"
+      ],
+      "highlightTag": "Irish Famine era immigrant"
     },
     {
       "id": "hector-varela",

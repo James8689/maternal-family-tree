@@ -28,11 +28,11 @@ export function ScopePanel({ onJump }: ScopePanelProps) {
     <div className="scope-panel">
       <p className="panel-lead">
         Mom&apos;s side starts from Jenny Solberg as generation 1. Open slots stay on the tree so
-        the missing work is visible. Dad&apos;s side is the confirmed Friedman, Grieco, and Sidgmor line.
+        the missing work is visible. Dad&apos;s side is the confirmed Friedman, Grieco, Sidgmor, Bowman, and Regan line.
       </p>
       <section className="deeper-chains">
-        <h3>Dad&apos;s side, generations 1 to 6</h3>
-        {[1, 2, 3, 4, 5, 6].map((generation) => {
+        <h3>Dad&apos;s side, generations 1 to {familyData.summary.paternal_generations ?? 7}</h3>
+        {Array.from({ length: familyData.summary.paternal_generations ?? 7 }, (_, index) => index + 1).map((generation) => {
           const people = [...familyGraph.people.values()].filter(
             (person) => person.side === 'paternal' && person.depth === generation,
           )

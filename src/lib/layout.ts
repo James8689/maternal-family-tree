@@ -10,7 +10,7 @@ export const COL_STEP = CARD_W + COL_GAP
 export const ROW_STEP = CARD_H + ROW_GAP
 export const PAD_X = 48
 export const PAD_Y = 72
-export const PATERNAL_SPAN = 6
+export const PATERNAL_SPAN = 7
 
 export const MAX_TREE_DEPTH = Math.max(
   0,
@@ -396,8 +396,10 @@ function appendPaternalLayout(
   if (roger) placeNear('ronald-j-friedman', roger.y + ROW_STEP)
   placeParents('roger-alan-friedman')
   placeParents('dorothy-june-grieco')
+  placeParents('gladys-a-bowman')
   placeParents('helen-v-sidgmore')
   placeParents('joseph-emanuel-sidgmor')
+  placeParents('annie-regan')
 
   for (const person of familyGraph.people.values()) {
     if (person.side !== 'paternal' && person.id !== 'james' && person.id !== 'clayton-friedman') continue

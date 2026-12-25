@@ -58,6 +58,10 @@ export function branchLabel(branch: string): string {
       return 'Grieco'
     case 'sidgmor':
       return 'Sidgmor'
+    case 'bowman':
+      return 'Bowman'
+    case 'regan':
+      return 'Regan'
     default:
       return branch ? branch.charAt(0).toUpperCase() + branch.slice(1) : branch
   }

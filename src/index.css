@@ -27,6 +27,9 @@
   --branch-regan: #5a4a62;
   --branch-wolfsheim: #6a5340;
   --branch-starr: #3f5d6e;
+  --branch-strauss: #5c4d6e;
+  --branch-scales: #4d5a48;
+  --branch-rhoades: #5a5346;
   color: var(--ink);
   font-family: Outfit, "Avenir Next", sans-serif;
   background: var(--bg);
@@ -128,6 +131,9 @@ button {
 .tree-edge.branch-regan { stroke: var(--branch-regan); }
 .tree-edge.branch-wolfsheim { stroke: var(--branch-wolfsheim); }
 .tree-edge.branch-starr { stroke: var(--branch-starr); }
+.tree-edge.branch-strauss { stroke: var(--branch-strauss); }
+.tree-edge.branch-scales { stroke: var(--branch-scales); }
+.tree-edge.branch-rhoades { stroke: var(--branch-rhoades); }
 
 .generation-rail {
   position: absolute;
@@ -194,6 +200,9 @@ button {
 .person-card.branch-regan .person-card-accent { background: var(--branch-regan); }
 .person-card.branch-wolfsheim .person-card-accent { background: var(--branch-wolfsheim); }
 .person-card.branch-starr .person-card-accent { background: var(--branch-starr); }
+.person-card.branch-strauss .person-card-accent { background: var(--branch-strauss); }
+.person-card.branch-scales .person-card-accent { background: var(--branch-scales); }
+.person-card.branch-rhoades .person-card-accent { background: var(--branch-rhoades); }
 
 .person-card-body {
   display: flex;
@@ -918,6 +927,9 @@ button {
 .badge.branch-regan { background: #eee8f0; color: #5a4a62; }
 .badge.branch-wolfsheim { background: #f3ece6; color: #6a5340; }
 .badge.branch-starr { background: #e6eef1; color: #3f5d6e; }
+.badge.branch-strauss { background: #eeeaf2; color: #5c4d6e; }
+.badge.branch-scales { background: #e8eee6; color: #4d5a48; }
+.badge.branch-rhoades { background: #efece6; color: #5a5346; }
 
 @media (min-width: 900px) {
   .interesting-scroll {

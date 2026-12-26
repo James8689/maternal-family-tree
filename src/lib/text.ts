@@ -66,6 +66,12 @@ export function branchLabel(branch: string): string {
       return 'Wolfsheim'
     case 'starr':
       return 'Starr'
+    case 'strauss':
+      return 'Strauss'
+    case 'scales':
+      return 'Scales'
+    case 'rhoades':
+      return 'Rhoades'
     default:
       return branch ? branch.charAt(0).toUpperCase() + branch.slice(1) : branch
   }

@@ -43,7 +43,7 @@ export const interestingPeople: InterestingPerson[] = [
   {
     id: 'william-wesley-bowman-jr',
     category: 'paternal',
-    hook: 'William Wesley Bowman Jr. and Ella S. Scales were a Suffern Erie Railroad machinist and bookkeeper family at 16 Antrim Ave. After the 1918 flu pandemic took their daughter Mildred, they helped raise her orphaned infant son.',
+    hook: 'William Wesley Bowman Jr., born January 11, 1874, married Ella S. Scales on April 14, 1895 in Port Jervis. They were a Suffern Erie Railroad family at 16 Antrim Ave, and after the 1918 flu took their daughter Mildred they helped raise her orphaned infant son.',
   },
   {
     id: 'herman-starr',
@@ -53,7 +53,12 @@ export const interestingPeople: InterestingPerson[] = [
   {
     id: 'sylvan-wolfsheim',
     category: 'paternal',
-    hook: 'Sylvan Wolfsheim was president of Wolfsheim and Sachs, one of New York\'s prominent jewelry case and display manufacturers, and the family lived at 211 Central Park West, The Beresford.',
+    hook: 'Sylvan M. Wolfsheim, born December 1, 1892, rose from traveling salesman to president of Wolfsheim and Sachs by 1930, and the family lived at 211 Central Park West, The Beresford.',
+  },
+  {
+    id: 'louis-wolfsheim',
+    category: 'paternal',
+    hook: 'Louis Wolfsheim apprenticed with Ludwig Lehman, founded his Maiden Lane jewelry case business in May 1888, and later partnered with Elkan M. Sachs as Wolfsheim and Sachs.',
   },
   {
     id: 'anthonis-jansen-van-salee-1607',

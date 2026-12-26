@@ -70,7 +70,7 @@ try {
     overlaps.length ||
     missing.length ||
     missingDocumented.length ||
-    documented.length !== 172 ||
+    documented.length !== 180 ||
     !paternalLeft ||
     !maternalRight ||
     !centered

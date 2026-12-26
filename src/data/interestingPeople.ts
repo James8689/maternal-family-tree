@@ -46,6 +46,16 @@ export const interestingPeople: InterestingPerson[] = [
     hook: 'William Wesley Bowman Jr. and Ella S. Scales were a Suffern Erie Railroad machinist and bookkeeper family at 16 Antrim Ave. After the 1918 flu pandemic took their daughter Mildred, they helped raise her orphaned infant son.',
   },
   {
+    id: 'herman-starr',
+    category: 'paternal',
+    hook: 'Herman Starr started at Warner Bros. in 1920 as an accountant and rose to Vice President of Warner Bros. Pictures and President of Music Publishers Holding Corporation, Warner Bros. music publishing company, earning a reputation as the strong man on the ASCAP board.',
+  },
+  {
+    id: 'sylvan-wolfsheim',
+    category: 'paternal',
+    hook: 'Sylvan Wolfsheim was president of Wolfsheim and Sachs, one of New York\'s prominent jewelry case and display manufacturers, and the family lived at 211 Central Park West, The Beresford.',
+  },
+  {
     id: 'anthonis-jansen-van-salee-1607',
     category: 'founders',
     hook: 'Known in early New Amsterdam records as Anthony the Turk, he arrived in 1630 and became one of the earliest and wealthiest landholders in Gravesend and Brooklyn, with a 200 acre patent across from Coney Island.',

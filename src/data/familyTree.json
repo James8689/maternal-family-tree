@@ -1,14 +1,14 @@
 {
   "generated_at_pt": "2026-12-24T19:01:46-08:00",
   "summary": {
-    "total_people": 172,
+    "total_people": 180,
     "generations": 16,
     "earliest_year": 1569,
-    "confirmed": 131,
+    "confirmed": 139,
     "probable": 27,
     "candidate": 14,
     "revolutionary_war_patriots": 7,
-    "total_source_links": 392,
+    "total_source_links": 409,
     "paternal_generations": 7,
     "maternal_generations": 15
   },
@@ -72,7 +72,7 @@
       "relation": "Self",
       "branch": "core",
       "status": "confirmed",
-      "bio": "Starting point for this family tree, with brother Clayton Friedman. Dad's side runs left through Scott Alan Friedman for 7 confirmed generations to Martin Regan and Bridget Fogarty Regan. Mom's side runs right through Jenny Solberg across the documented maternal generations back to 1625 New Amsterdam, 1677 New York, and 1702 Maryland.",
+      "bio": "Starting point for this family tree, with brother Clayton Friedman. Dad's side runs left through Scott Alan Friedman for 7 confirmed generations to Martin Regan and Bridget Fogarty Regan, and Claudia Jeanne Walden's Walden, Wolfsheim, and Starr line runs left through 5 confirmed generations to Louis Wolfsheim and Sophie Wolfsheim. Mom's side runs right through Jenny Solberg across the documented maternal generations back to 1625 New Amsterdam, 1677 New York, and 1702 Maryland.",
       "sources": [],
       "parents": [
         "scott-alan-friedman",
@@ -212,7 +212,7 @@
       "relation": "Paternal Grandfather",
       "branch": "friedman",
       "status": "confirmed",
-      "bio": "Paternal grandfather of James and Clayton Friedman. Born April 3, 1950 in Suffern, Rockland County, New York, second of four children of Joseph Emanuel Friedman and Dorothy June Grieco. Raised in New Jersey, earned a B.S. in Hotel Administration from the University of Denver (where he met Claudia Jeanne Walden), and married her in Manhattan in 1973. Spent 15 years in hospitality management across Iowa, Florida, Ohio, and Oregon before settling in Salem in 1982. Served 21 years with Northwest Senior and Disability Services, retiring as Deputy Director.",
+      "bio": "Paternal grandfather of James and Clayton Friedman. Born April 3, 1950 in Suffern, Rockland County, New York, second of four children of Joseph Emanuel Friedman and Dorothy June Grieco. Raised in New Jersey, earned a B.S. in Hotel Administration from the University of Denver, where he met Claudia Jeanne Walden, and married her in Manhattan in 1973, NYC Marriage License 19502. Spent 15 years in hospitality management across Iowa, Florida, Ohio, and Oregon before settling in Salem in 1982. Served 21 years with Northwest Senior and Disability Services, retiring as Deputy Director.",
       "sources": [
         {
           "title": "Find a Grave #41750102 (Statesman Journal obituary, Sep 9, 2009)",
@@ -256,7 +256,7 @@
       "relation": "Paternal Grandmother",
       "branch": "walden",
       "status": "confirmed",
-      "bio": "Paternal grandmother of James and Clayton Friedman. Maiden name Walden confirmed by 1973 Manhattan NYC Marriage License #19502. Met Roger Alan Friedman while attending the University of Denver, lived in West Salem, Oregon from 1982 to 2017, and later relocated to Meridian, Idaho.",
+      "bio": "Paternal grandmother of James and Clayton Friedman. Born August 24, 1952, daughter of Robert L. Walden and Carol Natalie Starr. Maiden name Walden confirmed by 1973 Manhattan NYC Marriage License 19502. Met Roger Alan Friedman while attending the University of Denver, married him in Manhattan in 1973, lived in West Salem, Oregon from 1982 to 2017, and later relocated to Meridian, Idaho. Her middle name Jeanne is the namesake of her grandmother Jeanne Geller Starr.",
       "sources": [
         {
           "title": "NYC Marriage License Index 1950 to 1995 (Manhattan 1973, #19502)",
@@ -271,13 +271,305 @@
           "proves": "Names Claudia as Roger Alan Friedman's wife in the published family obituary."
         }
       ],
-      "parents": [],
+      "parents": [
+        "robert-l-walden",
+        "carol-natalie-starr"
+      ],
       "spouses": [
         "roger-alan-friedman"
       ],
       "children": [
         "scott-alan-friedman",
         "carley-starr-friedman-lowe"
+      ]
+    },
+    {
+      "id": "robert-l-walden",
+      "name": "Robert L. Walden",
+      "lifespan": "Born July 19, 1925",
+      "birth": "July 19, 1925, New York, New York",
+      "death": "",
+      "places": "New York, New York / 211 Central Park West, The Beresford, Manhattan, New York",
+      "generation": 3,
+      "relation": "Paternal Great Grandfather",
+      "branch": "walden",
+      "status": "confirmed",
+      "bio": "Paternal great grandfather of James and Clayton Friedman and father of Claudia Jeanne Walden Friedman. Born Robert L. Wolfshiem on July 19, 1925 in New York, New York, son of Sylvan Wolfsheim and Carolyn Marjorie Strauss, and legally changed his surname to Walden. He enlisted in the U.S. Army Air Corps on November 22, 1943, World War II enlistment 12225813. He married Carol Natalie Starr on February 27, 1949 at 115 Central Park West, The Majestic, Manhattan, with Rabbi Samuel M. Segal officiating, NYC Marriage License L-M-1949-0004221. The family lived at 211 Central Park West, The Beresford.",
+      "sources": [
+        {
+          "title": "NYC Marriage Index, Manhattan 1949, License 4221",
+          "type": "marriage_index",
+          "url": "https://archive.org/details/NYC_Marriage_Index_Manhattan_1949",
+          "proves": "Records the February 27, 1949 Manhattan marriage of Robert L. Walden, born Robert L. Wolfshiem, and Carol Natalie Starr at 115 Central Park West, officiated by Rabbi Samuel M. Segal."
+        },
+        {
+          "title": "NYC Marriage License Index 1950 to 1995 (Manhattan 1973, #19502)",
+          "type": "marriage_index",
+          "url": "https://archive.org/details/nycmarriageindex_1950-1995_data_xls",
+          "proves": "The 1973 marriage record of daughter Claudia Jeanne Walden connects the Walden family to Roger Alan Friedman."
+        }
+      ],
+      "parents": [
+        "sylvan-wolfsheim",
+        "carolyn-marjorie-strauss"
+      ],
+      "spouses": [
+        "carol-natalie-starr"
+      ],
+      "children": [
+        "claudia-jeanne-walden"
+      ]
+    },
+    {
+      "id": "carol-natalie-starr",
+      "name": "Carol Natalie Starr Walden",
+      "lifespan": "Born March 31, 1929",
+      "birth": "March 31, 1929, Brooklyn, New York",
+      "death": "",
+      "places": "Brooklyn, New York / 115 Central Park West, The Majestic, Manhattan, New York",
+      "generation": 3,
+      "relation": "Paternal Great Grandmother",
+      "branch": "starr",
+      "status": "confirmed",
+      "bio": "Paternal great grandmother of James and Clayton Friedman and mother of Claudia Jeanne Walden Friedman. Born Carol Natalie Starr on March 31, 1929 in Brooklyn, New York, daughter of Herman Starr and Jeanne Geller. At her 1949 marriage she lived at 115 Central Park West, The Majestic, Manhattan. She married Robert L. Walden on February 27, 1949 in Manhattan, license 4221, and later used the names Carol Walden and Carol Robbins. Her second marriage was to Edward Robbins in Manhattan in 1971, NYC Marriage License 15119. Edward Robbins is her second spouse.",
+      "sources": [
+        {
+          "title": "NYC Marriage Index, Manhattan 1949, License 4221",
+          "type": "marriage_index",
+          "url": "https://archive.org/details/NYC_Marriage_Index_Manhattan_1949",
+          "proves": "Records Carol Natalie Starr, residence 115 Central Park West, married Robert L. Walden on February 27, 1949 in Manhattan."
+        },
+        {
+          "title": "NYC Marriage License Index 1950 to 1995 (Manhattan 1971, #15119)",
+          "type": "marriage_index",
+          "url": "https://archive.org/details/nycmarriageindex_1950-1995_data_xls",
+          "proves": "Records the 1971 Manhattan marriage of Carol and Edward Robbins, license 15119."
+        },
+        {
+          "title": "Music Business, January 23, 1965, Herman Starr obituary",
+          "type": "newspaper_article",
+          "url": "https://www.worldradiohistory.com/Archive-All-Music/Music-Business/Music-Business-1965-01-23.pdf",
+          "proves": "Names Mrs. Carol Walden as a daughter of Herman Starr and Jeanne Geller."
+        }
+      ],
+      "parents": [
+        "herman-starr",
+        "jeanne-geller"
+      ],
+      "spouses": [
+        "robert-l-walden"
+      ],
+      "children": [
+        "claudia-jeanne-walden"
+      ]
+    },
+    {
+      "id": "sylvan-wolfsheim",
+      "name": "Sylvan Wolfsheim",
+      "lifespan": "about 1892 to 1946",
+      "birth": "about 1892",
+      "death": "1946, age 54",
+      "places": "New York / Maiden Lane, New York / Buffalo, New York / 211 Central Park West, The Beresford, Manhattan",
+      "generation": 4,
+      "relation": "Paternal 2nd Great Grandfather",
+      "branch": "wolfsheim",
+      "status": "confirmed",
+      "bio": "Paternal 2x great grandfather of James and Clayton Friedman and father of Robert L. Walden. Born about 1892, son of Louis Wolfsheim and Sophie Wolfsheim, and brother of Madeline Wolfsheim Mandel. The 1949 marriage license spells the surname Wolfshiem; New York Times, trade press, and the family monument use Wolfsheim. He was president of Wolfsheim and Sachs, the New York jewelry box and display manufacturing company, after earlier service as secretary and Brooklyn manager, with the Maiden Lane office and Buffalo factory. He married Carolyn Marjorie Strauss on July 27, 1922. He died in 1946 at age 54. The family lived at 211 Central Park West, The Beresford.",
+      "sources": [
+        {
+          "title": "The New York Times, August 13, 1922",
+          "type": "newspaper_article",
+          "url": "https://timesmachine.nytimes.com/timesmachine/1922/08/13/issue.html",
+          "proves": "Marriage announcement of Sylvan Wolfsheim and Carolyn Marjorie Strauss, married July 27, 1922."
+        },
+        {
+          "title": "Wolfsheim and Sachs trade card, 35 Maiden Lane",
+          "type": "trade_card",
+          "url": "https://www.kaplancollection.org/item/trade-card-for-wolfsheim-sachs-inc-e8017efa/",
+          "proves": "Documents Wolfsheim and Sachs, the New York jewelry trade firm established in 1888 at 35 Maiden Lane."
+        },
+        {
+          "title": "The Jewelers' Circular, 1908, Wolfsheim and Sachs advertisement",
+          "type": "trade_journal",
+          "url": "https://archive.org/details/jewelerscircula00unkngoog",
+          "proves": "Advertises Wolfsheim and Sachs as jewelry case and box manufacturers with offices at 35 Maiden Lane."
+        },
+        {
+          "title": "NYC Marriage Index, Manhattan 1949, License 4221",
+          "type": "marriage_index",
+          "url": "https://archive.org/details/NYC_Marriage_Index_Manhattan_1949",
+          "proves": "Names Sylvan Wolfshiem as father of Robert L. Walden."
+        }
+      ],
+      "parents": [
+        "louis-wolfsheim",
+        "sophie-wolfsheim"
+      ],
+      "spouses": [
+        "carolyn-marjorie-strauss"
+      ],
+      "children": [
+        "robert-l-walden"
+      ],
+      "highlightTag": "President of Wolfsheim and Sachs"
+    },
+    {
+      "id": "carolyn-marjorie-strauss",
+      "name": "Carolyn Marjorie Strauss Wolfsheim",
+      "lifespan": "Born in the USA",
+      "birth": "USA",
+      "death": "",
+      "places": "United States / New York",
+      "generation": 4,
+      "relation": "Paternal 2nd Great Grandmother",
+      "branch": "wolfsheim",
+      "status": "confirmed",
+      "bio": "Paternal 2x great grandmother of James and Clayton Friedman and mother of Robert L. Walden. Born in the United States. She married Sylvan Wolfsheim on July 27, 1922, announced in The New York Times on August 13, 1922, and later used the surnames Wolfsheim and Walden, as noted in The Exhibitor and Boxoffice in late 1948.",
+      "sources": [
+        {
+          "title": "The New York Times, August 13, 1922",
+          "type": "newspaper_article",
+          "url": "https://timesmachine.nytimes.com/timesmachine/1922/08/13/issue.html",
+          "proves": "Marriage announcement of Carolyn Marjorie Strauss and Sylvan Wolfsheim, married July 27, 1922."
+        },
+        {
+          "title": "NYC Marriage Index, Manhattan 1949, License 4221",
+          "type": "marriage_index",
+          "url": "https://archive.org/details/NYC_Marriage_Index_Manhattan_1949",
+          "proves": "Names Carolyn as mother of Robert L. Walden."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "sylvan-wolfsheim"
+      ],
+      "children": [
+        "robert-l-walden"
+      ]
+    },
+    {
+      "id": "herman-starr",
+      "name": "Herman Starr",
+      "lifespan": "1898 to 1965",
+      "birth": "September 15, 1898, USA",
+      "death": "January 7, 1965, Mount Sinai Hospital, New York, New York",
+      "places": "Camden, New Jersey / New York, New York",
+      "generation": 4,
+      "relation": "Paternal 2nd Great Grandfather",
+      "branch": "starr",
+      "status": "confirmed",
+      "bio": "Paternal 2x great grandfather of James and Clayton Friedman and father of Carol Natalie Starr. Born September 15, 1898. Billboard identifies him as a native of Camden, New Jersey. He started at Warner Bros. in 1920 as an accountant, rose to vice president of Warner Bros. Pictures, and became president of Music Publishers Holding Corporation, Warner Bros.' music publishing company. He was known as the strong man on the ASCAP board. He married Jeanne Geller. He died on January 7, 1965, age 66, at Mount Sinai Hospital in New York. Music Business dated the death January 8, 1965.",
+      "sources": [
+        {
+          "title": "Music Business, January 23, 1965, page 4",
+          "type": "newspaper_article",
+          "url": "https://www.worldradiohistory.com/Archive-All-Music/Music-Business/Music-Business-1965-01-23.pdf",
+          "proves": "Reports Herman Starr's death at age 66 at Mount Sinai Hospital, his Warner Bros. and Music Publishers Holding Corporation career, and his reputation as the strong man on the ASCAP board. Names his wife, the former Jeanne Geller, and daughter Mrs. Carol Walden."
+        },
+        {
+          "title": "Billboard, January 16, 1965, Herman Starr obituary",
+          "type": "newspaper_article",
+          "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/60s/1965/Billboard%201965-01-16.pdf",
+          "proves": "Reports that Herman Starr, president of Music Publishers Holding Corporation, died January 7, 1965, age 66, and names widow Jeanne Geller Starr and daughter Carol S. Walden."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "jeanne-geller"
+      ],
+      "children": [
+        "carol-natalie-starr"
+      ],
+      "highlightTag": "Warner Bros. music publishing president"
+    },
+    {
+      "id": "jeanne-geller",
+      "name": "Jeanne Geller Starr",
+      "lifespan": "Born in the USA",
+      "birth": "USA",
+      "death": "",
+      "places": "United States / New York, New York",
+      "generation": 4,
+      "relation": "Paternal 2nd Great Grandmother",
+      "branch": "starr",
+      "status": "confirmed",
+      "bio": "Paternal 2x great grandmother of James and Clayton Friedman and mother of Carol Natalie Starr. Born in the United States. She married Herman Starr. Their daughter Carol Natalie Starr was the mother of Claudia Jeanne Walden, whose middle name Jeanne is Jeanne Geller's namesake. The January 1965 Music Business notice names her as Herman Starr's widow, the former Jeanne Geller.",
+      "sources": [
+        {
+          "title": "Music Business, January 23, 1965, page 4",
+          "type": "newspaper_article",
+          "url": "https://www.worldradiohistory.com/Archive-All-Music/Music-Business/Music-Business-1965-01-23.pdf",
+          "proves": "Names Herman Starr's widow as the former Jeanne Geller and their daughter as Mrs. Carol Walden."
+        },
+        {
+          "title": "Billboard, January 16, 1965, Herman Starr obituary",
+          "type": "newspaper_article",
+          "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/60s/1965/Billboard%201965-01-16.pdf",
+          "proves": "Names Jeanne Geller Starr as Herman Starr's widow."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "herman-starr"
+      ],
+      "children": [
+        "carol-natalie-starr"
+      ]
+    },
+    {
+      "id": "louis-wolfsheim",
+      "name": "Louis Wolfsheim",
+      "lifespan": "1864 to 1919",
+      "birth": "December 2, 1864",
+      "death": "March 27, 1919",
+      "places": "New York",
+      "generation": 5,
+      "relation": "Paternal 3rd Great Grandfather",
+      "branch": "wolfsheim",
+      "status": "confirmed",
+      "bio": "Paternal 3x great grandfather of James and Clayton Friedman and father of Sylvan Wolfsheim and Madeline Wolfsheim Mandel. Born December 2, 1864. He married Sophie Wolfsheim. He died March 27, 1919. The family monument inscription, The New York Times of March 30, 1919, and The Jewelers' Circular of April 2, 1919 record his death.",
+      "sources": [
+        {
+          "title": "The New York Times, March 30, 1919",
+          "type": "newspaper_article",
+          "url": "https://timesmachine.nytimes.com/timesmachine/1919/03/30/issue.html",
+          "proves": "Obituary notice for Louis Wolfsheim, who died March 27, 1919."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "sophie-wolfsheim"
+      ],
+      "children": [
+        "sylvan-wolfsheim"
+      ]
+    },
+    {
+      "id": "sophie-wolfsheim",
+      "name": "Sophie Wolfsheim",
+      "lifespan": "1864 to 1936",
+      "birth": "July 15, 1864",
+      "death": "December 30, 1936",
+      "places": "New York",
+      "generation": 5,
+      "relation": "Paternal 3rd Great Grandmother",
+      "branch": "wolfsheim",
+      "status": "confirmed",
+      "bio": "Paternal 3x great grandmother of James and Clayton Friedman and mother of Sylvan Wolfsheim and Madeline Wolfsheim Mandel. Born July 15, 1864. She married Louis Wolfsheim. She died December 30, 1936. The family monument inscription and The New York Times of March 30, 1919 record her as Louis Wolfsheim's wife.",
+      "sources": [
+        {
+          "title": "The New York Times, March 30, 1919",
+          "type": "newspaper_article",
+          "url": "https://timesmachine.nytimes.com/timesmachine/1919/03/30/issue.html",
+          "proves": "Names Sophie Wolfsheim as the wife of Louis Wolfsheim in the March 30, 1919 notice."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "louis-wolfsheim"
+      ],
+      "children": [
+        "sylvan-wolfsheim"
       ]
     },
     {

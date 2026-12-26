@@ -13,6 +13,8 @@ export type FamilyBranch =
   | 'sidgmor'
   | 'bowman'
   | 'regan'
+  | 'wolfsheim'
+  | 'starr'
 
 export type FamilySide = 'center' | 'maternal' | 'paternal'
 

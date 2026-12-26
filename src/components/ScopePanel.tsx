@@ -28,7 +28,7 @@ export function ScopePanel({ onJump }: ScopePanelProps) {
     <div className="scope-panel">
       <p className="panel-lead">
         Mom&apos;s side starts from Jenny Solberg as generation 1. Open slots stay on the tree so
-        the missing work is visible. Dad&apos;s side is the confirmed Friedman, Grieco, Sidgmor, Bowman, and Regan line.
+        the missing work is visible. Dad&apos;s side is the confirmed Friedman, Grieco, Sidgmor, Bowman, Regan, Walden, Wolfsheim, and Starr line.
       </p>
       <section className="deeper-chains">
         <h3>Dad&apos;s side, generations 1 to {familyData.summary.paternal_generations ?? 7}</h3>

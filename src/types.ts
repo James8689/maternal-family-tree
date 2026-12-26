@@ -15,6 +15,9 @@ export type FamilyBranch =
   | 'regan'
   | 'wolfsheim'
   | 'starr'
+  | 'strauss'
+  | 'scales'
+  | 'rhoades'
 
 export type FamilySide = 'center' | 'maternal' | 'paternal'
 

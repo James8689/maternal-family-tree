@@ -1,14 +1,14 @@
 {
-  "generated_at_pt": "2026-12-24T19:01:46-08:00",
+  "generated_at_pt": "2026-12-26T00:00:00-08:00",
   "summary": {
-    "total_people": 180,
+    "total_people": 188,
     "generations": 16,
     "earliest_year": 1569,
-    "confirmed": 139,
+    "confirmed": 147,
     "probable": 27,
     "candidate": 14,
     "revolutionary_war_patriots": 7,
-    "total_source_links": 409,
+    "total_source_links": 451,
     "paternal_generations": 7,
     "maternal_generations": 15
   },
@@ -72,7 +72,7 @@
       "relation": "Self",
       "branch": "core",
       "status": "confirmed",
-      "bio": "Starting point for this family tree, with brother Clayton Friedman. Dad's side runs left through Scott Alan Friedman for 7 confirmed generations to Martin Regan and Bridget Fogarty Regan, and Claudia Jeanne Walden's Walden, Wolfsheim, and Starr line runs left through 5 confirmed generations to Louis Wolfsheim and Sophie Wolfsheim. Mom's side runs right through Jenny Solberg across the documented maternal generations back to 1625 New Amsterdam, 1677 New York, and 1702 Maryland.",
+      "bio": "Starting point for this family tree, with brother Clayton Friedman. Dad's side runs left through Scott Alan Friedman for 7 confirmed generations to Martin Regan and Bridget Fogarty Regan, and through the Bowman and Scales line to Halsey Bowman, Sarah McCann Bowman, and Mary Jane Banker Rhoades. Claudia Jeanne Walden's Walden, Wolfsheim, Starr, and Strauss line runs left through 5 confirmed generations to Louis Wolfsheim, Sophie Marx Wolfsheim, and Emil Strauss. Mom's side runs right through Jenny Solberg across the documented maternal generations back to 1625 New Amsterdam, 1677 New York, and 1702 Maryland.",
       "sources": [],
       "parents": [
         "scott-alan-friedman",
@@ -285,22 +285,40 @@
     },
     {
       "id": "robert-l-walden",
-      "name": "Robert L. Walden",
-      "lifespan": "Born July 19, 1925",
+      "name": "Robert Lewis Walden",
+      "lifespan": "1925 to 2002",
       "birth": "July 19, 1925, New York, New York",
-      "death": "",
-      "places": "New York, New York / 211 Central Park West, The Beresford, Manhattan, New York",
+      "death": "August 26, 2002",
+      "places": "New York, New York / 211 Central Park West, The Beresford, Manhattan / Phoenix, Arizona",
       "generation": 3,
       "relation": "Paternal Great Grandfather",
       "branch": "walden",
       "status": "confirmed",
-      "bio": "Paternal great grandfather of James and Clayton Friedman and father of Claudia Jeanne Walden Friedman. Born Robert L. Wolfshiem on July 19, 1925 in New York, New York, son of Sylvan Wolfsheim and Carolyn Marjorie Strauss, and legally changed his surname to Walden. He enlisted in the U.S. Army Air Corps on November 22, 1943, World War II enlistment 12225813. He married Carol Natalie Starr on February 27, 1949 at 115 Central Park West, The Majestic, Manhattan, with Rabbi Samuel M. Segal officiating, NYC Marriage License L-M-1949-0004221. The family lived at 211 Central Park West, The Beresford.",
+      "bio": "Paternal great grandfather of James and Clayton Friedman and father of Claudia Jeanne Walden Friedman. Born Robert Lewis Wolfsheim on July 19, 1925 in New York, New York, son of Sylvan M. Wolfsheim and Carolyn Marjorie Strauss. He legally changed his surname to Walden in 1943, as recorded on Manhattan Marriage License L-M-1949-0004221. He enlisted in the U.S. Army Air Corps on November 22, 1943, World War II enlistment 12225813. Late 1948 engagement notices in Showmen's Trade Review, The Exhibitor, and Boxoffice name him as the son of Mrs. Carolyn Walden and the late Sylvan Wolfsheim, and Showmen's Trade Review states that he was a senior at Lehigh University. He married Carol Natalie Starr on February 27, 1949 at 115 Central Park West, The Majestic, Manhattan, with Rabbi Samuel M. Segal officiating. The family lived at 211 Central Park West, The Beresford. He died August 26, 2002. A NARA Social Security death record gives his last residence as Phoenix, Arizona, ZIP 85012.",
       "sources": [
         {
-          "title": "NYC Marriage Index, Manhattan 1949, License 4221",
+          "title": "NYC Marriage Index, Manhattan 1949, License L-M-1949-0004221",
           "type": "marriage_index",
           "url": "https://archive.org/details/NYC_Marriage_Index_Manhattan_1949",
-          "proves": "Records the February 27, 1949 Manhattan marriage of Robert L. Walden, born Robert L. Wolfshiem, and Carol Natalie Starr at 115 Central Park West, officiated by Rabbi Samuel M. Segal."
+          "proves": "Records the February 27, 1949 Manhattan marriage of Robert L. Walden and Carol Natalie Starr at 115 Central Park West, and the 1943 legal change of his birth surname Wolfsheim to Walden."
+        },
+        {
+          "title": "Showmen's Trade Review, December 4, 1948",
+          "type": "trade_journal",
+          "url": "https://archive.org/details/showmenstraderev49lewi_0",
+          "proves": "Reports the engagement of Carol Natalie Starr to Robert L. Walden, son of Mrs. Carolyn Walden and the late Sylvan Wolfsheim, and states that Walden was a senior at Lehigh University."
+        },
+        {
+          "title": "The Exhibitor, December 8, 1948",
+          "type": "trade_journal",
+          "url": "https://archive.org/details/exhibitornov194841jaye",
+          "proves": "Reports that Mr. and Mrs. Herman Starr announced the engagement of Carol Natalie to Robert L. Walden, son of Mrs. Carolyn Walden and the late Sylvan Wolfsheim."
+        },
+        {
+          "title": "Boxoffice, December 4, 1948",
+          "type": "trade_journal",
+          "url": "https://archive.org/details/boxofficeoctdec15354unse",
+          "proves": "Reports the engagement of Carol Natalie Starr to Robert L. Walden, son of Mrs. Carolyn Walden and the late Sylvan Wolfsheim."
         },
         {
           "title": "NYC Marriage License Index 1950 to 1995 (Manhattan 1973, #19502)",
@@ -365,40 +383,46 @@
     },
     {
       "id": "sylvan-wolfsheim",
-      "name": "Sylvan Wolfsheim",
-      "lifespan": "about 1892 to 1946",
-      "birth": "about 1892",
-      "death": "1946, age 54",
+      "name": "Sylvan M. Wolfsheim",
+      "lifespan": "1892 to 1946",
+      "birth": "December 1, 1892, New York",
+      "death": "July 21, 1946",
       "places": "New York / Maiden Lane, New York / Buffalo, New York / 211 Central Park West, The Beresford, Manhattan",
       "generation": 4,
       "relation": "Paternal 2nd Great Grandfather",
       "branch": "wolfsheim",
       "status": "confirmed",
-      "bio": "Paternal 2x great grandfather of James and Clayton Friedman and father of Robert L. Walden. Born about 1892, son of Louis Wolfsheim and Sophie Wolfsheim, and brother of Madeline Wolfsheim Mandel. The 1949 marriage license spells the surname Wolfshiem; New York Times, trade press, and the family monument use Wolfsheim. He was president of Wolfsheim and Sachs, the New York jewelry box and display manufacturing company, after earlier service as secretary and Brooklyn manager, with the Maiden Lane office and Buffalo factory. He married Carolyn Marjorie Strauss on July 27, 1922. He died in 1946 at age 54. The family lived at 211 Central Park West, The Beresford.",
+      "bio": "Paternal 2x great grandfather of James and Clayton Friedman and father of Robert Lewis Walden. Born Sylvan M. Wolfsheim on December 1, 1892 in New York, son of Louis Wolfsheim and Sophie Marx Wolfsheim, and brother of Madeline C. (Wolfsheim) Mandel, born October 8, 1894 in New York. He worked as a traveling salesman from 1914, became secretary at the 1919 incorporation of Wolfsheim and Sachs, treasurer in 1922, and president by 1930. The firm made jewelry cases, boxes, trays, and displays, with the Maiden Lane office and Buffalo factory. He married Carolyn Marjorie Strauss on Thursday, July 27, 1922. He died July 21, 1946. The family lived at 211 Central Park West, The Beresford.",
       "sources": [
         {
           "title": "The New York Times, August 13, 1922",
           "type": "newspaper_article",
           "url": "https://timesmachine.nytimes.com/timesmachine/1922/08/13/issue.html",
-          "proves": "Marriage announcement of Sylvan Wolfsheim and Carolyn Marjorie Strauss, married July 27, 1922."
+          "proves": "Marriage announcement of Sylvan M. Wolfsheim and Carolyn Marjorie Strauss, married July 27, 1922."
+        },
+        {
+          "title": "The Jewelers' Circular, August 9, 1922",
+          "type": "trade_journal",
+          "url": "https://archive.org/details/sim_jck_1922-08-09_85_2",
+          "proves": "Announces the marriage of Sylvan M. Wolfsheim, treasurer of Wolfsheim and Sachs, 35 Maiden Lane, to Carolyn Marjorie Strauss, daughter of Mr. and Mrs. Emil Strauss, on Thursday, July 27."
         },
         {
           "title": "Wolfsheim and Sachs trade card, 35 Maiden Lane",
           "type": "trade_card",
           "url": "https://www.kaplancollection.org/item/trade-card-for-wolfsheim-sachs-inc-e8017efa/",
-          "proves": "Documents Wolfsheim and Sachs, the New York jewelry trade firm established in 1888 at 35 Maiden Lane."
+          "proves": "Documents Wolfsheim and Sachs, the New York jewelry trade firm established in 1888."
         },
         {
           "title": "The Jewelers' Circular, 1908, Wolfsheim and Sachs advertisement",
           "type": "trade_journal",
           "url": "https://archive.org/details/jewelerscircula00unkngoog",
-          "proves": "Advertises Wolfsheim and Sachs as jewelry case and box manufacturers with offices at 35 Maiden Lane."
+          "proves": "Advertises Wolfsheim and Sachs as jewelry case and box manufacturers."
         },
         {
-          "title": "NYC Marriage Index, Manhattan 1949, License 4221",
+          "title": "NYC Marriage Index, Manhattan 1949, License L-M-1949-0004221",
           "type": "marriage_index",
           "url": "https://archive.org/details/NYC_Marriage_Index_Manhattan_1949",
-          "proves": "Names Sylvan Wolfshiem as father of Robert L. Walden."
+          "proves": "Names Sylvan Wolfsheim as father of Robert L. Walden."
         }
       ],
       "parents": [
@@ -416,16 +440,22 @@
     {
       "id": "carolyn-marjorie-strauss",
       "name": "Carolyn Marjorie Strauss Wolfsheim",
-      "lifespan": "Born in the USA",
-      "birth": "USA",
+      "lifespan": "Born in New York City",
+      "birth": "New York City",
       "death": "",
-      "places": "United States / New York",
+      "places": "New York City / New York",
       "generation": 4,
       "relation": "Paternal 2nd Great Grandmother",
       "branch": "wolfsheim",
       "status": "confirmed",
-      "bio": "Paternal 2x great grandmother of James and Clayton Friedman and mother of Robert L. Walden. Born in the United States. She married Sylvan Wolfsheim on July 27, 1922, announced in The New York Times on August 13, 1922, and later used the surnames Wolfsheim and Walden, as noted in The Exhibitor and Boxoffice in late 1948.",
+      "bio": "Paternal 2x great grandmother of James and Clayton Friedman and mother of Robert Lewis Walden. Born in New York City, daughter of Mr. and Mrs. Emil Strauss. She married Sylvan M. Wolfsheim on July 27, 1922, announced in The Jewelers' Circular on August 9, 1922 and in The New York Times on August 13, 1922. She later remarried a Walden and was named Mrs. Carolyn Walden in the late 1948 engagement notices for her son Robert L. Walden.",
       "sources": [
+        {
+          "title": "The Jewelers' Circular, August 9, 1922",
+          "type": "trade_journal",
+          "url": "https://archive.org/details/sim_jck_1922-08-09_85_2",
+          "proves": "Names Carolyn Marjorie Strauss as daughter of Mr. and Mrs. Emil Strauss and records her July 27, 1922 marriage to Sylvan M. Wolfsheim."
+        },
         {
           "title": "The New York Times, August 13, 1922",
           "type": "newspaper_article",
@@ -433,13 +463,21 @@
           "proves": "Marriage announcement of Carolyn Marjorie Strauss and Sylvan Wolfsheim, married July 27, 1922."
         },
         {
-          "title": "NYC Marriage Index, Manhattan 1949, License 4221",
+          "title": "The Exhibitor, December 8, 1948",
+          "type": "trade_journal",
+          "url": "https://archive.org/details/exhibitornov194841jaye",
+          "proves": "Names Mrs. Carolyn Walden as mother of Robert L. Walden in the engagement notice."
+        },
+        {
+          "title": "NYC Marriage Index, Manhattan 1949, License L-M-1949-0004221",
           "type": "marriage_index",
           "url": "https://archive.org/details/NYC_Marriage_Index_Manhattan_1949",
           "proves": "Names Carolyn as mother of Robert L. Walden."
         }
       ],
-      "parents": [],
+      "parents": [
+        "emil-strauss"
+      ],
       "spouses": [
         "sylvan-wolfsheim"
       ],
@@ -520,20 +558,32 @@
       "id": "louis-wolfsheim",
       "name": "Louis Wolfsheim",
       "lifespan": "1864 to 1919",
-      "birth": "December 2, 1864",
+      "birth": "December 2, 1864, Manhattan, New York",
       "death": "March 27, 1919",
-      "places": "New York",
+      "places": "Manhattan, New York / 44 Maiden Lane / 789 West End Ave / Cypress Hills Cemetery, Brooklyn, New York",
       "generation": 5,
       "relation": "Paternal 3rd Great Grandfather",
       "branch": "wolfsheim",
       "status": "confirmed",
-      "bio": "Paternal 3x great grandfather of James and Clayton Friedman and father of Sylvan Wolfsheim and Madeline Wolfsheim Mandel. Born December 2, 1864. He married Sophie Wolfsheim. He died March 27, 1919. The family monument inscription, The New York Times of March 30, 1919, and The Jewelers' Circular of April 2, 1919 record his death.",
+      "bio": "Paternal 3x great grandfather of James and Clayton Friedman and father of Sylvan M. Wolfsheim and Madeline C. (Wolfsheim) Mandel. Born December 2, 1864 in Manhattan, New York. After public school he apprenticed in jewelry case and tray making with Ludwig Lehman, then at 122 Fulton Street. In May 1888 he founded his own business at 44 Maiden Lane. He later partnered with Elkan M. Sachs as Wolfsheim and Sachs, makers of jewelry cases, boxes, trays, and displays. He married Sophie Marx about 1891. He was a member of Mount Nebo Lodge of Masons and lived at 789 West End Ave. He died March 27, 1919. The funeral was held from 789 West End Ave, and he was buried in the Wolfsheim and Dreyfus family mausoleum at Cypress Hills Cemetery, Brooklyn, New York.",
       "sources": [
+        {
+          "title": "The Jewelers' Circular, April 2, 1919",
+          "type": "trade_journal",
+          "url": "https://archive.org/details/sim_jck_1919-04-02_78_9",
+          "proves": "Obituary of Louis Wolfsheim, born in Manhattan, founder of the Maiden Lane case business in 1888 after apprenticing with Ludwig Lehman, later partner of Elkan M. Sachs, husband of Sophie Marx, resident of 789 West End Ave, buried at Cypress Hills Cemetery, Brooklyn."
+        },
         {
           "title": "The New York Times, March 30, 1919",
           "type": "newspaper_article",
           "url": "https://timesmachine.nytimes.com/timesmachine/1919/03/30/issue.html",
-          "proves": "Obituary notice for Louis Wolfsheim, who died March 27, 1919."
+          "proves": "Death notice for Louis Wolfsheim, who died March 27, 1919."
+        },
+        {
+          "title": "Cypress Hills Cemetery, Brooklyn",
+          "type": "cemetery",
+          "url": "https://www.findagrave.com/cemetery/64319/cypress-hills-cemetery",
+          "proves": "Burial place of Louis Wolfsheim in the Wolfsheim and Dreyfus family mausoleum at Cypress Hills Cemetery, Brooklyn, New York."
         }
       ],
       "parents": [],
@@ -542,21 +592,28 @@
       ],
       "children": [
         "sylvan-wolfsheim"
-      ]
+      ],
+      "highlightTag": "Founded Wolfsheim and Sachs in 1888"
     },
     {
       "id": "sophie-wolfsheim",
-      "name": "Sophie Wolfsheim",
+      "name": "Sophie Marx Wolfsheim",
       "lifespan": "1864 to 1936",
       "birth": "July 15, 1864",
       "death": "December 30, 1936",
-      "places": "New York",
+      "places": "New York / 90 Riverside Drive, Manhattan, New York / Cypress Hills Cemetery, Brooklyn, New York",
       "generation": 5,
       "relation": "Paternal 3rd Great Grandmother",
       "branch": "wolfsheim",
       "status": "confirmed",
-      "bio": "Paternal 3x great grandmother of James and Clayton Friedman and mother of Sylvan Wolfsheim and Madeline Wolfsheim Mandel. Born July 15, 1864. She married Louis Wolfsheim. She died December 30, 1936. The family monument inscription and The New York Times of March 30, 1919 record her as Louis Wolfsheim's wife.",
+      "bio": "Paternal 3x great grandmother of James and Clayton Friedman and mother of Sylvan M. Wolfsheim and Madeline C. (Wolfsheim) Mandel. Born Sophie Marx on July 15, 1864. Louis Wolfsheim's April 2, 1919 Jewelers' Circular obituary names his wife as Miss Sophie Marx, sister of Charles Marx. Daughter Madeline C. Mandel's NARA NUMIDENT record confirms the maiden name Marx. She married Louis Wolfsheim about 1891. She served as a director of Wolfsheim and Sachs, Inc. and lived at 90 Riverside Drive in 1931, as listed in the Directory of Directors in the City of New York. She died December 30, 1936.",
       "sources": [
+        {
+          "title": "The Jewelers' Circular, April 2, 1919",
+          "type": "trade_journal",
+          "url": "https://archive.org/details/sim_jck_1919-04-02_78_9",
+          "proves": "Names Louis Wolfsheim's wife as Miss Sophie Marx, sister of Charles Marx, and records their son Sylvan and daughter Mrs. Charles Mandel."
+        },
         {
           "title": "The New York Times, March 30, 1919",
           "type": "newspaper_article",
@@ -570,6 +627,38 @@
       ],
       "children": [
         "sylvan-wolfsheim"
+      ]
+    },
+    {
+      "id": "emil-strauss",
+      "name": "Emil Strauss",
+      "lifespan": "Father of Carolyn Marjorie Strauss",
+      "birth": "",
+      "death": "",
+      "places": "New York",
+      "generation": 5,
+      "relation": "Paternal 3rd Great Grandfather",
+      "branch": "strauss",
+      "status": "confirmed",
+      "bio": "Paternal 3x great grandfather of James and Clayton Friedman and father of Carolyn Marjorie Strauss. The Jewelers' Circular of August 9, 1922 and The New York Times of August 13, 1922 name the bride as the daughter of Mr. and Mrs. Emil Strauss.",
+      "sources": [
+        {
+          "title": "The Jewelers' Circular, August 9, 1922",
+          "type": "trade_journal",
+          "url": "https://archive.org/details/sim_jck_1922-08-09_85_2",
+          "proves": "Names Carolyn Marjorie Strauss as the daughter of Mr. and Mrs. Emil Strauss."
+        },
+        {
+          "title": "The New York Times, August 13, 1922",
+          "type": "newspaper_article",
+          "url": "https://timesmachine.nytimes.com/timesmachine/1922/08/13/issue.html",
+          "proves": "Marriage announcement identifying Carolyn Marjorie Strauss as the daughter of Mr. and Mrs. Emil Strauss."
+        }
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "carolyn-marjorie-strauss"
       ]
     },
     {
@@ -726,13 +815,13 @@
       "name": "Helen V. Sidgmore Friedman",
       "lifespan": "about 1900 to 1940",
       "birth": "ca. 1900 to 1901, Suffern / Ramapo, Rockland County, New York",
-      "death": "September 1, 1940, Suffern, Rockland County, New York",
-      "places": "Suffern / Ramapo, Rockland County, New York",
+      "death": "September 1, 1940, Good Samaritan Hospital, Suffern, Rockland County, New York",
+      "places": "Suffern / Ramapo, Rockland County, New York / Airmont Cemetery, Suffern, New York",
       "generation": 4,
       "relation": "Paternal 2nd Great Grandmother",
       "branch": "sidgmor",
       "status": "confirmed",
-      "bio": "Paternal 2x great grandmother of James and Clayton Friedman. Born circa 1900 to 1901 into the Sidgmor/Sidgmore family of Suffern, Rockland County, New York, daughter of Joseph Emanuel Sidgmor and Elizabeth Sidgemore. Married Suffern businessman Emanuel D. Friedman on March 16, 1920 in Suffern, New York State Marriage Certificate 7612, and had five children (ages 7 to 20 in 1940). Died September 1, 1940 at Good Samaritan Hospital in Suffern at age 39 from injuries sustained in a head on collision on Route 59 in Airmont. The New York State Death Index records HELEN V FRIEDMAN, age 39, died September 1, 1940, Suffern, New York, certificate 54913.",
+      "bio": "Paternal 2x great grandmother of James and Clayton Friedman. Born circa 1900 to 1901 into the Sidgmor/Sidgmore family of Suffern, Rockland County, New York, daughter of Joseph Emanuel Sidgmor and Elizabeth Sidgemore. Married Suffern businessman Emanuel D. Friedman on March 16, 1920 in Suffern, New York State Marriage Certificate 7612, and had five children. Died September 1, 1940 at age 39 at Good Samaritan Hospital in Suffern following a Route 59 automobile collision. The New York State Death Index records certificate 54913. She was buried September 4, 1940 at Airmont Cemetery, Suffern, New York.",
       "sources": [
         {
           "title": "Rockland County Leader, Sept 5, 1940, p. 1",
@@ -757,6 +846,18 @@
           "type": "marriage_index",
           "url": "https://archive.org/details/New_York_State_Marriage_Index_1920",
           "proves": "Cross verified under Sidgmore, Helen V. and Friedman, Emanuel D. for the March 16, 1920 marriage in Suffern, Rockland County, New York."
+        },
+        {
+          "title": "Ramapo Valley Independent, September 5, 1940, burial notice",
+          "type": "newspaper_article",
+          "url": "https://news.hrvh.org/veridian/cgi-bin/senylrc-larc?a=d&d=larcindependent19400905",
+          "proves": "Reports Helen V. Friedman's death on September 1, 1940 and burial on September 4, 1940 at Airmont Cemetery, Suffern."
+        },
+        {
+          "title": "Airmont Cemetery, Suffern, New York",
+          "type": "cemetery",
+          "url": "https://www.findagrave.com/cemetery/183360/airmont-coptic-cemetery",
+          "proves": "Burial place of Helen V. Sidgmore Friedman, interred September 4, 1940."
         }
       ],
       "parents": [
@@ -773,27 +874,33 @@
     {
       "id": "pasquale-j-grieco",
       "name": "Pasquale J. \"Patsy\" Grieco",
-      "lifespan": "about 1894 to 1952",
-      "birth": "ca. 1894 to 1898, New York",
+      "lifespan": "1898 to 1952",
+      "birth": "January to August 1898, New York",
       "death": "August 2, 1952, Suffern, Rockland County, New York",
       "places": "New York / 16 Antrim Ave, Suffern, Rockland County, New York",
       "generation": 4,
       "relation": "Paternal 2nd Great Grandfather",
       "branch": "grieco",
       "status": "confirmed",
-      "bio": "Paternal 2x great grandfather of James and Clayton Friedman. Pasquale J. \"Patsy\" Grieco, also recorded as Joseph P. Grieco, was born about 1894 to 1898 in New York to parents both born in Italy. He was a World War I veteran and a garment cutter in a children's clothes manufactory. In the 1920 census he lived at 16 Antrim Ave in Suffern as son in law in William W. Bowman's household, and the 1950 census lists him at the same Suffern address. He married Gladys Annabell Bowman and was the father of Dorothy June Grieco Friedman. He died August 2, 1952 in Suffern, New York, age 54, New York State Death Index certificate 51552.",
+      "bio": "Paternal 2x great grandfather of James and Clayton Friedman. Pasquale J. \"Patsy\" Grieco, also recorded as Joseph P. Grieco, was born in New York to parents both born in Italy. The January 16, 1920 census of Suffern, ED 237, Sheet 6B, Line 66, lists him as age 21, born in New York, a cutter at an underwear factory, living at 16 Antrim Ave, which narrows his birth to January through August 1898. He was a World War I veteran and a garment cutter. He married Gladys Annabell Bowman on December 20, 1919 in Suffern, Rockland County, New York, New York State Marriage Index certificate 37879. He was the father of Dorothy June Grieco Friedman, and of Annabell Gladys Grieco, whose husband was Raymond Barnes, and of Gloria Ella Grieco, Suffern High School class of 1945, who married in May 1948. He died August 2, 1952 in Suffern, New York, age 54, New York State Death Index certificate 51552. The Ramapo Valley Independent published his obituary on August 14, 1952, page 2.",
       "sources": [
         {
-          "title": "NARA AAD NUMIDENT SS-5 of daughter Dorothy June Friedman",
+          "title": "NYS Marriage Index 1919, Cert #37879",
+          "type": "marriage_index",
+          "url": "https://archive.org/details/New_York_State_Marriage_Index_1919",
+          "proves": "Records the December 20, 1919 marriage of Pasquale Grieco and Gladys Annabell Bowman in Suffern, Rockland County, New York."
+        },
+        {
+          "title": "1920 U.S. Federal Census, Suffern, NY, ED 237, Sheet 6B, Line 66",
+          "type": "census",
+          "url": "https://archive.org/details/14thcensusofpopu1259unit/page/n406/mode/1up",
+          "proves": "January 16, 1920 enumeration: Pasquale Grieco, age 21, born in New York to Italian born parents, cutter at an underwear factory, living at 16 Antrim Ave."
+        },
+        {
+          "title": "NARA AAD NUMIDENT of daughter Dorothy June Friedman",
           "type": "social_security_application",
           "url": "https://aad.archives.gov/aad/record-detail.jsp?dt=3428&mtch=3&tf=F&q=FRIEDMAN+SUFFERN&bc=&rpp=100&pg=1&rid=3587566",
           "proves": "Names Pasquale J. Grieco as father of Dorothy June Friedman."
-        },
-        {
-          "title": "1920 U.S. Federal Census, Suffern, NY, ED 237, Sheet 6B",
-          "type": "census",
-          "url": "https://archive.org/details/14thcensusofpopu1259unit/page/n406/mode/1up",
-          "proves": "Places Patsy Grieco at 16 Antrim Ave, Suffern, as son in law in William W. Bowman's household."
         },
         {
           "title": "1950 U.S. Federal Census, Suffern, NY, ED 44-68, Sheet 3, Line 20",
@@ -806,6 +913,12 @@
           "type": "death_index",
           "url": "https://archive.org/details/reclaim-the-records-new-york-state-death-index-1880-1971",
           "proves": "Records the August 2, 1952 death of Pasquale Grieco in Suffern, New York, age 54, certificate 51552."
+        },
+        {
+          "title": "Ramapo Valley Independent, August 14, 1952, page 2",
+          "type": "obituary",
+          "url": "https://news.hrvh.org/veridian/cgi-bin/senylrc-larc?a=d&d=larcindependent19520814",
+          "proves": "Obituary of Pasquale Grieco, who died August 2, 1952."
         }
       ],
       "parents": [],
@@ -827,8 +940,14 @@
       "relation": "Paternal 2nd Great Grandmother",
       "branch": "grieco",
       "status": "confirmed",
-      "bio": "Paternal 2x great grandmother of James and Clayton Friedman. Gladys Annabell \"Annabelle\" Bowman was born about 1902 to 1903 in New York, daughter of William Wesley Bowman Jr. and Ella S. Scales. She married Patsy Grieco about 1918 to 1919. Their children include Annabell Gladys Grieco Barnes (born October 18, 1922), Dorothy June Grieco Friedman (born June 25, 1930), and Patricia Grieco (born about 1939 to 1940).",
+      "bio": "Paternal 2x great grandmother of James and Clayton Friedman. Gladys Annabell \"Annabelle\" Bowman was born about 1902 to 1903 in New York, daughter of William Wesley Bowman Jr. and Ella S. Scales. She married Pasquale J. Grieco on December 20, 1919 in Suffern, Rockland County, New York, New York State Marriage Index certificate 37879. Their children include Annabell Gladys Grieco, who married Raymond Barnes, Dorothy June Grieco Friedman (born June 25, 1930), Gloria Ella Grieco (Suffern High School 1945, married May 1948), and Patricia Grieco (born about 1939 to 1940).",
       "sources": [
+        {
+          "title": "NYS Marriage Index 1919, Cert #37879",
+          "type": "marriage_index",
+          "url": "https://archive.org/details/New_York_State_Marriage_Index_1919",
+          "proves": "Records the December 20, 1919 marriage of Gladys Annabell Bowman and Pasquale Grieco in Suffern, Rockland County, New York."
+        },
         {
           "title": "NARA AAD NUMIDENT SS-5 of daughter Dorothy June Friedman",
           "type": "social_security_application",
@@ -870,7 +989,7 @@
       "relation": "Paternal 3rd Great Grandfather",
       "branch": "sidgmor",
       "status": "confirmed",
-      "bio": "Paternal 3x great grandfather of James and Clayton Friedman and namesake of his grandson Joseph Emanuel Friedman. Born May 24, 1874 in Suffern, Rockland County, New York to Samuel Sidgmor and Annie Regan. In the 1900 census he was an insurance clerk in Suffern, married to Elizabeth Sidgemore. Identified as father of Helen V. Sidgmore Friedman in the September 5, 1940 Rockland County Leader obituary and Ramapo Valley Independent Card of Thanks. He later married German born Gertrude A., born September 14, 1885, who survived him as widow in 1953. Died February 2, 1953 in Suffern at age 78.",
+      "bio": "Paternal 3x great grandfather of James and Clayton Friedman and namesake of his grandson Joseph Emanuel Friedman. Born May 24, 1874 in Suffern, Rockland County, New York to Samuel Sidgmor and Annie Regan. In the 1900 census he was an insurance clerk in Suffern, married to Elizabeth Sidgemore. Identified as father of Helen V. Sidgmore Friedman in the September 5, 1940 Rockland County Leader obituary and Ramapo Valley Independent Card of Thanks. He later married German born Gertrude A., born September 14, 1885, who survived him as widow in 1953. Died February 2, 1953 at age 78 in Suffern, New York, New York State Death Index 1951 to 1956 certificate 12014.",
       "sources": [
         {
           "title": "NARA AAD NUMIDENT Claim (Joseph Emanuel Sidgmor)",
@@ -885,10 +1004,10 @@
           "proves": "Identifies Joseph Emanuel Sidgmor as father of Helen V. Sidgmor(e) Friedman."
         },
         {
-          "title": "NYS Death Index (1953, Cert #12014)",
+          "title": "NYS Death Index 1951 to 1956, Cert #12014",
           "type": "death_index",
-          "url": "https://archive.org/details/New_York_State_Death_Index_-_collected_data_files_-_1880-2017",
-          "proves": "New York State death index entry for Joseph Sidgmor in 1953, certificate 12014."
+          "url": "https://archive.org/details/reclaim-the-records-new-york-state-death-index-1880-1971",
+          "proves": "Records the February 2, 1953 death of Joseph Emanuel Sidgmor in Suffern, New York, age 78, certificate 12014."
         },
         {
           "title": "1900 U.S. Federal Census, Suffern Village, Ramapo, Rockland County, NY, ED 76, Sheet 16B, lines 78 to 79",
@@ -959,7 +1078,7 @@
       "relation": "Paternal 4th Great Grandmother",
       "branch": "sidgmor",
       "status": "confirmed",
-      "bio": "Paternal 4x great grandmother of James and Clayton Friedman. Annie \"Nancy\" Regan was born about 1844 to 1846 in Ireland, daughter of Martin Regan and Bridget Fogarty. She married Samuel Sidgemore about 1873 and had 6 children: Alice Thompson, Joseph Emanuel, Lizzie A., Samuel Jr., Mary, and Katie, who died in 1893. She outlived her husband by more than three decades and lived to age 96, dying January 28, 1941 in Suffern, New York, New York State Death Index certificate 5825.",
+      "bio": "Paternal 4x great grandmother of James and Clayton Friedman. Annie \"Nancy\" Regan was born about 1844 to 1846 in Ireland, daughter of Martin Regan and Bridget Fogarty. She married Samuel Sidgemore about 1873 and had 6 children: Alice Thompson, Joseph Emanuel, Lizzie A., Samuel Jr., Mary, and Katie, who died in 1893. She outlived her husband by more than three decades and died January 28, 1941 at age 96 in Suffern, New York, New York State Death Index certificate 5825.",
       "sources": [
         {
           "title": "1900 U.S. Federal Census, Suffern, NY, ED 76, Sheet 16B",
@@ -995,21 +1114,27 @@
     {
       "id": "elizabeth-sidgemore",
       "name": "Elizabeth (___) Sidgemore",
-      "lifespan": "Born October 1879",
+      "lifespan": "1879 to 1903",
       "birth": "October 1879, New York",
-      "death": "",
+      "death": "June 17, 1903, Suffern, Rockland County, New York",
       "places": "New York / Suffern, Rockland County, New York",
       "generation": 5,
       "relation": "Paternal 3rd Great Grandmother",
       "branch": "sidgmor",
       "status": "confirmed",
-      "bio": "Paternal 3x great grandmother of James and Clayton Friedman and mother of Helen V. Sidgmore. Born October 1879 in New York, with both parents born in New York. The 1900 census lists her as age 20, married 0 years to Joseph Emanuel Sidgemore, an insurance clerk in Suffern.",
+      "bio": "Paternal 3x great grandmother of James and Clayton Friedman and mother of Helen V. Sidgmore. Born October 1879 in New York, with both parents born in New York. The 1900 census lists her as age 20, married to Joseph Emanuel Sidgemore, an insurance clerk in Suffern. She died June 17, 1903 in Suffern, Rockland County, New York. The New York State Death Index 1900 to 1905 records certificate 23759, indexed as Eliza Sedgsmore.",
       "sources": [
         {
           "title": "1900 U.S. Federal Census, Suffern Village, Ramapo, Rockland County, NY, ED 76, Sheet 16B, lines 78 to 79",
           "type": "census",
           "url": "https://archive.org/details/12thcensusofpopu1155unit/page/n728/mode/1up",
           "proves": "Enumerates Elizabeth Sidgemore, age 20, born October 1879 in New York, married 0 years to Joseph Emanuel Sidgemore."
+        },
+        {
+          "title": "NYS Death Index 1900 to 1905, Cert #23759 (Eliza Sedgsmore)",
+          "type": "death_index",
+          "url": "https://archive.org/details/reclaim-the-records-new-york-state-death-index-1880-1971",
+          "proves": "Records the June 17, 1903 death in Suffern, Rockland County, New York, indexed as Eliza Sedgsmore, certificate 23759."
         }
       ],
       "parents": [],
@@ -1023,16 +1148,22 @@
     {
       "id": "william-wesley-bowman-jr",
       "name": "William Wesley Bowman Jr.",
-      "lifespan": "about 1873 to 1928",
-      "birth": "ca. 1873 to 1874, New York",
+      "lifespan": "1874 to 1928",
+      "birth": "January 11, 1874, New York",
       "death": "April 1, 1928, Suffern, Rockland County, New York",
       "places": "New York / 16 Antrim Ave, Suffern, Rockland County, New York",
       "generation": 5,
       "relation": "Paternal 3rd Great Grandfather",
       "branch": "bowman",
       "status": "confirmed",
-      "bio": "Paternal 3x great grandfather of James and Clayton Friedman and father of Gladys Annabell Bowman Grieco. Born about 1873 to 1874 in New York. He worked as an Erie Railroad shop machinist in the 1910 census and as a bookkeeper in the 1920 census at 16 Antrim Ave, Suffern. He and Ella S. Scales helped raise their orphaned grandson William C. Straut after their daughter Mildred died in 1918. He died April 1, 1928 in Suffern, New York, New York State Death Index certificate 26581.",
+      "bio": "Paternal 3x great grandfather of James and Clayton Friedman and father of Gladys Annabell Bowman Grieco. Born January 11, 1874 in New York, son of William Wesley Bowman Sr. and Eliza B. Carpenter Bowman of Port Jervis, Orange County, New York. He married Ella S. Scales on April 14, 1895 in Port Jervis, New York, New York State Marriage Certificate 6519. He worked as an Erie Railroad shop machinist in the 1910 census and as a bookkeeper in the 1920 census at 16 Antrim Ave, Suffern. He and Ella helped raise their orphaned grandson William C. Straut after their daughter Mildred died in 1918. He died April 1, 1928 in Suffern, New York, New York State Death Certificate 26581.",
       "sources": [
+        {
+          "title": "NYS Marriage Index 1895, Cert #6519",
+          "type": "marriage_index",
+          "url": "https://archive.org/details/New_York_State_Marriage_Index_1895",
+          "proves": "Records the April 14, 1895 marriage of William Wesley Bowman Jr. and Ella S. Scales in Port Jervis, New York, certificate 6519."
+        },
         {
           "title": "1910 U.S. Federal Census, Suffern Village, ED 122, Sheet 12B, Lines 84 to 89",
           "type": "census",
@@ -1056,9 +1187,18 @@
           "type": "death_index",
           "url": "https://archive.org/details/reclaim-the-records-new-york-state-death-index-1880-1971",
           "proves": "Records the April 1, 1928 death of William Wesley Bowman in Suffern, New York, certificate 26581."
+        },
+        {
+          "title": "Find a Grave #136416366, Eliza B. Carpenter Bowman",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/136416366/eliza-b-bowman",
+          "proves": "Names William Wesley Bowman Jr., 1874 to 1928, as a son of Eliza B. Carpenter Bowman and William Wesley Bowman of Port Jervis."
         }
       ],
-      "parents": [],
+      "parents": [
+        "william-wesley-bowman-sr",
+        "eliza-b-carpenter"
+      ],
       "spouses": [
         "ella-s-scales"
       ],
@@ -1070,16 +1210,22 @@
     {
       "id": "ella-s-scales",
       "name": "Ella S. Scales Bowman",
-      "lifespan": "about 1877 to 1963",
-      "birth": "ca. 1877 to 1878, New York",
+      "lifespan": "1877 to 1963",
+      "birth": "June 20, 1877, Port Jervis, Orange County, New York",
       "death": "February 26, 1963, Suffern, Rockland County, New York",
-      "places": "New York / Suffern, Rockland County, New York / Airmont Coptic Cemetery, Airmont, New York",
+      "places": "Port Jervis, Orange County, New York / Suffern, Rockland County, New York / Airmont Coptic Cemetery, Airmont, New York",
       "generation": 5,
       "relation": "Paternal 3rd Great Grandmother",
       "branch": "bowman",
       "status": "confirmed",
-      "bio": "Paternal 3x great grandmother of James and Clayton Friedman and mother of Gladys Annabell Bowman Grieco. Born about 1877 to 1878 in New York, maiden surname Scales. She married William Wesley Bowman Jr. Their children included George T., Mildred H. Bowman Straut (1899 to December 28, 1918), Gladys Annabell, and William Russell Bowman (1906 to 1968). Mildred died at 19 during the 1918 flu pandemic, and William and Ella helped raise her infant son William C. Straut. Ella died February 26, 1963 in Suffern, New York, age 85, New York State Death Index certificate 14453, and was buried at Airmont Coptic Cemetery in Airmont, New York.",
+      "bio": "Paternal 3x great grandmother of James and Clayton Friedman and mother of Gladys Annabell Bowman Grieco. Born June 20, 1877 in Port Jervis, Orange County, New York, maiden surname Scales, daughter of William W. Scales and Josephine Rhoades Scales. She married William Wesley Bowman Jr. on April 14, 1895 in Port Jervis, New York State Marriage Certificate 6519. Their children included George T., Mildred H. Bowman Straut (1899 to December 28, 1918), Gladys Annabell, and William Russell Bowman (1906 to 1968). Mildred died at 19 during the 1918 flu pandemic, and William and Ella helped raise her infant son William C. Straut. Ella died February 26, 1963 in Suffern, New York, age 85, New York State Death Index certificate 14453, and was buried at Airmont Coptic Cemetery in Airmont, New York.",
       "sources": [
+        {
+          "title": "NYS Marriage Index 1895, Cert #6519",
+          "type": "marriage_index",
+          "url": "https://archive.org/details/New_York_State_Marriage_Index_1895",
+          "proves": "Records the April 14, 1895 marriage of Ella S. Scales and William Wesley Bowman Jr. in Port Jervis, New York, certificate 6519."
+        },
         {
           "title": "Find a Grave #8344016, Mildred H. Bowman Straut",
           "type": "cemetery_memorial",
@@ -1099,12 +1245,306 @@
           "proves": "Records the February 26, 1963 death of Ella Bowman in Suffern, New York, age 85, certificate 14453."
         }
       ],
-      "parents": [],
+      "parents": [
+        "william-w-scales",
+        "josephine-rhoades"
+      ],
       "spouses": [
         "william-wesley-bowman-jr"
       ],
       "children": [
         "gladys-a-bowman"
+      ]
+    },
+    {
+      "id": "william-wesley-bowman-sr",
+      "name": "William Wesley Bowman Sr.",
+      "lifespan": "1850 to 1918",
+      "birth": "February 1850, Sussex County, New Jersey",
+      "death": "July 7 to 8, 1918, Port Jervis, Orange County, New York",
+      "places": "Sussex County, New Jersey / Port Jervis, Orange County, New York / Ball St / Hammond St / Laurel Grove Cemetery, Port Jervis",
+      "generation": 6,
+      "relation": "Paternal 4th Great Grandfather",
+      "branch": "bowman",
+      "status": "confirmed",
+      "bio": "Paternal 4x great grandfather of James and Clayton Friedman and father of William Wesley Bowman Jr. Born February 1850 in Sussex County, New Jersey, son of Halsey Bowman and Sarah McCann Bowman. An Erie Railroad car inspector in Port Jervis, Orange County, New York. The 1880 census lists the household on Ball Street, Port Jervis, ED 12, Sheet 16. The 1900 census lists the household on Hammond Street, Port Jervis, ED 9, Sheet 12A, married 29 years to Eliza B. Carpenter, whom he married in 1871. He died July 7 to 8, 1918 in Port Jervis, New York State Death Certificate 42423. Find a Grave records burial at Laurel Grove Cemetery, Port Jervis, plot 106 Section F.",
+      "sources": [
+        {
+          "title": "1880 U.S. Federal Census, Port Jervis, Orange County, NY, ED 12, Sheet 16, Ball St",
+          "type": "census",
+          "url": "https://archive.org/details/10thcensus0910unit",
+          "proves": "1880 census of Port Jervis, Orange County, New York, ED 12, Sheet 16, Ball Street, listing William Wesley Bowman Sr., railroad laborer, in the Bowman household. Orange County EDs 1 to 25 are on NARA reel 910."
+        },
+        {
+          "title": "1900 U.S. Federal Census, Port Jervis, Orange County, NY, ED 9, Sheet 12A, Hammond St",
+          "type": "census",
+          "url": "https://archive.org/details/12thcensusofpopu1140unit",
+          "proves": "1900 census of Port Jervis, Orange County, New York, ED 9, Sheet 12A, Hammond Street, listing William Wesley Bowman married 29 years. Orange County ED 9 is on NARA reel 1140."
+        },
+        {
+          "title": "Find a Grave, Laurel Grove Cemetery, William Wesley Bowman, 1850 to 1918",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/cemetery/65065/laurel-grove-cemetery",
+          "proves": "Find a Grave records William Wesley Bowman, 1850 to July 8, 1918, buried at Laurel Grove Cemetery, Port Jervis, plot 106 Section F, the same plot named on Eliza B. Carpenter Bowman's memorial."
+        },
+        {
+          "title": "Find a Grave #136416366, Eliza B. Carpenter Bowman",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/136416366/eliza-b-bowman",
+          "proves": "Names William Wesley Bowman, 1850 to 1918, as husband of Eliza B. Carpenter Bowman and father of William Wesley Bowman Jr."
+        },
+        {
+          "title": "NYS Death Index, Cert #42423",
+          "type": "death_index",
+          "url": "https://archive.org/details/reclaim-the-records-new-york-state-death-index-1880-1971",
+          "proves": "Records the July 1918 death of William Wesley Bowman in Port Jervis, New York, certificate 42423."
+        }
+      ],
+      "parents": [
+        "halsey-bowman",
+        "sarah-mccann"
+      ],
+      "spouses": [
+        "eliza-b-carpenter"
+      ],
+      "children": [
+        "william-wesley-bowman-jr"
+      ],
+      "highlightTag": "Erie Railroad car inspector"
+    },
+    {
+      "id": "eliza-b-carpenter",
+      "name": "Eliza B. Carpenter Bowman",
+      "lifespan": "1850 to 1915",
+      "birth": "April 1850, New York or Pennsylvania",
+      "death": "November 27, 1915, Port Jervis, Orange County, New York",
+      "places": "Port Jervis, Orange County, New York / Laurel Grove Cemetery, Port Jervis",
+      "generation": 6,
+      "relation": "Paternal 4th Great Grandmother",
+      "branch": "bowman",
+      "status": "confirmed",
+      "bio": "Paternal 4x great grandmother of James and Clayton Friedman and mother of William Wesley Bowman Jr. Eliza B. Carpenter Bowman was born in April 1850 in New York or Pennsylvania and married William Wesley Bowman Sr. in 1871. She appears with her husband on the 1880 census at Ball Street and the 1900 census at Hammond Street, Port Jervis. She died November 27, 1915 in Port Jervis, New York, New York State Death Certificate 66131. Find a Grave memorial 136416366 records her burial at Laurel Grove Cemetery, Port Jervis, plot 106 Section F, and names son William Wesley Bowman Jr.",
+      "sources": [
+        {
+          "title": "1880 U.S. Federal Census, Port Jervis, Orange County, NY, ED 12, Sheet 16, Ball St",
+          "type": "census",
+          "url": "https://archive.org/details/10thcensus0910unit",
+          "proves": "1880 census of Port Jervis, ED 12, Sheet 16, Ball Street, listing Eliza Bowman in the William Wesley Bowman household."
+        },
+        {
+          "title": "1900 U.S. Federal Census, Port Jervis, Orange County, NY, ED 9, Sheet 12A, Hammond St",
+          "type": "census",
+          "url": "https://archive.org/details/12thcensusofpopu1140unit",
+          "proves": "1900 census of Port Jervis, ED 9, Sheet 12A, Hammond Street, listing Eliza in the Bowman household, married 29 years."
+        },
+        {
+          "title": "Find a Grave #136416366, Eliza B. Carpenter Bowman",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/136416366/eliza-b-bowman",
+          "proves": "Records Eliza B. Carpenter Bowman, born 1850, died November 1915, buried at Laurel Grove Cemetery, Port Jervis, wife of W. W. Bowman and mother of William Wesley Bowman Jr."
+        },
+        {
+          "title": "NYS Death Index, Cert #66131",
+          "type": "death_index",
+          "url": "https://archive.org/details/reclaim-the-records-new-york-state-death-index-1880-1971",
+          "proves": "Records the November 27, 1915 death of Eliza Bowman in Port Jervis, New York, certificate 66131."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "william-wesley-bowman-sr"
+      ],
+      "children": [
+        "william-wesley-bowman-jr"
+      ]
+    },
+    {
+      "id": "william-w-scales",
+      "name": "William W. Scales",
+      "lifespan": "1848 to 1924",
+      "birth": "about 1848, New York",
+      "death": "October 8, 1924, Port Jervis, Orange County, New York",
+      "places": "Port Jervis, Orange County, New York / Laurel Grove Cemetery, Port Jervis",
+      "generation": 6,
+      "relation": "Paternal 4th Great Grandfather",
+      "branch": "scales",
+      "status": "confirmed",
+      "bio": "Paternal 4x great grandfather of James and Clayton Friedman and father of Ella S. Scales Bowman. Born about 1848 in New York, with parents born in Ireland. He worked as a hostler in Port Jervis, Orange County, New York. The 1880 census confirms the Scales household in Port Jervis. He died October 8, 1924 in Port Jervis, New York State Death Certificate 57244. Find a Grave records burial at Laurel Grove Cemetery, Port Jervis, plot 15 Section A, and Josephine Rhoades Scales's memorial names him as her spouse.",
+      "sources": [
+        {
+          "title": "1880 U.S. Federal Census, Port Jervis, Orange County, NY",
+          "type": "census",
+          "url": "https://archive.org/details/10thcensus0910unit",
+          "proves": "1880 census of Port Jervis, Orange County, New York, listing William W. Scales, with parents born in Ireland. Orange County EDs 1 to 25 are on NARA reel 910."
+        },
+        {
+          "title": "Find a Grave #132698631, Josephine Rhoades Scales",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/132698631/josephine-scales",
+          "proves": "Names William Scales, 1848 to 1924, as spouse of Josephine Rhoades Scales, married 1871."
+        },
+        {
+          "title": "Find a Grave, Laurel Grove Cemetery, William Scales, 1848 to 1924",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/cemetery/65065/laurel-grove-cemetery",
+          "proves": "Find a Grave records William Scales, 1848 to October 8, 1924, buried at Laurel Grove Cemetery, Port Jervis, plot 15 Section A."
+        },
+        {
+          "title": "NYS Death Index, Cert #57244",
+          "type": "death_index",
+          "url": "https://archive.org/details/reclaim-the-records-new-york-state-death-index-1880-1971",
+          "proves": "Records the October 8, 1924 death of William Scales in Port Jervis, New York, certificate 57244."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "josephine-rhoades"
+      ],
+      "children": [
+        "ella-s-scales"
+      ],
+      "highlightTag": "Port Jervis hostler"
+    },
+    {
+      "id": "josephine-rhoades",
+      "name": "Josephine Rhoades Scales",
+      "lifespan": "1854 to 1906",
+      "birth": "1854, New York",
+      "death": "December 23, 1906, Port Jervis, Orange County, New York",
+      "places": "Port Jervis, Orange County, New York / Laurel Grove Cemetery, Port Jervis",
+      "generation": 6,
+      "relation": "Paternal 4th Great Grandmother",
+      "branch": "scales",
+      "status": "confirmed",
+      "bio": "Paternal 4x great grandmother of James and Clayton Friedman and mother of Ella S. Scales Bowman. Josephine Rhoades Scales was born in 1854 in New York, daughter of Mary Jane Banker Rhoades, and died December 23, 1906 in Port Jervis, Orange County, New York. The 1880 census confirms the Scales household in Port Jervis. The New York State Death Index records certificate 53128. Find a Grave memorial 132698631 records her burial at Laurel Grove Cemetery, Port Jervis, plot A lot 15, and names her mother Mary Jane Banker Rhoades.",
+      "sources": [
+        {
+          "title": "1880 U.S. Federal Census, Port Jervis, Orange County, NY",
+          "type": "census",
+          "url": "https://archive.org/details/10thcensus0910unit",
+          "proves": "1880 census of Port Jervis, Orange County, New York, listing Josephine in the Scales household."
+        },
+        {
+          "title": "NYS Death Index 1906 to 1910, Cert #53128",
+          "type": "death_index",
+          "url": "https://archive.org/details/reclaim-the-records-new-york-state-death-index-1880-1971",
+          "proves": "Records the December 23, 1906 death of Josephine Scales in Port Jervis, Orange County, New York, certificate 53128."
+        },
+        {
+          "title": "Find a Grave #132698631, Josephine Rhoades Scales",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/132698631/josephine-scales",
+          "proves": "Records Josephine Rhoades Scales, born 1854, died 1906, buried at Laurel Grove Cemetery, Port Jervis, spouse of William Scales."
+        }
+      ],
+      "parents": [
+        "mary-jane-banker-rhoades"
+      ],
+      "spouses": [
+        "william-w-scales"
+      ],
+      "children": [
+        "ella-s-scales"
+      ]
+    },
+    {
+      "id": "halsey-bowman",
+      "name": "Halsey Bowman",
+      "lifespan": "about 1815 to about 1865",
+      "birth": "about 1815, New Jersey",
+      "death": "about 1865",
+      "places": "New Jersey / Sparrow Bush, Orange County, New York / Sparrowbush Pine Hill Cemetery, Sparrow Bush, New York",
+      "generation": 7,
+      "relation": "Paternal 5th Great Grandfather",
+      "branch": "bowman",
+      "status": "confirmed",
+      "bio": "Paternal 5x great grandfather of James and Clayton Friedman and father of William Wesley Bowman Sr. Born about 1815 in New Jersey. He married Sarah McCann in 1839. He died about 1865 and was buried at Sparrowbush Pine Hill Cemetery, Sparrow Bush, New York.",
+      "sources": [
+        {
+          "title": "Sparrowbush Pine Hill Cemetery, Sparrow Bush, New York",
+          "type": "cemetery",
+          "url": "https://www.findagrave.com/cemetery/65645/sparrowbush-pine-hill-cemetery",
+          "proves": "Burial place of Halsey Bowman at Sparrowbush Pine Hill Cemetery, Sparrow Bush, Orange County, New York."
+        },
+        {
+          "title": "Find a Grave, Sarah McCann Aumick, Sparrowbush Pine Hill Cemetery",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/cemetery/65645/sparrowbush-pine-hill-cemetery",
+          "proves": "Sarah McCann, later Aumick, is buried at Sparrowbush Pine Hill Cemetery and is the wife Halsey Bowman married in 1839."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "sarah-mccann"
+      ],
+      "children": [
+        "william-wesley-bowman-sr"
+      ]
+    },
+    {
+      "id": "sarah-mccann",
+      "name": "Sarah McCann Bowman Aumick",
+      "lifespan": "about 1820 to 1887",
+      "birth": "about 1820, New York",
+      "death": "February 5, 1887, Sparrow Bush, Orange County, New York",
+      "places": "New York / Sparrow Bush, Orange County, New York / Sparrowbush Pine Hill Cemetery, Sparrow Bush, New York",
+      "generation": 7,
+      "relation": "Paternal 5th Great Grandmother",
+      "branch": "bowman",
+      "status": "confirmed",
+      "bio": "Paternal 5x great grandmother of James and Clayton Friedman and mother of William Wesley Bowman Sr. Sarah McCann was born about 1820 in New York. She married Halsey Bowman in 1839 and later remarried Abraham Aumick in 1872. She died February 5, 1887 in Sparrow Bush, New York, New York State Death Certificate 3657, and was buried at Sparrowbush Pine Hill Cemetery, Sparrow Bush, New York.",
+      "sources": [
+        {
+          "title": "NYS Death Index, Cert #3657",
+          "type": "death_index",
+          "url": "https://archive.org/details/reclaim-the-records-new-york-state-death-index-1880-1971",
+          "proves": "Records the February 5, 1887 death of Sarah Aumick in Sparrow Bush, New York, certificate 3657."
+        },
+        {
+          "title": "Find a Grave, Sarah McCann Aumick, 1820 to 1887",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/cemetery/65645/sparrowbush-pine-hill-cemetery",
+          "proves": "Find a Grave records Sarah McCann Aumick, 1820 to February 5, 1887, buried at Sparrowbush Pine Hill Cemetery, Sparrow Bush, Old Section Lot 022."
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        "halsey-bowman"
+      ],
+      "children": [
+        "william-wesley-bowman-sr"
+      ]
+    },
+    {
+      "id": "mary-jane-banker-rhoades",
+      "name": "Mary Jane Banker Rhoades",
+      "lifespan": "1824 to 1903",
+      "birth": "August 1824, Chester, Orange County, New York",
+      "death": "February 18, 1903, Port Jervis, Orange County, New York",
+      "places": "Chester, Orange County, New York / Port Jervis, Orange County, New York / Laurel Grove Cemetery, Port Jervis",
+      "generation": 7,
+      "relation": "Paternal 5th Great Grandmother",
+      "branch": "rhoades",
+      "status": "confirmed",
+      "bio": "Paternal 5x great grandmother of James and Clayton Friedman and mother of Josephine Rhoades Scales. Mary Jane Banker Rhoades was born in August 1824 in Chester, Orange County, New York, and died February 18, 1903 in Port Jervis, New York. She was buried at Laurel Grove Cemetery, Port Jervis, plot 27 Section F. Find a Grave memorial 132698631 for her daughter Josephine Rhoades Scales names Mary Jane Banker Rhoades as Josephine's mother.",
+      "sources": [
+        {
+          "title": "Find a Grave #132698631, Josephine Rhoades Scales",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/memorial/132698631/josephine-scales",
+          "proves": "Names Mary Jane Banker Rhoades, 1824 to 1903, as mother of Josephine Rhoades Scales."
+        },
+        {
+          "title": "Find a Grave, Laurel Grove Cemetery, Mary Jane Banker Rhoades, 1824 to 1903",
+          "type": "cemetery_memorial",
+          "url": "https://www.findagrave.com/cemetery/65065/laurel-grove-cemetery",
+          "proves": "Find a Grave records Mary Jane Banker Rhoades, August 1824 to February 18, 1903, buried at Laurel Grove Cemetery, Port Jervis, plot 27 Section F."
+        }
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "josephine-rhoades"
       ]
     },
     {

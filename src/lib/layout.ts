@@ -397,6 +397,10 @@ function appendPaternalLayout(
   placeParents('roger-alan-friedman')
   placeParents('dorothy-june-grieco')
   placeParents('gladys-a-bowman')
+  placeParents('william-wesley-bowman-jr')
+  placeParents('ella-s-scales')
+  placeParents('william-wesley-bowman-sr')
+  placeParents('josephine-rhoades')
   placeParents('helen-v-sidgmore')
   placeParents('joseph-emanuel-sidgmor')
   placeParents('annie-regan')
@@ -412,6 +416,7 @@ function appendPaternalLayout(
   placeParents('robert-l-walden')
   placeParents('carol-natalie-starr')
   placeParents('sylvan-wolfsheim')
+  placeParents('carolyn-marjorie-strauss')
 
   for (const person of familyGraph.people.values()) {
     if (person.side !== 'paternal' && person.id !== 'james' && person.id !== 'clayton-friedman') continue

@@ -400,6 +400,18 @@ function appendPaternalLayout(
   placeParents('helen-v-sidgmore')
   placeParents('joseph-emanuel-sidgmor')
   placeParents('annie-regan')
+  const josephFriedman = nodeById.get('joseph-emanuel-friedman')
+  if (josephFriedman) {
+    placeNear('emanuel-d-friedman', josephFriedman.y)
+    placeNear('helen-v-sidgmore', josephFriedman.y + ROW_STEP)
+  }
+  placeParents('helen-v-sidgmore')
+  placeParents('joseph-emanuel-sidgmor')
+  placeParents('annie-regan')
+  placeParents('claudia-jeanne-walden')
+  placeParents('robert-l-walden')
+  placeParents('carol-natalie-starr')
+  placeParents('sylvan-wolfsheim')
 
   for (const person of familyGraph.people.values()) {
     if (person.side !== 'paternal' && person.id !== 'james' && person.id !== 'clayton-friedman') continue
